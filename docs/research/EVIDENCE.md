@@ -29,3 +29,7 @@ Treat the suggested 90% blank rate, species coverage, time savings and useful wa
 ## Phase 1 · Kerala field evidence
 
 The [regional study](phase-1-kerala.md) compares five small-carnivore lists, examines survey bias and separates wildlife presence from reported conflict. See the [source register](assets/phase-1/sources.csv), [selection and reuse notes](phase-1-methods.md) and [paired-camera effort example](phase-1-field.md). The local blank rate, review time and operational alert window remain unmeasured.
+
+## Phase 2 · Conflict and early warning
+
+The [Kerala study](phase-2-conflict.md) separates reported harm, applications and warning opportunities. The [source register](assets/phase-2/sources.csv) and [review log](phase-2-methods.md) document access and limitations. The [pilot protocol](phase-2-pilot.md) is proposed. No live dispatch, response deadline or local system performance has been validated.

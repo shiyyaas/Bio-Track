@@ -1,0 +1,17 @@
+case,synthetic_input,expected_result
+01,Archived elephant photo uploaded today,Archive only even if EXIF time looks fresh
+02,Connected camera sends buffered footage after outage,Use capture time and expire stale events
+03,Future timestamp or unknown offset,Flag clock fault and request review without automatic release
+04,Two cameras and repeated frames of same crossing,Preserve observations and update one candidate incident
+05,New exposure during duplicate suppression,Reopen review and preserve changed risk
+06,Uncertain night image near occupied route,Urgent restricted review with uncertainty visible
+07,Clear animal image far from exposure,Survey record unless other evidence changes risk
+08,Provider receipt without operator acknowledgement,Keep unacknowledged and exercise test escalation
+09,Network fails on both messaging apps,Show outage and test independently available fallback
+10,Incident spans divisions,Track named ownership until receiving team acknowledges
+11,Reviewer reverses identification after test delivery,Send linked correction to original test audience and preserve audit history
+12,Person visible with sensitive location,Restrict original and redact test copy including metadata
+13,Missing heartbeat during a quiet night,Show unknown coverage and investigate equipment
+14,Verified independent crossing without a camera trigger,Record a missed opportunity in end-to-end evaluation
+15,Silence after initial warning,Expire stale information without asserting the area is safe
+16,Unverified community report with no photograph,Accept as separate evidence for operator review
