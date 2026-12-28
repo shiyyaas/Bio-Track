@@ -1,23 +1,22 @@
-# Agent instructions
+# BioTrack agent instructions
 
 ## Research policy (required)
 
-Before starting any research task, inspect the current repository for existing work on the same topic. This means checking `docs/research/README.md`, `docs/research/EVIDENCE.md`, the relevant topic indexes and linked studies, plus other relevant documentation, implementation and Git history as needed. Search related terminology and read the actual material; do not assume a topic is unresearched just because a title differs.
+Before starting any research task, read [CORE.md](CORE.md) for BioTrack's scope. Search the repository for related terms and read relevant studies, linked sources, documentation, code and Git history. Check any research and evidence indexes that exist. If repository access is unavailable, disclose the limitation.
 
-- If existing research fully answers the request and is sufficiently current, stop. Report the relevant findings, link the existing files, and explain that no duplicate research was needed.
-- If existing work is incomplete, outdated, or the user requests further investigation, identify the specific gap first. Research only what is missing, needs verification, or extends the existing work; build on the existing findings rather than repeating them.
-- Update the appropriate existing study when practical. Create a new study only if justified by a distinct topic or scope; link it from the relevant research index and evidence index.
-- Clearly distinguish existing findings, newly verified evidence, proposed approaches and actual measured results. Do not present prior research as new work or claim to have run experiments that were not run.
-- If repository access is unavailable, report that limitation instead of assuming no prior research exists.
+- If current work fully answers the question, summarize the findings and link the relevant files. Explain why further research was unnecessary.
+- If evidence is missing, outdated or disputed, or the user requests deeper investigation, identify the gap and focus on it. Update the existing study when practical. Create a separate study for a distinct question and link it from any relevant indexes.
+- Distinguish prior findings, newly verified evidence, proposals and measured BioTrack results. Cite sources and describe the conditions of any experiment performed.
+- For wildlife studies, check how well the evidence applies to Kerala and the Western Ghats. For example, report which species and lighting conditions a camera-trap benchmark covers. For detection rates, document the encounter interval and active camera-trap nights.
 
-This applies to all research across Fashyy, including product comparisons, UI/UX, implementation alternatives, models, device compatibility and performance.
+Apply this policy across BioTrack, including ecological methods, datasets, models, GIS, alert reliability, interface design, technology choices and field hardware.
 
 ## Remote builds and releases (required)
 
-All official Fashyy builds must run remotely through GitHub Actions, including Android APKs, Windows executables/installers, research build artifacts, automated build validation, and releases. Do not compile or package applications on the owner's local laptop.
+Run all official BioTrack builds, automated build validation, research builds and releases remotely through GitHub Actions. Do not compile or package BioTrack on the owner's laptop.
 
-- Use the local checkout for source editing, design access, and Git operations. Commit and push changes to GitHub, then trigger or monitor the appropriate remote workflow.
-- Configure or extend GitHub Actions when a new stack or artifact needs a build. Use a Windows runner for Windows-native compilation and packaging; retain existing Android and Windows workflows until an approved migration.
-- Download remote build artifacts to the owner's devices for manual installation, UI, camera, GPU, performance, and compatibility testing. Distinguish remote CI success from physical-device validation.
-- Check remote build results and logs before claiming a build passed. Fix failures in source or workflow, push, and rerun remotely. Do not publish a production release just to test a research or development build; use CI artifacts unless the owner requests a release.
-- Apply this workflow to future implementation plans and agent instructions.
+- Use the local checkout for editing, design review and Git operations. Commit and push changes to GitHub, then trigger or monitor the relevant workflow.
+- When a component needs a new build target, add or extend a workflow and choose a runner suited to that target. Apply this rule to future implementation plans.
+- Check the workflow result and logs before reporting success. Fix failures in the source or workflow, push the correction and rerun remotely.
+- Use workflow artifacts for development and research testing. Download them to the target device when manual validation is needed. Report CI results separately from camera compatibility, offline processing, inference speed and alert delivery tests. Use test recipients for simulated alerts.
+- Keep credentials, identifiable field footage and sensitive wildlife coordinates out of public artifacts and logs. Publish a release only when the owner requests one.
