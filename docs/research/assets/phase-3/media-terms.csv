@@ -1,0 +1,23 @@
+taxon,sample_records_for_taxon,record_term,media_term,media_entries
+Asian elephant,20,by-nc,by-nc,25
+Asian elephant,20,zero,by,1
+Tiger,20,by-nc,by-nc,35
+Tiger,20,by,by,10
+Tiger,20,zero,by,1
+Leopard,9,by-nc,by-nc,16
+Leopard,9,by,by,1
+Wild boar,20,by-nc,by-nc,17
+Wild boar,20,zero,by,7
+Wild boar,20,by,by,6
+Wild boar,20,zero,by-nc,1
+Wild boar,20,zero,zero,1
+Lion-tailed macaque,20,by-nc,by-nc,34
+Lion-tailed macaque,20,by,by,2
+Lion-tailed macaque,20,zero,by,1
+Nilgiri tahr,20,by-nc,by-nc,48
+Nilgiri tahr,20,by,by,10
+Nilgiri tahr,20,by-nc,by,1
+Malabar grey hornbill,20,by-nc,by-nc,23
+Malabar grey hornbill,20,by,by,3
+Malabar grey hornbill,20,zero,by-nc,2
+Malabar grey hornbill,20,by-nc,by-nc-nd,1

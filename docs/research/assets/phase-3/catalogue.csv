@@ -1,0 +1,23 @@
+source,link,region,material,access_checked,declared_terms,decision
+Kerala Bird Atlas,https://doi.org/10.5061/dryad.zpc866t8g,Kerala,bird survey,DataCite,CC0,seasonal context
+Atlas functional diversity,https://doi.org/10.5061/dryad.5x69p8d4m,Kerala,derived data,Dryad metadata,CC0,group with atlas
+Atlas suitability,https://doi.org/10.5061/dryad.ncjsxksvp,Kerala,derived data,Dryad metadata,CC0,group with atlas
+iNaturalist via GBIF,https://doi.org/10.15468/ab3s5x,Kerala subset,occurrences with media,aggregate and metadata sample,per record and per asset,reference candidates only
+NCF hornbill survey,https://doi.org/10.15468/679fx9,five states including Kerala,335 mammal records,GBIF metadata,CC BY 4.0,transect context
+NCF Valparai,https://doi.org/10.15468/utzvkm,Tamil Nadu,779 occurrences,GBIF facets,CC BY 4.0,method separation
+NCF historical fragments,https://doi.org/10.15468/rxxudu,Tamil Nadu,3100 records,GBIF metadata,CC BY 4.0,mixed transect and opportunistic
+NCF mobile collection,https://doi.org/10.15468/yv8qss,Western Ghats,4139 records,GBIF metadata,CC BY 4.0,check Zenodo overlap
+NCF Sakleshpura,https://doi.org/10.15468/bjaq7f,Karnataka,131 records,GBIF metadata,CC BY 4.0,regional context
+NCF mobile 2020–23,https://doi.org/10.5281/zenodo.11903722,Anamalais,60 photos listed,DataCite,CC BY 4.0,check photo rights
+NCF mobile 2024,https://doi.org/10.5281/zenodo.13910696,Anamalais and elsewhere,23 photos listed,DataCite,CC BY 4.0,check photo rights
+NCF mobile 2023–25,https://doi.org/10.5281/zenodo.18910401,Western Ghats,73 photos listed,DataCite,CC BY 4.0,check photo rights
+NCF mobile 2025–26,https://doi.org/10.5281/zenodo.18934220,Western Ghats,77 photos listed,DataCite,CC BY 4.0,check versions
+Seed predation,https://doi.org/10.5061/dryad.tht76hf20,Western Ghats,experiment,Dryad metadata,CC0,check NCF overlap
+Seed fates,https://doi.org/10.5061/dryad.qv9s4mwd5,Anamalais,four CSVs,Dryad inventory,CC0,structured review
+Coffee frugivores,https://doi.org/10.5061/dryad.w3r228172,Western Ghats,tables and scripts,Dryad inventory,CC0,check joins
+Endemic birds,https://www.kaggle.com/datasets/crsuthikshnkumar/endemic-birds-of-western-ghats,Western Ghats labels,nine JPEG names,Kaggle inventory,Apache 2.0 claimed,insufficient provenance
+WCS,https://lila.science/datasets/wcscameratraps,12 countries excluding India,stills and boxes,annotations audited,CDLA Permissive 1.0,external benchmark
+iWildCam 2022,https://lila.science/datasets/iwildcam-2022/,international,WCS derivative,LILA documentation,CDLA Permissive for WCS and separate supplementary terms,avoid cross-release leakage
+SWG,https://lila.science/datasets/swg-camera-traps,Vietnam and Laos,sequences and boxes,LILA class file,CDLA Permissive 1.0,external transfer
+Caltech,https://lila.science/datasets/caltech-camera-traps,Southwestern USA,stills and boxes,LILA documentation,CDLA Permissive 1.0,external blank review
+ATRW,https://lila.science/datasets/atrw,Chinese zoos,Amur tiger identity and pose,LILA documentation,CC BY-NC-SA 4.0,captive domain and restricted use

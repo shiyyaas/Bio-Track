@@ -1,0 +1,50 @@
+id,retrieval_url,returned_or_status
+d0,https://api.datacite.org/dois?query=%22Western%20Ghats%22%20AND%20%22camera%20trap%22&resource-type-id=dataset&page%5Bsize%5D=50,12
+d1,https://api.datacite.org/dois?query=Kerala%20AND%20%22camera%20trap%22&resource-type-id=dataset&page%5Bsize%5D=50,1
+d2,https://api.datacite.org/dois?query=%22Western%20Ghats%22%20AND%20%22camera%20trapping%22&resource-type-id=dataset&page%5Bsize%5D=50,5
+d3,https://api.datacite.org/dois?query=%22Kerala%20Bird%20Atlas%22&resource-type-id=dataset&page%5Bsize%5D=50,4
+d4,https://api.datacite.org/dois?query=%22India%22%20AND%20%22camera%20traps%22&resource-type-id=dataset&page%5Bsize%5D=50,41
+ds0,https://api.datacite.org/dois?query=%22camera%20trap%22%20AND%20India%20AND%20%28image%20OR%20photograph%29&resource-type-id=dataset&page%5Bsize%5D=50,8
+ds1,https://api.datacite.org/dois?query=%22Western%20Ghats%22%20AND%20%28images%20OR%20video%29%20AND%20mammals&resource-type-id=dataset&page%5Bsize%5D=50,9
+ds2,https://api.datacite.org/dois?query=%22Kerala%22%20AND%20elephant%20AND%20images&resource-type-id=dataset&page%5Bsize%5D=50,0
+ds3,https://api.datacite.org/dois?query=%22Wayanad%22%20AND%20%22camera%22&resource-type-id=dataset&page%5Bsize%5D=50,2
+g0,https://api.gbif.org/v1/dataset/search?q=Western%20Ghats&limit=100,100
+g1,https://api.gbif.org/v1/dataset/search?q=Kerala&limit=100,100
+g2,https://api.gbif.org/v1/dataset/search?q=India%20camera%20trap&limit=100,2
+dry,https://datadryad.org/api/v2/search?q=western%20ghats%20camera,metadata
+kg,https://www.kaggle.com/api/v1/datasets/list?search=western%20ghats,16
+k0,https://www.kaggle.com/api/v1/datasets/list?search=india%20camera%20trap,1
+k1,https://www.kaggle.com/api/v1/datasets/list?search=kerala%20wildlife,1
+k2,https://www.kaggle.com/api/v1/datasets/list?search=india%20wildlife,20
+k3,https://www.kaggle.com/api/v1/datasets/list?search=asian%20elephant%20camera%20trap,0
+hf,https://huggingface.co/api/datasets?search=western%20ghats,8
+indi,https://huggingface.co/api/datasets?search=india%20wildlife,2
+zen,https://zenodo.org/api/records?q=%22western%20ghats%22%20AND%20%22camera%20trap%22,access failed
+wii,https://www.wildlifeinsights.org/,access failed
+zenk,https://zenodo.org/api/records/4920550,access failed
+atlas,https://datadryad.org/api/v2/search?q=Kerala%20Bird%20Atlas,access failed
+lil,https://lila.science/datasets/,source read
+gb,https://api.gbif.org/v1/dataset/50c9509d-22c7-4a22-a47d-8c48425ef4a7,metadata
+machine,https://api.gbif.org/v1/dataset/821cc27a-e3bb-4bc5-ac34-89ada245069d,metadata
+site,https://api.gbif.org/v1/occurrence/search?country=IN&stateProvince=Kerala&mediaType=StillImage&basisOfRecord=MACHINE_OBSERVATION&limit=0&facet=datasetKey,metadata
+mocc,https://api.gbif.org/v1/occurrence/search?datasetKey=a013718d-4d97-4fea-85d4-7f976c6cbb35&limit=0&facet=mediaType&facet=basisOfRecord,metadata
+vp,https://api.gbif.org/v1/occurrence/search?datasetKey=a013718d-4d97-4fea-85d4-7f976c6cbb35&limit=0&basisOfRecord=MACHINE_OBSERVATION&facet=speciesKey&facet=year&facetLimit=100,metadata
+da,https://datadryad.org/api/v2/versions/105676/files,metadata
+db,https://datadryad.org/api/v2/versions/476053/files,metadata
+all,https://api.gbif.org/v1/occurrence/search?country=IN&stateProvince=Kerala&mediaType=StillImage&limit=0&facet=datasetKey&facetLimit=12&facet=classKey&facet=license,metadata
+mf,https://api.gbif.org/v1/occurrence/search?country=IN&stateProvince=Kerala&mediaType=StillImage&limit=0&basisOfRecord=MACHINE_OBSERVATION&facet=speciesKey&facet=year&facet=classKey&facetLimit=100,metadata
+wcsl,https://storage.googleapis.com/public-datasets-lila/wcs/wcs_specieslist.csv,source read
+swgl,https://storage.googleapis.com/public-datasets-lila/swg-camera-traps/swg_camera_traps_classes.txt,source read
+birds,https://www.kaggle.com/api/v1/datasets/list/crsuthikshnkumar/endemic-birds-of-western-ghats,metadata
+inathelp,https://help.inaturalist.org/en/support/solutions/articles/151000175695-what-is-a-license-,source read
+dry1,https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.tht76hf20,metadata
+dry2,https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.5x69p8d4m,metadata
+dry3,https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.ncjsxksvp,metadata
+v182684,https://datadryad.org/api/v2/versions/182684/files,access failed
+v269476,https://datadryad.org/api/v2/versions/269476/files,access failed
+v132398,https://datadryad.org/api/v2/versions/132398/files,access failed
+dry0,https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.zpc866t8g,access failed
+CT_attributes.csv,https://datadryad.org/api/v2/files/5070132/download,access failed
+Mammal_detections.csv,https://datadryad.org/api/v2/files/5070124/download,access failed
+1_Visits_seedpredators_CT.csv,https://datadryad.org/api/v2/files/580720/download,access failed
+README.md,https://datadryad.org/api/v2/files/5070142/download,access failed

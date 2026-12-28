@@ -1,5 +1,7 @@
 # BioTrack research plan
 
+[Phase 3 · Wildlife datasets and availability](phase-3-datasets.md) · [Coverage matrix](assets/phase-3/coverage.csv) · [Acquisition plan](phase-3-acquisition.md)
+
 [Phase 2 · Human–wildlife conflict and early warning in Kerala](phase-2-conflict.md) · [Pilot protocol](phase-2-pilot.md) · [Evidence methods](phase-2-methods.md)
 
 [Phase 1 · Camera trapping and wildlife conservation in Kerala](phase-1-kerala.md) · [Field companion](phase-1-field.md) · [Search log](phase-1-methods.md)

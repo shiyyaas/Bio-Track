@@ -33,3 +33,7 @@ The [regional study](phase-1-kerala.md) compares five small-carnivore lists, exa
 ## Phase 2 · Conflict and early warning
 
 The [Kerala study](phase-2-conflict.md) separates reported harm, applications and warning opportunities. The [source register](assets/phase-2/sources.csv) and [review log](phase-2-methods.md) document access and limitations. The [pilot protocol](phase-2-pilot.md) is proposed. No live dispatch, response deadline or local system performance has been validated.
+
+## Phase 3 · Wildlife datasets
+
+The [dataset audit](phase-3-datasets.md) compares Kerala image-linked occurrences, regional camera-derived records and external camera imagery. See the [source catalogue](assets/phase-3/catalogue.csv), [methods and licence checks](phase-3-methods.md) and [local acquisition plan](phase-3-acquisition.md). Media availability and field validation remain separate decisions.

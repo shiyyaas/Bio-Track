@@ -1,0 +1,10 @@
+label,images,sequences,locations,country_codes,flagged_corrupt
+bos gaurus,3,3,3,lao,0
+cuon alpinus,185,90,36,idn lao,0
+elephas maximus,325,175,78,idn,0
+panthera pardus,470,226,134,ken lao tza,0
+panthera tigris,321,181,109,idn lao,0
+prionailurus bengalensis,246,206,95,idn lao,0
+rusa unicolor,617,402,175,idn lao,0
+sus scrofa,1398,837,295,bol idn lao,0
+viverricula indica,88,61,17,lao mdg,0
