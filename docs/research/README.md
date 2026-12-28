@@ -1,5 +1,7 @@
 # BioTrack research plan
 
+[Phase 1 · Camera trapping and wildlife conservation in Kerala](phase-1-kerala.md) · [Field companion](phase-1-field.md) · [Search log](phase-1-methods.md)
+
 **Phase 0 · Scoping review and study design**
 
 [CORE.md](../../CORE.md) defines the product idea. This plan asks which parts work under Kerala field conditions, what evidence would change the design, and what we can learn before choosing a technology stack.

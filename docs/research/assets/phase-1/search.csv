@@ -1,0 +1,12 @@
+query_id,OpenAlex works search,page_size,returned,reviewed_source_ids_from_query
+3,kerala camera trap,25,25,30 32 314
+w,Wayanad camera trapping mammals,50,50,w0 w6
+t,Periyar tiger reserve camera trapping,50,50,t5
+s,Kerala Western Ghats camera traps small carnivores,50,50,s4
+c,Kerala elephant conflict Wayanad,50,50,c3
+a,camera trap placement bias trail random mammal detection,50,50,a0 a3
+b,camera trap Kerala tiger density Periyar Western Ghats occupancy,50,8,b2
+d,camera trap survey design imperfect detection occupancy,50,50,d0
+e,camera trap ethics privacy people conservation,50,50,e0
+f,camera trap placement India trail random tiger detection bias,50,50,f0
+g,"""Periyar Tiger Reserve"" ""camera trap""",50,46,g4

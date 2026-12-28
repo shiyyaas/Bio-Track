@@ -25,3 +25,7 @@ Over ten active camera-trap nights, the corresponding rates are 10 and 20 events
 Direct access to the Kerala Forest Department site, PRISMA scoping guidance, arXiv, Wildlife Insights and LILA was blocked during this pass. The technical sources above were available through GitHub. The next review should prioritize local survey reports, peer-reviewed ecological methods and documented responder procedures. Record source versions before any benchmark.
 
 Treat the suggested 90% blank rate, species coverage, time savings and useful warning interval as open questions. No Kerala dataset, interviews, field results or alert trials were available in the repository. A simulated notification can demonstrate software behavior only. Evidence of reduced conflict would require a separate field study.
+
+## Phase 1 · Kerala field evidence
+
+The [regional study](phase-1-kerala.md) compares five small-carnivore lists, examines survey bias and separates wildlife presence from reported conflict. See the [source register](assets/phase-1/sources.csv), [selection and reuse notes](phase-1-methods.md) and [paired-camera effort example](phase-1-field.md). The local blank rate, review time and operational alert window remain unmeasured.
