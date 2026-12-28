@@ -8,6 +8,9 @@ Before starting any research task, read [CORE.md](CORE.md) for BioTrack's scope.
 - If evidence is missing, outdated or disputed, or the user requests deeper investigation, identify the gap and focus on it. Update the existing study when practical. Create a separate study for a distinct question and link it from any relevant indexes.
 - Distinguish prior findings, newly verified evidence, proposals and measured BioTrack results. Cite sources and describe the conditions of any experiment performed.
 - For wildlife studies, check how well the evidence applies to Kerala and the Western Ghats. For example, report which species and lighting conditions a camera-trap benchmark covers. For detection rates, document the encounter interval and active camera-trap nights.
+- During research, commit useful findings, images, graphs, maps, diagrams, tables, data and supporting notes to the repository alongside the study. Store supporting files in `docs/research/assets/<study>/` and embed or link them from the study with captions explaining what they show.
+- Cite each source and record reuse terms. If redistribution is restricted or unclear, link to the original and summarize the relevant information. For original graphs, include the shareable data or calculations and label illustrative examples clearly.
+- Remove identifying details and sensitive wildlife locations from files and embedded metadata before committing.
 
 Apply this policy across BioTrack, including ecological methods, datasets, models, GIS, alert reliability, interface design, technology choices and field hardware.
 
