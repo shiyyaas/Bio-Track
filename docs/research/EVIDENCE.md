@@ -37,3 +37,7 @@ The [Kerala study](phase-2-conflict.md) separates reported harm, applications an
 ## Phase 3 · Wildlife datasets
 
 The [dataset audit](phase-3-datasets.md) compares Kerala image-linked occurrences, regional camera-derived records and external camera imagery. See the [source catalogue](assets/phase-3/catalogue.csv), [methods and licence checks](phase-3-methods.md) and [local acquisition plan](phase-3-acquisition.md). Media availability and field validation remain separate decisions.
+
+## Phase 4 · Existing solutions
+
+The [competitor review](phase-4-competitors.md) compares desktop, hosted, connected and operational alternatives. The [evidence register](assets/phase-4/sources.csv) and [methods](phase-4-methods.md) distinguish product documentation, pinned code and published studies. The [trial](phase-4-trial.md) is proposed. No local product ranking or performance result has been established.

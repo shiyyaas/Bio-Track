@@ -1,0 +1,18 @@
+solution,category,offline_review,species_AI,human_review,event_grouping,Camtrap_DP,map,live_alerts,camera_health,access_or_terms,evidence
+AddaxAI,desktop,AD,AD,AD,EV,DP,AD,,,free MIT code and model-specific terms,AD AP AZ AL NIGHT
+AddaxAI Connect,server,,AC,AC,IND,AC,AC,RULE,AC,self-hosted MIT and model-specific terms,ACL SD PR API AR EG EFF CL ADC EAR LIVE
+Timelapse,desktop,TLP,TL2,TL,TL,,,,,free GPLv3+ with component notices,TL TL1 TL2
+Camelot,survey,,,CM,,,,,,free open source per site and exact terms unchecked,CM P21
+Wildlife Insights,hosted,,SN,P82,,,,,,current pricing and data terms unverified,P20 P21 P82 SN
+Agouti,survey,,P91,,,CD,,,,current plan and licence unverified,P01 P91 CD
+TRAPPER,server,,,P11,,CD,P11,,,GPLv3+ core with hosting required,TR4 TRL P11 CD
+Animl,cloud,,AN1,AN1,,,,,,TNC limited licence restricts commercial and promotional use,AN1 AN2 AL1 AL2
+Conservation AI,monitoring,,P60,,,,,P60,,commercial and deployment terms unverified,P60 P21
+TrailGuard and Nightjar IQ,edge and hosted,,TG,,,TP,,TF,TF,commercial hardware and subscription,TG TF TP J5
+wpsWatch,monitoring,,,WW1,,,,WW1,WW1,pricing and terms unverified,WW1 WW2
+EarthRanger,operations,,,,,,ER,ER,,no software fee per FAQ and onboarding unresolved,ER EF EG
+Gundi,integration,,,,,,,,,free open source per project and component terms unchecked,GU EAR EG
+MegaDetector,model,,,,,,,,,MIT repository and check weights separately,MD ML
+SpeciesNet,model,,SN,,,,,,,Apache 2.0 code and verify selected weights,SN SL
+M-STrIPES,field records,,,,,,,,,institutional access unverified,S1
+Kerala response network,operations,,,,,,,S1,,government programme and interfaces unverified,S1 S2

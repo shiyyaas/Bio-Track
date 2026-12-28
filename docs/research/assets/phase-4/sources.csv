@@ -1,0 +1,66 @@
+id,source_type,url,locator_or_scope
+AD,primary documentation,https://addaxdatascience.com/addaxai/,Desktop product overview
+AP,primary documentation,https://docs.addaxai.com/docs/guides/build-a-project,Project hierarchy and deployments
+AZ,primary documentation,https://docs.addaxai.com/docs/reference/model-zoo,Model zoo and Central India model
+AL,primary documentation,https://raw.githubusercontent.com/PetervanLunteren/AddaxAI/main/LICENSE,Desktop MIT licence
+AC,primary documentation,https://addaxdatascience.com/addaxai-connect/,Connected platform and cost examples
+ACL,primary documentation,https://raw.githubusercontent.com/PetervanLunteren/AddaxAI-Connect/main/LICENSE,Connect MIT licence
+ADC,primary documentation,https://connect.addaxai.com/camera-requirements/,Camera requirements and supported profiles
+SD,primary documentation,https://connect.addaxai.com/upload-sd-card/,Card import and exception handling
+AR,primary documentation,https://connect.addaxai.com/architecture/,Ingestion and notification architecture
+PR,primary documentation,https://connect.addaxai.com/privacy/,Privacy defaults and original retention
+API,primary documentation,https://connect.addaxai.com/own-front-end/,Custom interface and API stability
+EG,primary documentation,https://connect.addaxai.com/integrations/earthranger/,EarthRanger event delivery
+TL,primary documentation,https://timelapse.ucalgary.ca/,Timelapse workflow
+TL1,primary documentation,https://timelapse.ucalgary.ca/license/,Timelapse licensing and notices
+TL2,primary documentation,https://timelapse.ucalgary.ca/imagerecognition/,Recognition import and review
+CM,primary documentation,https://camelotproject.org/,Camelot feature overview
+MD,primary documentation,https://raw.githubusercontent.com/agentmorris/MegaDetector/main/README.md,MegaDetector overview
+ML,primary documentation,https://raw.githubusercontent.com/agentmorris/MegaDetector/main/LICENSE,MIT code licence
+SN,primary documentation,https://raw.githubusercontent.com/google/cameratrapai/main/README.md,SpeciesNet inference and geofencing
+SL,primary documentation,https://raw.githubusercontent.com/google/cameratrapai/main/LICENSE,Apache 2.0 code licence
+AN1,primary documentation,https://raw.githubusercontent.com/tnc-ca-geo/animl-frontend/main/README.md,Animl frontend overview
+AL1,primary documentation,https://raw.githubusercontent.com/tnc-ca-geo/animl-frontend/main/LICENSE,TNC frontend limited licence
+AN2,primary documentation,https://raw.githubusercontent.com/tnc-ca-geo/animl-api/main/README.md,Animl API architecture
+AL2,primary documentation,https://raw.githubusercontent.com/tnc-ca-geo/animl-api/main/LICENSE,TNC API limited licence
+TR4,primary documentation,https://gitlab.com/trapper-project/trapper,TRAPPER project architecture
+TRL,primary documentation,https://gitlab.com/trapper-project/trapper/-/raw/master/LICENSE,TRAPPER GPLv3 or later
+TG,primary documentation,https://nightjar.tech/,TrailGuard system overview
+TF,primary documentation,https://nightjar.tech/faq,Connectivity and privacy FAQ
+TP,primary documentation,https://nightjar.tech/pricing,Field pricing and plan limits
+WW1,primary documentation,https://www.wildlifeprotectionsolutions.org/our-work/wpswatch,wpsWatch public summary
+WW2,primary documentation,https://www.wildlifeprotectionsolutions.org/our-work/wpswatch-image-analysis,Image analysis public summary
+ER,primary documentation,https://www.earthranger.com/,EarthRanger field and map features
+EF,primary documentation,https://www.earthranger.com/faqs,EarthRanger pricing and requirements
+GU,primary documentation,https://projectgundi.org/,Gundi integration overview
+CD,primary documentation,https://camtrap-dp.tdwg.org/,Camtrap DP structure and platform support
+EV,pinned implementation,https://github.com/PetervanLunteren/AddaxAI/blob/7fcf43fc76e510a18ac17943a15080d843d16461/backend/app/api/crud/independent_events.py,independent_events.py
+NIGHT,pinned implementation,https://github.com/PetervanLunteren/AddaxAI/blob/7fcf43fc76e510a18ac17943a15080d843d16461/backend/app/api/crud/trap_nights.py,trap_nights.py
+DP,pinned implementation,https://github.com/PetervanLunteren/AddaxAI/blob/7fcf43fc76e510a18ac17943a15080d843d16461/backend/app/workers/camtrap_export_worker.py,camtrap_export_worker.py
+EFF,pinned implementation,https://github.com/PetervanLunteren/AddaxAI-Connect/blob/19de15d787723cafb000c1066444c48795968432/shared/shared/effort.py,effort.py
+IND,pinned implementation,https://github.com/PetervanLunteren/AddaxAI-Connect/blob/19de15d787723cafb000c1066444c48795968432/shared/shared/independence_filter.py,independence_filter.py
+CL,pinned implementation,https://github.com/PetervanLunteren/AddaxAI-Connect/blob/19de15d787723cafb000c1066444c48795968432/services/classification/worker.py,worker.py
+LIVE,pinned implementation,https://github.com/PetervanLunteren/AddaxAI-Connect/blob/19de15d787723cafb000c1066444c48795968432/services/classification/live_alerts.py,live_alerts.py
+RULE,pinned implementation,https://github.com/PetervanLunteren/AddaxAI-Connect/blob/19de15d787723cafb000c1066444c48795968432/services/notifications/detection_alerts.py,detection_alerts.py
+EAR,pinned implementation,https://github.com/PetervanLunteren/AddaxAI-Connect/blob/19de15d787723cafb000c1066444c48795968432/services/notifications-earthranger/worker.py,worker.py
+P01,indexed abstract 2022,https://doi.org/10.2903/sp.efsa.2022.en-7327,Update on the development of the Agouti platform for collaborative science with camera traps and a tool for wildlife abundance estimation
+P11,indexed abstract 2016,https://doi.org/10.1111/2041-210x.12571,trapper: an open source web‐based application to manage camera trapping projects
+P20,indexed abstract 2019,https://doi.org/10.1017/s0376892919000298,Wildlife Insights: A Platform to Maximize the Potential of Camera Trap and Other Passive Sensor Wildlife Data for the Planet
+P21,indexed abstract 2022,https://doi.org/10.1111/2041-210x.14044,An evaluation of platforms for processing camera‐trap data using artificial intelligence
+P60,indexed abstract 2024,https://doi.org/10.3390/conservation4040041,Harnessing Artificial Intelligence for Wildlife Conservation
+P82,indexed abstract 2019,https://doi.org/10.3897/biss.3.38233,Artificial Intelligence's Role in Global Camera Trap Data Management and Analytics via Wildlife Insights
+P91,indexed abstract 2023,https://doi.org/10.2903/sp.efsa.2023.en-8217,"Improvement of information technology tools to collect, process and analyse data on wildlife population"
+J1,Phase 2 indexed abstract,https://doi.org/10.1111/csp2.70186,"Promoting human–elephant coexistence through integration of AI, real‐time alerts, and rapid response"
+J5,Phase 2 indexed abstract,https://doi.org/10.1093/biosci/biad076,Mitigating human–wildlife conflict and monitoring endangered tigers using a real-time camera-based alert system
+S1,Phase 2 ministerial article,https://keralacalling.kerala.gov.in/human-wildlife-conflict-mitigation-a-comprehensive-approach/,Human-Wildlife Conflict Mitigation
+S2,Phase 2 state article,https://keralacalling.kerala.gov.in/coexisting-in-harmony/,Coexisting in Harmony
+WI,unavailable or shell,https://www.wildlifeinsights.org/,No operational claims from this URL
+CA,unavailable or shell,https://www.conservationai.co.uk/,No operational claims from this URL
+TR,unavailable or shell,https://trapper-project.readthedocs.io/en/latest/,No operational claims from this URL
+MS,unavailable or shell,https://ntca.gov.in/m-stripes/,No operational claims from this URL
+IN1,unavailable or shell,https://wii.gov.in/m-stripes-1,No operational claims from this URL
+AN3,unavailable or shell,https://docs.animl.camera/welcome-to-animl,No operational claims from this URL
+CM2,unavailable or shell,https://camelot-project.readthedocs.io/en/latest/,No operational claims from this URL
+AG,unavailable or shell,https://www.agouti.eu/,No operational claims from this URL
+G1,unavailable or shell,https://docs.projectgundi.org/,No operational claims from this URL
+TLP,primary documentation,https://timelapse.ucalgary.ca/privacy-and-security/,Local application data

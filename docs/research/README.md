@@ -1,5 +1,7 @@
 # BioTrack research plan
 
+[Phase 4 · Existing solutions and competitors](phase-4-competitors.md) · [Evidence matrix](assets/phase-4/matrix.csv) · [Comparative trial](phase-4-trial.md)
+
 [Phase 3 · Wildlife datasets and availability](phase-3-datasets.md) · [Coverage matrix](assets/phase-3/coverage.csv) · [Acquisition plan](phase-3-acquisition.md)
 
 [Phase 2 · Human–wildlife conflict and early warning in Kerala](phase-2-conflict.md) · [Pilot protocol](phase-2-pilot.md) · [Evidence methods](phase-2-methods.md)
