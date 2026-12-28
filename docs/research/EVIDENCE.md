@@ -1,0 +1,27 @@
+# Initial evidence review
+
+The repository contained a project description and agent instructions. The missing pieces were a research method, evidence for design choices and a local baseline. This targeted review inspected primary technical documentation and source files linked below. It did not test software or evaluate field footage.
+
+## Findings and limits
+
+| Source inspected | What it establishes | Implication for BioTrack |
+| --- | --- | --- |
+| TDWG Camtrap DP schemas for [deployments](https://github.com/tdwg/camtrap-dp/blob/main/deployments-table-schema.json), [media](https://github.com/tdwg/camtrap-dp/blob/main/media-table-schema.json) and [observations](https://github.com/tdwg/camtrap-dp/blob/main/observations-table-schema.json) | A deployment can link files and observations. Observations can describe blanks, humans or animals and include counts. | Test whether a corrected observation can be traced back to its file and deployment after export. Preserve multiple observations per file. |
+| camtrapR [recordTable](https://github.com/cran/camtrapR/blob/master/R/recordTable.R) and [cameraOperation](https://github.com/cran/camtrapR/blob/master/R/cameraOperation.R) | Temporal grouping can compare against the last record or last independent record. Operational effort can account for malfunction periods. | Document both the time interval and reference record. Check downtime before comparing sites. These functions do not establish an optimal interval for Kerala. |
+| [MegaDetector overview](https://github.com/agentmorris/MegaDetector#whats-megadetector-all-about) and [SpeciesNet overview](https://github.com/google/cameratrapai#overview) | MegaDetector detects animals, people and vehicles. SpeciesNet describes a detector followed by a classifier. | Measure animals lost at detection and species errors after detection separately. Also evaluate the entire workflow against all labeled encounters. Neither overview establishes local accuracy. |
+| [WILDS iWildCam implementation](https://github.com/p-lambda/wilds/blob/main/wilds/datasets/iwildcam_dataset.py) | The modified 2020 benchmark describes 186 classes, RGB inputs, camera location metadata, accuracy, macro recall and macro F1. | Use location IDs to design independent test sets. Macro scores give each class equal weight. The file alone cannot establish coverage of Kerala taxa, infrared conditions or monsoon footage. |
+
+## Why the counting rule matters
+
+Illustrative arithmetic only. One station records the same species at 09:00, 09:20 and 09:40. Suppose the independence interval is 30 minutes.
+
+- Comparing with the **previous sighting** yields one event. Both gaps are 20 minutes.
+- Comparing with the **previous independent event** yields two events. The final sighting is 40 minutes after the first.
+
+Over ten active camera-trap nights, the corresponding rates are 10 and 20 events per 100 active camera-trap nights. Only the counting rule changed. Neither figure tells us how many individual animals live there.
+
+## Evidence still needed
+
+Direct access to the Kerala Forest Department site, PRISMA scoping guidance, arXiv, Wildlife Insights and LILA was blocked during this pass. The technical sources above were available through GitHub. The next review should prioritize local survey reports, peer-reviewed ecological methods and documented responder procedures. Record source versions before any benchmark.
+
+Treat the suggested 90% blank rate, species coverage, time savings and useful warning interval as open questions. No Kerala dataset, interviews, field results or alert trials were available in the repository. A simulated notification can demonstrate software behavior only. Evidence of reduced conflict would require a separate field study.
