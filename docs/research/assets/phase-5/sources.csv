@@ -1,0 +1,40 @@
+id,kind,source,link
+BL,pinned source,ByteTrack / LICENSE,https://raw.githubusercontent.com/ifzhang/ByteTrack/d1bf0191adff59bc8fcfeaa0b33d3d1642552a99/LICENSE
+BO,pinned source,BoT-SORT / bot_sort.py,https://raw.githubusercontent.com/NirAharon/BoT-SORT/251985436d6712aaf682aaaf5f71edb4987224bd/tracker/bot_sort.py
+BOL,pinned source,BoT-SORT / LICENSE,https://raw.githubusercontent.com/NirAharon/BoT-SORT/251985436d6712aaf682aaaf5f71edb4987224bd/LICENSE
+BS,pinned source,ultralytics / botsort.yaml,https://raw.githubusercontent.com/ultralytics/ultralytics/b068ceea2b91522efd4ddf6c94fa3baf1b604569/ultralytics/cfg/trackers/botsort.yaml
+BT,pinned source,ultralytics / bytetrack.yaml,https://raw.githubusercontent.com/ultralytics/ultralytics/b068ceea2b91522efd4ddf6c94fa3baf1b604569/ultralytics/cfg/trackers/bytetrack.yaml
+BY,pinned source,ByteTrack / byte_tracker.py,https://raw.githubusercontent.com/ifzhang/ByteTrack/d1bf0191adff59bc8fcfeaa0b33d3d1642552a99/yolox/tracker/byte_tracker.py
+FA,pinned source,bioclip / README.md,https://raw.githubusercontent.com/Imageomics/bioclip/fe4bd610759e03a4235dd5ff4651e5c6ed37f41a/README.md
+GD,pinned source,GroundingDINO / README.md,https://raw.githubusercontent.com/IDEA-Research/GroundingDINO/856dde20aee659246248e20734ef9ba5214f5e44/README.md
+HOT,pinned source,TrackEval / hota.py,https://raw.githubusercontent.com/JonathonLuiten/TrackEval/12c8791b303e0a0b50f753af204249e622d0281a/trackeval/metrics/hota.py
+M5,pinned source,MegaDetector / mdv1000-release.md,https://raw.githubusercontent.com/agentmorris/MegaDetector/993a001bb40cf7b51bd77a0fe5e3abbdb70ddbb7/docs/release-notes/mdv1000-release.md
+MD,pinned source,MegaDetector / megadetector.md,https://raw.githubusercontent.com/agentmorris/MegaDetector/993a001bb40cf7b51bd77a0fe5e3abbdb70ddbb7/megadetector.md
+ML,pinned source,MegaDetector / LICENSE,https://raw.githubusercontent.com/agentmorris/MegaDetector/993a001bb40cf7b51bd77a0fe5e3abbdb70ddbb7/LICENSE
+MR,pinned source,MegaDetector / run_detector.py,https://raw.githubusercontent.com/agentmorris/MegaDetector/993a001bb40cf7b51bd77a0fe5e3abbdb70ddbb7/megadetector/detection/run_detector.py
+OC,pinned source,OC_SORT / README.md,https://raw.githubusercontent.com/noahcao/OC_SORT/8462e7e729a93ccd3bd995c0a79a890336cb3a0b/README.md
+OC1,pinned source,OC_SORT / LICENSE,https://raw.githubusercontent.com/noahcao/OC_SORT/8462e7e729a93ccd3bd995c0a79a890336cb3a0b/LICENSE
+RL,pinned source,RT-DETR / LICENSE,https://raw.githubusercontent.com/lyuwenyu/RT-DETR/0e359ab8821311d31108c3956111bf261a556056/LICENSE
+RT,pinned source,RT-DETR / README.md,https://raw.githubusercontent.com/lyuwenyu/RT-DETR/0e359ab8821311d31108c3956111bf261a556056/README.md
+SA,pinned source,sahi / README.md,https://raw.githubusercontent.com/obss/sahi/48ec75b82b715075e8c3a19c43a12bc97c8abeaa/README.md
+SAL,pinned source,sahi / LICENSE,https://raw.githubusercontent.com/obss/sahi/48ec75b82b715075e8c3a19c43a12bc97c8abeaa/LICENSE
+UB,pinned source,ultralytics / byte_tracker.py,https://raw.githubusercontent.com/ultralytics/ultralytics/b068ceea2b91522efd4ddf6c94fa3baf1b604569/ultralytics/trackers/byte_tracker.py
+UL,pinned source,ultralytics / README.md,https://raw.githubusercontent.com/ultralytics/ultralytics/b068ceea2b91522efd4ddf6c94fa3baf1b604569/README.md
+ULT,pinned source,ultralytics / track.py,https://raw.githubusercontent.com/ultralytics/ultralytics/b068ceea2b91522efd4ddf6c94fa3baf1b604569/ultralytics/trackers/track.py
+Y,pinned source,ultralytics / yolo11.md,https://raw.githubusercontent.com/ultralytics/ultralytics/b068ceea2b91522efd4ddf6c94fa3baf1b604569/docs/en/models/yolo11.md
+YO,pinned source,ultralytics / yolo26.md,https://raw.githubusercontent.com/ultralytics/ultralytics/b068ceea2b91522efd4ddf6c94fa3baf1b604569/docs/en/models/yolo26.md
+AT,full paper PDF,AnimalTrack,https://arxiv.org/pdf/2205.00158
+PT,full paper PDF,PuTR-CouT preprint,https://arxiv.org/pdf/2609.05038
+PY,full paper PDF,ByteTrack,https://arxiv.org/pdf/2110.06864
+Q00,indexed abstract,New Methods for Animal Detection in Camera Trap Image Sequences,https://doi.org/10.1109/mobilecloud62079.2024.00012
+Q01,indexed abstract,Reannotation-Free Automatic Recognition Methods for Empty Camera Trap Images Based on MegaDetector Optimization,https://doi.org/10.3390/ani16162609
+Q23,indexed abstract,Essential tools but overlooked bias: Artificial intelligence and citizen science classification affect camera trap data,https://doi.org/10.1111/2041-210x.70132
+Q60,indexed abstract,An IoT System Using Deep Learning to Classify Camera Trap Images on the Edge,https://doi.org/10.3390/computers11010013
+Q70,indexed abstract,LWL-RT-DETR: A Lightweight Collaborative Model for Wildlife Detection,https://doi.org/10.1109/access.2026.3713506
+Q82,indexed abstract,Use of object detection in camera trap image identification: Assessing a method to rapidly and accurately classify human and animal detections for research and application in recreation ecology,https://doi.org/10.1016/j.gecco.2022.e02104
+J4,paper,"Varghese et al. Table 2, Phase 2 PDF",https://doi.org/10.70102/afts.2026.1837.148
+LI,archive or documentation,LILA result limitations,https://lila.science/megadetector-results-for-camera-trap-datasets/
+WCS,archive or documentation,WCS scope and terms,https://lila.science/datasets/wcscameratraps
+labels.zip,archive or documentation,WCS metadata,https://storage.googleapis.com/public-datasets-lila/wcs/wcs_camera_traps.json.zip
+a.zip,archive or documentation,LILA raw score archive,https://lila.science/public/lila-md-results/wcs-camera-traps_animals_mdv5a.0.0_results.json.zip
+b.zip,archive or documentation,LILA raw score archive,https://lila.science/public/lila-md-results/wcs-camera-traps_animals_mdv5b.0.0_results.json.zip

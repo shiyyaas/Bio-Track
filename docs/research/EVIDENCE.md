@@ -41,3 +41,9 @@ The [dataset audit](phase-3-datasets.md) compares Kerala image-linked occurrence
 ## Phase 4 · Existing solutions
 
 The [competitor review](phase-4-competitors.md) compares desktop, hosted, connected and operational alternatives. The [evidence register](assets/phase-4/sources.csv) and [methods](phase-4-methods.md) distinguish product documentation, pinned code and published studies. The [trial](phase-4-trial.md) is proposed. No local product ranking or performance result has been established.
+
+## Phase 5 · Detection and tracking
+
+[Phase 5 · Wildlife detection and tracking](phase-5-detection.md) · [Evidence and methods](phase-5-methods.md) · [Field benchmark](phase-5-benchmark.md)
+
+[Sources](assets/phase-5/sources.csv) · [Detector comparison](assets/phase-5/detectors.csv) · [Burst count evidence](assets/phase-5/burst-counts.csv) · [Public prediction audit](assets/phase-5/routing.csv)

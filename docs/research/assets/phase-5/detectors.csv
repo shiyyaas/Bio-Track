@@ -1,0 +1,8 @@
+model,architecture,animal_AP_ratio_to_v5a,input_px,nominal_G_operations,default_inference_licence_family
+MDv1000-redwood,YOLOv5x6,1.009,1280,209.8,GPL
+MDv5a,YOLOv5x6,1.000,1280,209.8,GPL
+MDv1000-cedar,YOLOv9c,0.991,640,102.1,GPL
+MDv5b,YOLOv5x6,0.986,1280,209.8,GPL
+MDv1000-larch,YOLOv11L,0.969,640,86.9,AGPL
+MDv1000-sorrel,YOLOv11s,0.967,960,~30,AGPL
+MDv1000-spruce,YOLOv5s,0.864,640,16.5,GPL

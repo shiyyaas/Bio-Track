@@ -1,0 +1,9 @@
+method,appearance,classification,public_MCRMSE,private_MCRMSE
+MaxBoxCount,–,Sequence,0.0254706,0.0238785
+ByteTrack,–,Sequence,0.0297142,0.0282785
+ByteTrack,–,Tracks,0.0285004,0.0284988
+BoT-SORT,–,Tracks,0.0279936,0.0283493
+BoT-SORT,Swin-B,Tracks,0.0272002,0.0273195
+BoT-SORT,MegaDescriptor,Tracks,0.0270137,0.0272918
+PuTR-CouT,Swin-B,Tracks,0.0254377,0.0248642
+PuTR-CouT,MegaDescriptor,Tracks,0.0250704,0.0250820

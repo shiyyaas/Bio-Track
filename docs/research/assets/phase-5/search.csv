@@ -1,0 +1,11 @@
+id,query,returned,selected_abstracts
+Q0,MegaDetector camera trap false negatives small animals,20,Q00 Q01
+Q1,MegaDetector India elephant camera trap blank,5,
+Q2,MegaDetector nocturnal infrared camera trap accuracy,20,Q23
+Q3,AnimalTrack multi object tracking animals benchmark,20,
+Q4,wildlife camera trap video tracking animal counting ByteTrack,20,
+Q5,Asian elephant tracking camera trap herd occlusion,20,
+Q6,edge camera trap wildlife detection Raspberry Pi Jetson,20,Q60
+Q7,camera trap object detection YOLO RT-DETR wildlife,20,Q70
+Q8,camera trap blank filtering threshold review MegaDetector,20,Q82
+Q9,wildlife detection camera trap foundation model object detection,20,

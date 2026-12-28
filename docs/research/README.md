@@ -1,5 +1,7 @@
 # BioTrack research plan
 
+[Phase 5 · Wildlife detection and tracking](phase-5-detection.md) · [Evidence and methods](phase-5-methods.md) · [Field benchmark](phase-5-benchmark.md)
+
 [Phase 4 · Existing solutions and competitors](phase-4-competitors.md) · [Evidence matrix](assets/phase-4/matrix.csv) · [Comparative trial](phase-4-trial.md)
 
 [Phase 3 · Wildlife datasets and availability](phase-3-datasets.md) · [Coverage matrix](assets/phase-3/coverage.csv) · [Acquisition plan](phase-3-acquisition.md)
