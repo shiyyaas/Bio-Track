@@ -1,0 +1,21 @@
+target,scientific_name,4.0_IND,4.1_IND,mapped_4.0_name,card_train,card_validation,card_test,IND_ADS_label,interpretation
+Asian elephant,Elephas maximus,listed,listed,elephas maximus,8218,291,791,elephant,candidate
+Tiger,Panthera tigris,listed,listed,panthera tigris,815,197,165,tiger,candidate
+Leopard,Panthera pardus,listed,listed,panthera pardus,5019,340,52,leopard,candidate
+Wild boar,Sus scrofa,listed,listed,sus scrofa,645796,75903,14311,wild pig,candidate
+Lion-tailed macaque,Macaca silenus,,,,,,,,none
+Nilgiri tahr,Nilgiritragus hylocrius,,listed,,,,,,none
+Malabar grey hornbill,Ocyceros griseus,,,,,,,birds,broad
+Great hornbill,Buceros bicornis,,,,,,,birds,broad
+Small Indian civet,Viverricula indica,listed,listed,viverricula indica,608,152,162,small indian civet,candidate
+Stripe-necked mongoose,Urva vitticollis,,,,,,,,none
+Leopard cat,Prionailurus bengalensis,listed,listed,prionailurus bengalensis,5261,410,659,,none
+Nilgiri marten,Martes gwatkinsii,,,,,,,,none
+Brown palm civet,Paradoxurus jerdoni,listed,listed,paradoxurus jerdoni,144,5,,palm civet,broad
+Indian giant squirrel,Ratufa indica,listed,,ratufa,1,,,,none
+Gaur group,Bos gaurus,listed,listed,bos gaurus,6615,178,,gaur,candidate
+Dhole,Cuon alpinus,listed,listed,cuon alpinus,997,186,40,dhole,candidate
+Sloth bear,Melursus ursinus,listed,listed,melursus ursinus,23,,,sloth bear,candidate
+Sambar,Rusa unicolor,listed,listed,rusa unicolor,95848,10890,1810,sambar,candidate
+Chital,Axis axis,listed,listed,axis axis,2196,806,,chital,candidate
+Nilgiri langur,Semnopithecus johnii,,,,,,,langur,broad

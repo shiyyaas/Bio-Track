@@ -1,0 +1,28 @@
+file,source,url,audit_sha256
+README.md,Google SpeciesNet README.md,https://raw.githubusercontent.com/google/cameratrapai/3688c34a89db911fa9f43251b62811da8d3991c3/README.md,
+LICENSE,Google SpeciesNet LICENSE,https://raw.githubusercontent.com/google/cameratrapai/3688c34a89db911fa9f43251b62811da8d3991c3/LICENSE,
+ensemble_prediction_combiner.py,Google SpeciesNet ensemble_prediction_combiner.py,https://raw.githubusercontent.com/google/cameratrapai/3688c34a89db911fa9f43251b62811da8d3991c3/speciesnet/ensemble_prediction_combiner.py,
+geofence_utils.py,Google SpeciesNet geofence_utils.py,https://raw.githubusercontent.com/google/cameratrapai/3688c34a89db911fa9f43251b62811da8d3991c3/speciesnet/geofence_utils.py,
+classifier.py,Google SpeciesNet classifier.py,https://raw.githubusercontent.com/google/cameratrapai/3688c34a89db911fa9f43251b62811da8d3991c3/speciesnet/classifier.py,
+geofence_release_4.0.json,Google SpeciesNet geofence_release_4.0.json,https://raw.githubusercontent.com/google/cameratrapai/3688c34a89db911fa9f43251b62811da8d3991c3/data/model_package/4.0/geofence_release_4.0.json,f5f62a6c4e5b218859ca0dccc5af487e822f60a065a5e1756c7affbd02fd778c
+speciesnet_labels_4.0.txt,Google SpeciesNet speciesnet_labels_4.0.txt,https://raw.githubusercontent.com/google/cameratrapai/3688c34a89db911fa9f43251b62811da8d3991c3/data/model_package/4.0/speciesnet_labels_4.0.txt,10f76e1cb3dc000db81005317f559fc1200892a03c068c69a4b2783a3fb77196
+taxonomy_release_4.0.txt,Google SpeciesNet taxonomy_release_4.0.txt,https://raw.githubusercontent.com/google/cameratrapai/3688c34a89db911fa9f43251b62811da8d3991c3/data/model_package/4.0/taxonomy_release_4.0.txt,
+geofence_release_4.1.json,Google SpeciesNet geofence_release_4.1.json,https://raw.githubusercontent.com/google/cameratrapai/3688c34a89db911fa9f43251b62811da8d3991c3/data/model_package/4.1/geofence_release_4.1.json,a6b6e34e2b480cf20839d0a578cec1868fde11e63e9766167d509f7fb48c5df3
+speciesnet_labels_4.1.txt,Google SpeciesNet speciesnet_labels_4.1.txt,https://raw.githubusercontent.com/google/cameratrapai/3688c34a89db911fa9f43251b62811da8d3991c3/data/model_package/4.1/speciesnet_labels_4.1.txt,1c8437c79c6e1b8fdc6e3546727602120c0466787861cdb7b89df91dfb8c83a3
+taxonomy_release_4.1.txt,Google SpeciesNet taxonomy_release_4.1.txt,https://raw.githubusercontent.com/google/cameratrapai/3688c34a89db911fa9f43251b62811da8d3991c3/data/model_package/4.1/taxonomy_release_4.1.txt,
+addax,AddaxAI catalogue,https://docs.addaxai.com/docs/reference/model-zoo,
+bio,BioCLIP 2 model card,https://huggingface.co/imageomics/bioclip-2/raw/main/README.md,
+cam,Camtrap DP observations,https://camtrap-dp.tdwg.org/data/,
+gadot,Gadot et al. abstract,https://api.crossref.org/works/10.1049/cvi2.12318,
+beery,Beery et al. Table 1,https://arxiv.org/pdf/1807.04975,
+cal,Guo et al. temperature scaling,https://arxiv.org/pdf/1706.04599,
+wilds,Koh et al. iWildCam appendix,https://arxiv.org/pdf/2012.07421,
+idle,IDLE-OO dataset card,https://huggingface.co/datasets/imageomics/IDLE-OO-Camera-Traps/raw/main/README.md,
+bio2,BioCLIP 2 Table 7,https://proceedings.neurips.cc/paper_files/paper/2025/file/94da80cbfe870c1db958c88a8a27018c-Paper-Conference.pdf,
+D,DeepFaune New England Appendix,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12617260/fullTextXML,
+H,Independent platform evaluation abstract,https://api.crossref.org/works/10.1111/2041-210x.14044,
+taxonomy_utils.py,Google SpeciesNet taxonomy_utils.py,https://raw.githubusercontent.com/google/cameratrapai/3688c34a89db911fa9f43251b62811da8d3991c3/speciesnet/taxonomy_utils.py,
+v4.0.1a.md,Google SpeciesNet v4.0.1a.md,https://raw.githubusercontent.com/google/cameratrapai/3688c34a89db911fa9f43251b62811da8d3991c3/model_cards/v4.0.1a.md,3de8c63f466be6f1ca058d9ebc4616268b84aebd7fd082320ebcf353194fd3ad
+mapping,Google SpeciesNet mapping,https://raw.githubusercontent.com/google/cameratrapai/3688c34a89db911fa9f43251b62811da8d3991c3/data/model_package/4.1/speciesnet_4.0_to_4.1_mapping.txt,c9b5b46872672b61b9feaead81b0e1a180d7474531e4e755b0081caccd168228
+make_4_0_to_4_1_mapping.py,Google SpeciesNet make_4_0_to_4_1_mapping.py,https://raw.githubusercontent.com/google/cameratrapai/3688c34a89db911fa9f43251b62811da8d3991c3/speciesnet/scripts/make_4_0_to_4_1_mapping.py,
+zoo,AddaxAI public catalogue data,https://docs.addaxai.com/assets/js/2bc99954.419e6401.js,09b104aa771f3d0664d66b719b057325c0808247252516b6c10530b745376b53

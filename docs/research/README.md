@@ -1,5 +1,7 @@
 # BioTrack research plan
 
+[Phase 6 · Species classification and identification](phase-6-identification.md) · [Evidence and methods](phase-6-methods.md) · [Kerala trial](phase-6-trial.md)
+
 [Phase 5 · Wildlife detection and tracking](phase-5-detection.md) · [Evidence and methods](phase-5-methods.md) · [Field benchmark](phase-5-benchmark.md)
 
 [Phase 4 · Existing solutions and competitors](phase-4-competitors.md) · [Evidence matrix](assets/phase-4/matrix.csv) · [Comparative trial](phase-4-trial.md)
