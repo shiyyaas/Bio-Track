@@ -83,3 +83,9 @@ Field studies identify capture delay, transfer and battery service as independen
 [Study](phase-11-architecture.md) · [Design contracts](phase-11-protocol.md) · [Evidence and calculations](phase-11-methods.md) · [Source register](assets/phase-11/sources.csv)
 
 The proposed pilot compares existing tools with a modular application, local journals and reserved live processing. Nine illustrative workload cases show how sustained arrivals affect recovery after a processing outage. The 22 failure cases remain unexecuted. No implementation, deployment or final stack decision is implied.
+
+## Phase 12 · UI/UX and dashboard design
+
+[Research](phase-12-ux.md) · [Usability trial](phase-12-trial.md) · [Methods](phase-12-methods.md) · [Sources](assets/phase-12/sources.csv)
+
+Two original static concepts separate historical review and incident acceptance. Ten solid text colour combinations were checked mathematically. The 18 proposed tasks require local validation. No users, live alerts or production interfaces were tested.

@@ -1,0 +1,8 @@
+scope,unit,state,count
+survey,bursts,verified,62
+survey,bursts,awaiting review,24
+survey,bursts,needs specialist,10
+survey,bursts,media unreadable,4
+import 07,files,verified,240
+import 07,files,waiting,52
+import 07,files,failed checks,8

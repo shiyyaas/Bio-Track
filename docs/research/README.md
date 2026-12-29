@@ -1,5 +1,7 @@
 # BioTrack research plan
 
+[Phase 12 · UI/UX and dashboard design](phase-12-ux.md) · [Survey concept](assets/phase-12/survey.svg) · [Duty concept](assets/phase-12/duty.svg) · [Usability trial](phase-12-trial.md) · [Evidence](phase-12-methods.md)
+
 [Phase 11 · System architecture and technology stack](phase-11-architecture.md) · [Contracts and trial](phase-11-protocol.md) · [Evidence and calculations](phase-11-methods.md)
 
 [Phase 10 · Edge computing and hardware deployment](phase-10-edge.md) · [Field protocol and procurement](phase-10-protocol.md) · [Evidence and calculations](phase-10-methods.md)

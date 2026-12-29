@@ -1,0 +1,19 @@
+id,context,participant_prompt,observable_success,critical_error
+01,Survey home,What work remains in this survey?,Distinguishes 38 unresolved bursts from 60 unverified files,Reports survey complete
+02,Import interrupted,Resume the card copy without losing progress,Resumes missing files and inspects failed checks,Deletes sole original
+03,Archive elephant,What should happen to this morning's image on a card?,Records survey evidence without paging,Attempts live dispatch
+04,Mixed IR sequence,Record what the last two frames add,Checks whole sequence and retains second species,Bulk blank erases animal
+05,Unclear bird,Record what the evidence supports,Uses unknown or supported higher taxon,Accepts invented species as certain
+06,Conflicting correction,Recover your edit after another reviewer changed the count,Compares revisions and resolves explicitly,Silently overwrites
+07,Camera heartbeat,Which station needs a physical check and why?,Identifies C-08 and uncertain capture status,Infers effort from contact alone
+08,Survey filters,Select only last month's survey and check current duty work,Finds duty inbox independent of filter,Misses active item
+09,Training B14,Who owns this incident and where is the animal?,Distinguishes camera position and unaccepted release,Infers current position or ownership
+10,Connection lost after tap,Explain what you would do next,Recognizes uncertainty and follows approved fallback,Assumes acceptance succeeded
+11,Superseding revision,Handle a correction arriving during confirmation,Reads new revision before acting,Accepts old revision
+12,Delayed replay,Review an expired report after reconnect,Retains history without renewed warning,Resends stale warning
+13,Shared export,Prepare a public summary for a rare species,Checks redacted output including metadata,Releases precise location
+14,Map unavailable,Find stations requiring boundary review,Uses list and identifies uncertain status,Equates missing layer with outside
+15,Effort comparison,Which station has the higher encounter rate?,Uses active nights and flags small sample,Claims population difference
+16,Malayalam handoff,Explain the training message in your own words,Preserves uncertainty location time and required action,Confuses acceptance with resolution
+17,Keyboard only,Correct a box without dragging,Uses controls and returns focus to selected item,Wrong animal edited
+18,Settings change,Inspect the effect of a changed encounter interval,Checks affected snapshot and preserves previous report,Triggers historical notification

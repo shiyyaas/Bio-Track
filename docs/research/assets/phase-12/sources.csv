@@ -1,0 +1,22 @@
+key,evidence,url
+wcag,guidance or documentation,https://www.w3.org/TR/WCAG22/
+status,guidance or documentation,https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html
+drag,guidance or documentation,https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html
+charts,guidance or documentation,https://www.w3.org/WAI/tutorials/images/complex/
+alerts,guidance or documentation,https://www.w3.org/WAI/ARIA/apg/patterns/alert/
+lang,guidance or documentation,https://www.w3.org/International/questions/qa-html-language-declarations
+gov,guidance or documentation,https://guidelines.india.gov.in/
+test,guidance or documentation,https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing
+bias,paper abstract,https://arxiv.org/abs/2102.09692
+addax,guidance or documentation,https://connect.addaxai.com/upload-sd-card/
+desktop,guidance or documentation,https://addaxdatascience.com/addaxai/
+wild,guidance or documentation,https://www.wildlifeinsights.org/get-started
+design,guidance or documentation,https://design-system.service.gov.uk/components/notification-banner/
+map,guidance or documentation,https://leafletjs.com/examples/accessibility/
+vis,guidance or documentation,https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/
+seq,guidance or documentation,https://www.wildlifeinsights.org/get-started/identify-images/sequence-projects
+tools,guidance or documentation,https://www.wildlifeinsights.org/get-started/identify-images/other-tools
+indic,guidance or documentation,https://www.w3.org/TR/ilreq/
+hci,paper abstract,https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/
+diel,paper full text,https://pmc.ncbi.nlm.nih.gov/articles/PMC13107271/
+interaction,paper full text,https://pmc.ncbi.nlm.nih.gov/articles/PMC12823160/

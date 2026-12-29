@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="700" viewBox="0 0 1120 700" font-family="DejaVu Sans, sans-serif"><title>BioTrack synthetic survey workspace</title>
+<rect x="0" y="0" width="1120" height="700" rx="0" fill="#F1F5F2"/>
+<rect x="0" y="0" width="1120" height="75" rx="0" fill="#112F32"/>
+<text x="32" y="47" font-size="25" font-weight="700" fill="#FFFFFF">BioTrack</text>
+<text x="211" y="46" font-size="17" font-weight="400" fill="#FFFFFF">Survey     /     Review     /     Cameras     /     Map     /     Reports</text>
+<text x="934" y="46" font-size="16" font-weight="700" fill="#AFEBCB">TRAINING DATA</text>
+<text x="32" y="130" font-size="32" font-weight="700" fill="#112F32">Survey overview</text>
+<text x="32" y="165" font-size="17" font-weight="400" fill="#435E62">Demo forest   /   1–30 June   /   Capture time in IST</text>
+<rect x="770" y="99" width="318" height="64" rx="12" fill="#086252"/>
+<text x="794" y="126" font-size="16" font-weight="700" fill="#FFFFFF">Duty inbox   ·   1 open incident</text>
+<text x="794" y="149" font-size="15" font-weight="400" fill="#FFFFFF">Separate from survey filters</text>
+<rect x="32" y="195" width="650" height="302" rx="12" fill="#FFFFFF"/>
+<text x="56" y="235" font-size="22" font-weight="700" fill="#112F32">Where review is needed</text>
+<text x="56" y="266" font-size="16" font-weight="400" fill="#435E62">100 bursts   /   mutually exclusive review states</text>
+<text x="56" y="313" font-size="16" font-weight="400" fill="#112F32">Verified</text>
+<rect x="235" y="298" width="310" height="18" rx="4" fill="#086252"/>
+<text x="604" y="314" font-size="17" font-weight="700" fill="#112F32">62</text>
+<text x="56" y="359" font-size="16" font-weight="400" fill="#112F32">Awaiting review</text>
+<rect x="235" y="344" width="120" height="18" rx="4" fill="#48678B"/>
+<text x="604" y="360" font-size="17" font-weight="700" fill="#112F32">24</text>
+<text x="56" y="405" font-size="16" font-weight="400" fill="#112F32">Needs specialist</text>
+<rect x="235" y="390" width="50" height="18" rx="4" fill="#913915"/>
+<text x="604" y="406" font-size="17" font-weight="700" fill="#112F32">10</text>
+<text x="56" y="451" font-size="16" font-weight="400" fill="#112F32">Media unreadable</text>
+<rect x="235" y="436" width="20" height="18" rx="4" fill="#626571"/>
+<text x="604" y="452" font-size="17" font-weight="700" fill="#112F32">4</text>
+<rect x="705" y="195" width="383" height="302" rx="12" fill="#FFFFFF"/>
+<text x="729" y="235" font-size="22" font-weight="700" fill="#112F32">Import  07</text>
+<text x="729" y="267" font-size="16" font-weight="700" fill="#086252">Archive only   /   No alerts</text>
+<text x="729" y="314" font-size="19" font-weight="700" fill="#112F32">240 of 300 files verified</text>
+<text x="729" y="345" font-size="16" font-weight="400" fill="#435E62">52 waiting   ·   8 failed checks</text>
+<text x="729" y="381" font-size="16" font-weight="400" fill="#435E62">Last sync  18:04 IST</text>
+<rect x="729" y="414" width="335" height="54" rx="12" fill="#086252"/>
+<text x="799" y="448" font-size="17" font-weight="700" fill="#FFFFFF">Inspect failed files</text>
+<rect x="32" y="521" width="1056" height="148" rx="12" fill="#FFFFFF"/>
+<text x="56" y="559" font-size="20" font-weight="700" fill="#112F32">Camera exceptions</text>
+<text x="56" y="602" font-size="15" font-weight="400" fill="#435E62">Station</text>
+<text x="56" y="636" font-size="17" font-weight="700" fill="#112F32">C–08</text>
+<text x="240" y="602" font-size="15" font-weight="400" fill="#435E62">Last contact</text>
+<text x="240" y="636" font-size="17" font-weight="700" fill="#112F32">18:04 IST</text>
+<text x="463" y="602" font-size="15" font-weight="400" fill="#435E62">Last usable image</text>
+<text x="463" y="636" font-size="17" font-weight="700" fill="#112F32">Yesterday  07:12</text>
+<text x="742" y="602" font-size="15" font-weight="400" fill="#435E62">Next check</text>
+<text x="742" y="636" font-size="17" font-weight="700" fill="#112F32">Inspect view and storage</text>
+</svg>
