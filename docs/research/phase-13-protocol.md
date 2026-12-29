@@ -16,7 +16,7 @@ Use the [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework) func
 
 ## 2. Access and disposal
 
-Use named accounts and purpose-limited access. Survey reviewers receive cleared derivatives. A small designated team handles quarantined originals. Duty users receive only current information needed for the incident. Researchers get approved snapshots. Support staff receive sanitized diagnostics. Maintain separate authority to approve a release. Revoke access on assignment changes and log any exceptional access with reason and expiry.
+Use named accounts and purpose-limited access. Survey reviewers receive cleared derivatives. A small designated team handles quarantined originals. Duty users receive only current information needed for the incident. Researchers get approved snapshots, may import and correct their permitted project archives, and may see cleared redacted historical project incident context. Public accounts are limited to published material; no elevated access by self-registration. Support staff receive sanitized diagnostics. Maintain separate authority to approve a release. Revoke access on assignment changes and log any exceptional access with reason and expiry.
 
 For requests or complaints provide an accessible offline channel alongside digital contact. Verify identity proportionately without requiring new face recognition. Use approximate time and area to narrow a search privately. Do not expose other people's presence. Record the decision, redactions, appeal route and response time. A deletion request triggers review of active law, holds and linked derivatives. Communicate what can be deleted, what must remain and why.
 

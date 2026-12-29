@@ -1,0 +1,31 @@
+capability,existing_kerala,gap_size,recommendation,admin,researcher,public,reason,source_ids
+Camera-trap bulk import of images and video,None found,Large,Build,Y,Y,N,"No Kerala platform ingests survey archives; REACH is permits, HAWK is offences, BIOMIS is PBR records","S11,S16,S18"
+"Blank, animal, person and vehicle filtering",Local AI edge systems,Large,Build,Y,Y,N,Edge prototypes exist but none exposes a reviewable bulk-import pipeline,"S5,S25,S27"
+Regional species identification with an unknown class,GEC Idukki and Rajagiri prototypes,Large,Build,Y,Y,N,No Kerala system exposes a species model with a documented label set and unknown handling,"S5,S25"
+Track and count animals within a burst,None found,Large,Build,Y,Y,N,Local systems alert on presence; counting and duplicate suppression across frames are not documented,"S4,S5"
+Effort-aware RAI and occupancy metrics,M-STrIPES records patrol effort only,Large,Build,Y,Y,P,"No Kerala camera-trap analytics with active trap nights, downtime and encounter interval",S23
+Ecological dashboards and trend views,HAWK dashboards are enforcement; BIOMIS is records,Large,Build,Y,Y,P,No biodiversity analytics dashboard found,"S11,S18"
+GIS maps and spatial layers,KSDI and Forest GeoPortal,Medium,Integrate,Y,Y (masked),P (masked),Reuse state base layers; do not duplicate the geodetic stack,S21
+Historical playback of detections,None found,Medium,Build,Y,Y,N,Not documented in any Kerala system,"S1,S9"
+Species encyclopedia with Malayalam names,BIOMIS and India Biodiversity Portal,Medium,Integrate,Y,Y,Y,Reuse names and vernacular content; add the 2022 schedule and local status,"S18,S19,S34"
+Reports and standard exports,HAWK Excel and REACH repository,Medium,Build,Y,Y,N,No Camtrap DP or Darwin Core export found,"S11,S16"
+Researcher registration and approval,REACH,Small,Integrate,Y,Y,N,REACH already owns the institutional approval workflow,S16
+Student and public curated access,BIOMIS and IBP are public but not camera-trap derived,Large,Build,Y,P,Y,No tiered access model found for camera-trap research data,"S18,S34"
+Sensitive location protection,KFD geo-tag enforcement; HAWK is CERT-In certified,Medium,Build,Y,Y (masked),N,Illegal geo-tagging shows the risk; masking rules are not productised,"S11,S37"
+Detection-to-alert early warning,"WildWatch, Mission RTM, local AI",Small,Integrate,Y,N,N,Crowded space; integration beats another alerting stack,"S3,S9"
+"Incident acknowledgement, escalation and resolution",WildWatch,Small,Integrate,Y,N,N,WildWatch already tracks ongoing to completed and routes to DFEOC and RRT,"S9,S10"
+Offence and mortality hand-off,"HAWK, SHIKRA, WAMAF",Small,Integrate,Y,N,N,These are statutory records; BioTrack must not duplicate them,"S11,S14,S15"
+Research permit workflow,REACH,Small,Integrate,Y,Y,N,Link to REACH rather than rebuild approvals,S16
+Camera health and downtime,Not in Kerala systems; AddaxAI Connect,Medium,Build,Y,Y,N,Needed for honest effort denominators,S1
+Offline edge processing,Mankulam (reported) and KAU,Medium,Build,Y,Y,N,Connectivity is the binding constraint at fringe sites,"S5,S26"
+Audit trail and e-signature,HAWK,Small,Adopt,Y,Y,N,Reuse the audit and signing pattern for review history,S11
+Predictive corridor forecasting,None,Large,Defer,P,P,N,No validated Kerala model; CORE already defers this,S1
+Individual animal re-identification,Rajagiri patent,Large,Defer,P,P,N,Patent exists but no field-validated tool,S25
+Population estimation,M-STrIPES is not an estimator,Large,Defer,N,P,N,Requires design and field data; avoid overclaiming,S23
+Drone integration,Vadasserikkara plan,Medium,Defer,P,N,N,"Agency-led, not a research data source yet",S8
+Bioacoustic monitoring,None found,Large,Defer,N,P,N,No Kerala capability identified,S1
+A second general incident-reporting app,WildWatch and the call centre,n/a,Avoid,N,N,N,Duplicates a live public service and splits incident records,"S9,S10"
+A parallel offence or mortality register,"HAWK, SHIKRA and WAMAF",n/a,Avoid,N,N,N,Statutory records already exist; a private copy creates conflicting truth,"S11,S14,S15"
+Precise sensitive coordinates in public maps or exports,KFD geo-tag enforcement,n/a,Avoid,N,N,N,Published locations endanger wildlife and are already an enforcement concern,S37
+Dispatching real alerts from research imports,WildWatch and Mission RTM,n/a,Avoid,N,N,N,Historical uploads must never trigger emergency notifications; only live detections route to responders,S9
+A state-first or unique early-warning claim,Multiple operating systems,n/a,Avoid,N,N,N,The space is populated; the claim would be false and would damage trust,"S1,S2,S3"

@@ -6,6 +6,8 @@
 
 The [local solutions companion](phase-4-kerala-solutions.md) adds a targeted web search of Kerala institutional and government sources, historical official reports and one news report. See the [source register with access and reuse limits](assets/phase-4/kerala-sources.csv) and [executed searches](assets/phase-4/kerala-search.csv). No exhaustive screening total was recorded. Full text or indexed excerpts were used as explicitly documented; authenticated product functions, APIs and current operational status were not tested. The local sources supplement rather than alter the original international comparison and calculations.
 
+The expanded [Phase 4b methods](phase-4-kerala-methods.md), [study](phase-4-kerala-deep-dive.md) and [asset bundle](assets/phase-4-kerala/) were restored from the research branch. Their original evidence remains distinct from this initial search and from the later reuse investigation.
+
 ## Scope and evidence strength
 
 Desk review on 28 December 2026 using the workspace clock. Earlier studies covered regional survey practice, incident response, data rights and model concepts. The remaining decision was whether existing workflows could already serve BioTrack. We included named alternatives from the Phase 3 discussion and added overlapping platforms and integration options found in their documentation. Hardware, software components and operating programmes have different roles.

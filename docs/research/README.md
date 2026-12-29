@@ -19,7 +19,7 @@ Each phase has up to three documents: a **study** that states a decision, an **e
 | 1 | Camera trapping and conservation in Kerala | [study](phase-1-kerala.md) | [search log](phase-1-methods.md) · [field companion](phase-1-field.md) | [baseline protocol](01-baseline.md) | [assets](assets/phase-1/) |
 | 2 | Human–wildlife conflict and early warning | [study](phase-2-conflict.md) | [methods](phase-2-methods.md) | [pilot protocol](phase-2-pilot.md) | [assets](assets/phase-2/) |
 | 3 | Wildlife datasets and availability | [study](phase-3-datasets.md) | [methods](phase-3-methods.md) · [species audit](phase-3-species-audit.md) | [acquisition plan](phase-3-acquisition.md) | [assets](assets/phase-3/) |
-| 4 | Existing solutions and competitors | [study](phase-4-competitors.md) · [Kerala solutions](phase-4-kerala-solutions.md) | [methods](phase-4-methods.md) | [comparative trial](phase-4-trial.md) | [assets](assets/phase-4/) |
+| 4 | Existing solutions and competitors | [study](phase-4-competitors.md) · [Kerala initial inventory](phase-4-kerala-solutions.md) · [25-system deep dive](phase-4-kerala-deep-dive.md) | [methods](phase-4-methods.md) · [Kerala methods](phase-4-kerala-methods.md) | [comparative trial](phase-4-trial.md) | [assets](assets/phase-4/) |
 | 5 | Wildlife detection and tracking | [study](phase-5-detection.md) | [methods](phase-5-methods.md) | [field benchmark](phase-5-benchmark.md) | [assets](assets/phase-5/) |
 | 6 | Species classification and identification | [study](phase-6-identification.md) | [methods](phase-6-methods.md) | [Kerala trial](phase-6-trial.md) | [assets](assets/phase-6/) |
 | 7 | Ecological analytics and biodiversity metrics | [study](phase-7-ecology.md) | [methods](phase-7-methods.md) | [calculation rules](phase-7-protocol.md) | [assets](assets/phase-7/) |
@@ -30,7 +30,7 @@ Each phase has up to three documents: a **study** that states a decision, an **e
 | 12 | UI/UX and dashboard design | [study](phase-12-ux.md) | [methods](phase-12-methods.md) | [usability trial](phase-12-trial.md) | [assets](assets/phase-12/) |
 | 13 | Privacy, security, ethics and law | [study](phase-13-privacy.md) | [legal review](phase-13-law.md) | [incident procedure](phase-13-protocol.md) | [assets](assets/phase-13/) |
 | 14 | Testing, evaluation and validation | [study](phase-14-testing.md) | [methods](phase-14-methods.md) | [validation protocol](phase-14-protocol.md) | [assets](assets/phase-14/) |
-| 15 | Software reuse and self-hosted integration | [study](phase-15-reuse.md) | [methods](phase-15-methods.md) | [integration plan](phase-15-integration.md) | [assets](assets/phase-15/) |
+| 15 | Software reuse and self-hosted integration | [study](phase-15-reuse.md) | [methods](phase-15-methods.md) | [integration plan](phase-15-integration.md) · [readiness gates](phase-15-readiness.md) | [assets](assets/phase-15/) |
 
 ## Phase 0 · Scoping review and study design
 

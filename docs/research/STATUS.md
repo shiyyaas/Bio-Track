@@ -65,7 +65,7 @@ These block whole groups of phases. They are ordered roughly by how cheaply they
 
 ### G10 — open
 
-[Phase 15](phase-15-reuse.md) found that the closest regional classifier is CC BY-NC 4.0, that several useful components are AGPL-3.0, and that the BioTrack repository itself has no licence. A written opinion must cover government use, redistribution to another department, network use and GPL process boundaries. The M0 gate in the [integration plan](phase-15-integration.md) blocks implementation until this is resolved.
+[Phase 15](phase-15-reuse.md) found that the closest regional classifier is CC BY-NC 4.0, that several useful components are AGPL-3.0, and that the BioTrack repository itself has no licence. A written opinion must cover government use, redistribution to another department, network use and GPL process boundaries. The [implementation gate checklist](phase-15-readiness.md) separates provisional approved candidates from blocked and review-only components. The owner must choose the repository licence and authorize any legal exception; do not add a licence on their behalf without approval. Model evaluation G2/G3 remains open until a permitted, representative local reference set is available. M0 remains the implementation and distribution gate; isolated synthetic research tests may continue under permitted terms. No production distribution or field claim is authorized.
 
 ## 4. What needs no partner and can start now
 
@@ -74,7 +74,7 @@ These block whole groups of phases. They are ordered roughly by how cheaply they
 
 ### Kerala-specific competitor follow-up
 
-The [initial local solutions inventory](phase-4-kerala-solutions.md) is complete as a limited desk pass. Remaining Phase 4 work: verify deployment status and operators; expand the Kerala project inventory; obtain authorized interfaces, licences and walkthroughs; compare research/public access and operational warning features separately; test permitted integration and document adopt/integrate/build decisions. No local system was tested and no phase evidence state changes.
+The [initial local solutions inventory](phase-4-kerala-solutions.md) and [restored 25-system deep dive](phase-4-kerala-deep-dive.md) are complete as desk research, including original assets, methods and source register. The access decisions have been reconciled into CORE.md. Government integrations remain optional. Remaining Phase 4 work: verify deployment status and operators; expand the Kerala project inventory; obtain authorized interfaces, licences and walkthroughs; compare research/public access and operational warning features separately; test permitted integration and document adopt/integrate/build decisions. No local system was tested and no phase evidence state changes.
 
 ## 5. Honest bottom line
 

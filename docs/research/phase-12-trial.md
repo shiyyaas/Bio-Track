@@ -41,4 +41,4 @@ Store anonymized codes in the worksheet. Keep consent records separately under a
 
 ### Product scope alignment (29 December 2026)
 
-Extend the proposed trial with anonymous public species/statistics exploration, researcher registration and approval/rejection, scoped research graph/map/export tasks, and admin camera and incident tasks. Verify that researcher and public accounts cannot access operational controls or sensitive records. Test both authorized warning initiation paths using isolated test recipients only. Record per-role task completion, errors and denied-access outcomes separately.
+Extend the proposed trial with public species/statistics exploration and limited self-registration, researcher registration and local approval/rejection, scoped historical archive import/correction, redacted historical incident context, research graph/map/export tasks, and admin camera and incident tasks. Verify that researcher and public accounts cannot access operational controls or sensitive records. Test both authorized warning initiation paths using isolated test recipients only. Record per-role task completion, errors and denied-access outcomes separately.

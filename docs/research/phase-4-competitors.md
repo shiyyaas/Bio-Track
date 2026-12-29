@@ -4,7 +4,7 @@
 
 [Evidence matrix](assets/phase-4/matrix.csv) · [Source register](assets/phase-4/sources.csv) · [Comparative trial](phase-4-trial.md) · [Methods and costs](phase-4-methods.md)
 
-**Kerala-specific follow-up (29 December 2026):** [Initial comparison of local solutions](phase-4-kerala-solutions.md) documents AI warning projects, BIOMIS, the Forest Department research application platform, and official GIS systems. Compare these against BioTrack before implementing overlapping features. Current operation and integration remain unverified.
+**Kerala-specific follow-up (29 December 2026):** [Initial comparison of local solutions](phase-4-kerala-solutions.md) documents AI warning projects, BIOMIS, the Forest Department research application platform, and official GIS systems. Compare these against BioTrack before implementing overlapping features. Current operation and integration remain unverified. For the expanded 25-system inventory, matrices and diagrams, see the [restored detailed Kerala comparison](phase-4-kerala-deep-dive.md); its historical integration proposals are constrained by [Phase 15](phase-15-reuse.md).
 
 ## What changes for BioTrack?
 

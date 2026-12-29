@@ -76,4 +76,4 @@ The [register](assets/phase-13/sources.csv) distinguishes official texts, archiv
 
 ### Product scope alignment (29 December 2026)
 
-The [updated product access scope](../../CORE.md#users-access-and-deployment) requires approval of researchers and anonymous public education. This is a product decision, not a legal conclusion or authorization to disclose data; the legal review and outstanding permission checks still apply.
+The [updated product access scope](../../CORE.md#users-access-and-deployment) requires local approval of researchers and public education with limited self-registration. This is a product decision, not a legal conclusion or authorization to disclose data; the legal review and outstanding permission checks still apply.

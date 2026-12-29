@@ -50,4 +50,4 @@ Ratios cover solid fill values only. Zoom, browser rendering, glare, interactive
 
 ### Product scope alignment (29 December 2026)
 
-The [updated product scope](../../CORE.md#users-access-and-deployment) includes anonymous public education, approved researcher analytics and Forest Department administration. The existing UX research does not establish usability or access safety for all three experiences.
+The [updated product scope](../../CORE.md#users-access-and-deployment) includes public education with limited self-registration, approved researcher archive import/review and analytics and Forest Department administration. The existing UX research does not establish usability or access safety for all three experiences.

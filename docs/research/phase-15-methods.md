@@ -2,6 +2,8 @@
 
 [Study](phase-15-reuse.md) · [Component register](assets/phase-15/components.csv) · [Kerala availability](assets/phase-15/kerala-availability.csv) · [Integration plan](phase-15-integration.md)
 
+**Readiness follow-up:** [Gate checklist](phase-15-readiness.md) separates code/weight/data licence decisions and Kerala footage validation from the previously passed synthetic probes. No newly measured wildlife results or legal approvals have been obtained.
+
 ## Scope
 
 This pass asks a narrower question than [Phase 4](phase-4-competitors.md) or [Phase 11](phase-11-architecture.md): which software, models, libraries and data can be downloaded, legally reused, modified and self-hosted by BioTrack? It adds a source-availability audit of 16 Kerala systems, a 64-row reuse register, 55 repository licence lookups, 20 search entries and six small integration probes. It does not rerun the product comparison, the detection benchmark or the field trial.

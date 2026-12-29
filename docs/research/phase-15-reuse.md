@@ -16,6 +16,8 @@
 | **I** | Inferred from two or more sources; the inference is named in the text. |
 | **U** | Unknown or not publicly documented. Absence of evidence, not evidence of absence. |
 
+**Readiness:** [Remaining validation and licence gates](phase-15-readiness.md) records the exact open items, approved candidate policy and evidence required before deployment. The core access model is [CORE.md](../../CORE.md#users-access-and-deployment); no mandatory government-system API or hosted service is permitted.
+
 ## 1. Executive summary
 
 - **Kerala offers no reusable code.** Sixteen state or state-relevant systems were audited. None has a public repository, and none states a licence that permits modification or redistribution (V/U). M-STrIPES is the only one with downloadable software, and it is a closed desktop installer plus Android app (V).

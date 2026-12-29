@@ -25,7 +25,7 @@
 
 **Acceptance.** 100% of core components have a resolved licence; zero blocked licences in the core; the repository is no longer `NONE` on GitHub.
 
-**Stop.** A core component has no licence or a non-commercial restriction that cannot be resolved. Replace it before writing code.
+**Stop.** A core component has no licence or a non-commercial restriction that cannot be resolved. Replace it before production implementation or distribution. Isolated research tests using already permitted components may proceed without an unresolved dependency. See [readiness checklist](phase-15-readiness.md).
 
 ### M1 · Offline import and exchange (2–4 weeks)
 
@@ -39,7 +39,7 @@
 
 ### M2 · AI baseline (4–8 weeks)
 
-**Actions.** Run MegaDetector and SpeciesNet on a labelled Kerala test set. Freeze weights, thresholds and preprocessing. Record blank filtering, animal recall, species top-1 and top-3, night performance and throughput. Compare a CPU-only host with an optional GPU.
+**Actions.** Run MegaDetector and SpeciesNet on a permitted labelled Kerala test set; follow the [readiness checklist](phase-15-readiness.md) and the Phase 3, 5 and 6 protocols. Freeze weights, thresholds and preprocessing. Record blank filtering, animal recall, species top-1 and top-3, night performance and throughput. Compare a CPU-only host with an optional GPU.
 
 **Output.** A benchmark table with denominators, intervals and hardware.
 
@@ -69,7 +69,7 @@
 
 ### M5 · Alerts and acknowledgement (12–16 weeks)
 
-**Actions.** Build the local alert queue, deduplication, cooldown, acknowledgement and escalation. Use Apprise and a self-hosted Gotify instance. Use test recipients only.
+**Actions.** Build automatic policy-authorized and manual duty-officer warning paths using a common local alert queue, deduplication, cooldown, acknowledgement and escalation. Use Apprise and a self-hosted Gotify instance. Use test recipients only.
 
 **Output.** An alert log with queue, release and acknowledgement times.
 
@@ -79,7 +79,7 @@
 
 ### M6 · Three-tier web and shadow pilot (14–20 weeks)
 
-**Actions.** Configure Keycloak and Casbin for administrator, approved researcher and student/public. Apply sensitive-species masking. Run a shadow pilot beside the existing process, with no live dispatch.
+**Actions.** Configure Keycloak and Casbin for administrator, approved researcher and student/public, including limited public self-registration, local researcher approval with optional REACH reference, scoped historical import/review/correction and redacted historical project incident context. Test denials for live operations, warning dispatch, unapproved projects and privilege escalation. Apply sensitive-species masking. Run a shadow pilot beside the existing process, with no live dispatch.
 
 **Output.** A role-tested interface and a pilot report.
 

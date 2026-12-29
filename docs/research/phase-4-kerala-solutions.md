@@ -6,6 +6,8 @@
 
 This is a preliminary desk inventory checked on 29 December 2026. It adds named Kerala projects and platforms to the international comparison. No protected account was accessed, project owner interviewed, software executed, live camera connected, alert sent or API integration tested. Current availability and deployment status are unknown where only a historical record or announcement exists.
 
+**Expanded research restored:** [Detailed 25-system comparison](phase-4-kerala-deep-dive.md), [methods and sources](phase-4-kerala-methods.md) and [comparison assets](assets/phase-4-kerala/) extend this initial inventory. [Phase 15](phase-15-reuse.md) governs the independent self-hosted approach; access rules are in [CORE.md](../../CORE.md).
+
 ## 1. At a glance
 
 | Area | Existing Kerala capability | What BioTrack must establish |
