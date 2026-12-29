@@ -1,5 +1,7 @@
 # BioTrack research plan
 
+[Phase 9 · Real-time alerts and connectivity](phase-9-alerts.md) · [Field protocol](phase-9-protocol.md) · [Evidence and replay](phase-9-methods.md)
+
 [Phase 8 · GIS and spatial wildlife analytics](phase-8-gis.md) · [Kerala map](assets/phase-8/kerala.svg) · [Field protocol](phase-8-protocol.md) · [Evidence and reproduction](phase-8-methods.md)
 
 [Phase 7 · Ecological analytics and biodiversity metrics](phase-7-ecology.md) · [Calculation rules](phase-7-protocol.md) · [Evidence and reproduction](phase-7-methods.md)

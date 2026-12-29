@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="440" viewBox="0 0 920 440">
+<title>Two channels can share the same outage</title><rect width="920" height="440" fill="#f5f9f8"/><g font-family="sans-serif">
+<text x="26" y="38" font-size="24" fill="#153544">Two channels can share the same outage</text>
+<text x="26" y="67" font-size="15" fill="#153544">Illustration   •   When the shared link works, A misses 10% and B misses 20% independently</text>
+<text x="30" y="121" font-size="15" fill="#153544">0% shared outage</text>
+<rect x="220" y="100" width="28.0" height="16" fill="#406689"/>
+<text x="255.0" y="113" font-size="14" fill="#406689">2%</text>
+<rect x="220" y="120" width="28.0" height="16" fill="#a34c26"/>
+<text x="255.0" y="133" font-size="14" fill="#a34c26">2%</text>
+<text x="30" y="175" font-size="15" fill="#153544">5% shared outage</text>
+<rect x="220" y="154" width="48.72" height="16" fill="#406689"/>
+<text x="275.72" y="167" font-size="14" fill="#406689">3.48%</text>
+<rect x="220" y="174" width="96.60000000000001" height="16" fill="#a34c26"/>
+<text x="323.6" y="187" font-size="14" fill="#a34c26">6.9%</text>
+<text x="30" y="229" font-size="15" fill="#153544">10% shared outage</text>
+<rect x="220" y="208" width="74.48" height="16" fill="#406689"/>
+<text x="301.48" y="221" font-size="14" fill="#406689">5.32%</text>
+<rect x="220" y="228" width="165.20000000000002" height="16" fill="#a34c26"/>
+<text x="392.20000000000005" y="241" font-size="14" fill="#a34c26">11.8%</text>
+<text x="30" y="283" font-size="15" fill="#153544">20% shared outage</text>
+<rect x="220" y="262" width="141.12" height="16" fill="#406689"/>
+<text x="368.12" y="275" font-size="14" fill="#406689">10.08%</text>
+<rect x="220" y="282" width="302.40000000000003" height="16" fill="#a34c26"/>
+<text x="529.4000000000001" y="295" font-size="14" fill="#a34c26">21.6%</text>
+<text x="30" y="337" font-size="15" fill="#153544">40% shared outage</text>
+<rect x="220" y="316" width="334.88" height="16" fill="#406689"/>
+<text x="561.88" y="329" font-size="14" fill="#406689">23.92%</text>
+<rect x="220" y="336" width="576.8000000000001" height="16" fill="#a34c26"/>
+<text x="803.8000000000001" y="349" font-size="14" fill="#a34c26">41.2%</text>
+<text x="28" y="391" font-size="16" fill="#406689">Blue   /   Multiply marginal miss rates</text>
+<text x="400" y="391" font-size="16" fill="#a34c26">Orange   /   Account for the shared link</text>
+<text x="28" y="419" font-size="15" fill="#153544">Bars show the probability that both paths miss the deadline. These are hypothetical probabilities.</text>
+</g></svg>

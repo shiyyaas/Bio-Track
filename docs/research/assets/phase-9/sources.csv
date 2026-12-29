@@ -1,0 +1,32 @@
+id,type,source,url
+jica,field or institutional report,RESOLVE JICA WBFD proof of concept February 2024,https://www.jica.go.jp/about/dx/project/detail/__icsFiles/afieldfile/2024/04/30/JICA_WBFD_PoC_Final_Report_(Feb_2024)_vF_updated-10.03.2024.pdf
+sim,field or institutional report,TRAI PR 26/2025 Annexure A,https://www.trai.gov.in/sites/default/files/2025-04/PR_No.26of2025.pdf
+ke,field or institutional report,Kerala Calling ministerial account,https://keralacalling.kerala.gov.in/human-wildlife-conflict-mitigation-a-comprehensive-approach/
+peer,indexed abstract,Whytock et al. Iridium,https://doi.org/10.1111/2041-210X.14036
+tiger,indexed abstract,Indian tiger notifications,https://doi.org/10.1093/biosci/biad076
+wb,indexed abstract,West Bengal elephant study,https://doi.org/10.1111/csp2.70186
+kod,article,Kodagu coexistence,https://www.frontiersin.org/journals/conservation-science/articles/10.3389/fcosc.2025.1640741/full
+11196731,article,4G camera trap economics,https://pmc.ncbi.nlm.nih.gov/articles/PMC11196731/
+13608189,article,LoRa image review,https://pmc.ncbi.nlm.nih.gov/articles/PMC13608189/
+trai,authority,TRAI advice to senders,https://www.trai.gov.in/advice-to-senders
+sachet,authority,NDMA national alert portal,https://sachet.ndma.gov.in/
+mqtt,standard,OASIS MQTT 5.0,https://docs.oasis-open.org/mqtt/mqtt/v5.0/os/mqtt-v5.0-os.html
+cap,standard,OASIS CAP 1.2,https://docs.oasis-open.org/emergency/cap/v1.2/CAP-v1.2-os.html
+rel,standard,RFC 9110 HTTP semantics,https://www.rfc-editor.org/rfc/rfc9110.txt
+lor2,standard,LoRa Alliance RP002-1.0.4 listing,https://resources.lora-alliance.org/technical-specifications/rp002-1-0-4-regional-parameters
+lor,documentation,LoRaWAN architecture,https://www.thethingsnetwork.org/docs/lorawan/architecture/
+cl,documentation,LoRaWAN classes,https://www.thethingsnetwork.org/docs/lorawan/classes/
+radio,documentation,India frequency plan reference,https://www.thethingsnetwork.org/docs/lorawan/frequency-plans/
+outbox,documentation,AWS transactional outbox,https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html
+aws,documentation,AWS retries and jitter,https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/
+mqtt2,documentation,AWS IoT MQTT implementation,https://docs.aws.amazon.com/iot/latest/developerguide/mqtt.html
+sms,documentation,Twilio status callbacks,https://www.twilio.com/docs/messaging/guides/track-outbound-message-status
+msg,documentation,Twilio message and validity,https://www.twilio.com/docs/messaging/api/message-resource
+india,documentation,Twilio India routes,https://www.twilio.com/en-us/guidelines/in/sms
+encoding,documentation,Twilio SMS encoding,https://www.twilio.com/docs/glossary/what-sms-character-limit
+tls,documentation,Twilio webhook security,https://www.twilio.com/docs/usage/webhooks/webhooks-security
+tele,documentation,Telegram Bot API,https://core.telegram.org/bots/api
+telFAQ,documentation,Telegram bot limits,https://core.telegram.org/bots/faq
+push,documentation,FCM message lifespan,https://firebase.google.com/docs/cloud-messaging/customize-messages/setting-message-lifespan
+connect,documentation,AddaxAI Connect camera profiles,https://connect.addaxai.com/camera-requirements/
+ni,documentation,Nightjar vendor FAQ,https://nightjar.tech/faq

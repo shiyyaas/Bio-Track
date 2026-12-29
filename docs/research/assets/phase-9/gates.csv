@@ -1,0 +1,13 @@
+origin,age_s,uncertainty_s,zone,approved,repeat,changed,expected
+archive,2,1,inside,1,0,0,survey
+live,-5,1,inside,1,0,0,clock_or_origin_review
+live,15,,inside,1,0,0,clock_or_origin_review
+unknown,15,1,inside,1,0,0,clock_or_origin_review
+live,118,2,inside,1,0,0,expired_or_uncertain
+live,600,2,inside,1,0,0,expired_or_uncertain
+live,12,1,edge,1,0,0,restricted_review
+live,12,1,outside,1,0,0,survey
+live,12,1,inside,0,0,0,restricted_review
+live,12,1,inside,1,1,0,update_only
+live,12,1,inside,1,1,1,reassess
+live,12,1,inside,1,0,0,test_candidate

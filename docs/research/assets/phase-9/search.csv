@@ -1,0 +1,7 @@
+service,query,hits_or_status,returned
+Exa,wildlife early warning camera trap latency cellular satellite India elephant TrailGuard transmission delays,results,7
+Exa,site:trai.gov.in mobile coverage maps telecom Kerala 4G coverage SMS principal entity DLT,rate limited,0
+Exa,site:dot.gov.in 865 868 MHz India LoRa low power wireless access rules 2021 gazette,rate limited,0
+Europe PMC,"""camera trap"" AND ""real time"" AND ""alerts""",32,32
+Europe PMC,"""early warning"" AND ""elephant"" AND (India OR Kerala)",99,40
+Europe PMC,"""camera trap"" AND (satellite OR LoRaWAN) AND transmission",79,40

@@ -65,3 +65,9 @@ The [competitor review](phase-4-competitors.md) compares desktop, hosted, connec
 [Phase 8 · GIS and spatial wildlife analytics](phase-8-gis.md) · [Kerala map](assets/phase-8/kerala.svg) · [Field protocol](phase-8-protocol.md) · [Evidence and reproduction](phase-8-methods.md)
 
 [Sources](assets/phase-8/sources.csv) · [Input hashes](assets/phase-8/inputs.csv) · [Reference GeoJSON](assets/phase-8/kerala-grid.geojson) · [Grid sensitivity](assets/phase-8/grids.csv)
+
+## Phase 9 · Real-time alerts and connectivity
+
+[Phase 9 · Real-time alerts and connectivity](phase-9-alerts.md) · [Field protocol](phase-9-protocol.md) · [Evidence and replay](phase-9-methods.md)
+
+[Sources](assets/phase-9/sources.csv) · [Queue scenarios](assets/phase-9/scenarios.csv) · [Shared outages](assets/phase-9/shared.csv) · [Offline calculations](assets/phase-9/replay.py)
