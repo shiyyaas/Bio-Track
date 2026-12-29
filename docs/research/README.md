@@ -1,5 +1,7 @@
 # BioTrack research plan
 
+[Phase 10 · Edge computing and hardware deployment](phase-10-edge.md) · [Field protocol and procurement](phase-10-protocol.md) · [Evidence and calculations](phase-10-methods.md)
+
 [Phase 9 · Real-time alerts and connectivity](phase-9-alerts.md) · [Field protocol](phase-9-protocol.md) · [Evidence and replay](phase-9-methods.md)
 
 [Phase 8 · GIS and spatial wildlife analytics](phase-8-gis.md) · [Kerala map](assets/phase-8/kerala.svg) · [Field protocol](phase-8-protocol.md) · [Evidence and reproduction](phase-8-methods.md)

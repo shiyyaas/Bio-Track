@@ -1,0 +1,32 @@
+key,evidence_type,description,url
+pi,hardware documentation,Raspberry Pi 5,https://www.raspberrypi.com/products/raspberry-pi-5/
+rpi,hardware documentation,Pi power and thermal documentation,https://www.raspberrypi.com/documentation/computers/raspberry-pi.html
+hailo,hardware documentation,AI HAT+,https://www.raspberrypi.com/products/ai-hat/
+ai2,hardware documentation,AI HAT+ 2,https://www.raspberrypi.com/products/ai-hat-plus-2/
+aidoc,hardware documentation,Pi AI software,https://www.raspberrypi.com/documentation/computers/ai.html
+imx,hardware documentation,Raspberry Pi AI Camera,https://www.raspberrypi.com/products/ai-camera/
+guide,hardware documentation,IMX500 model conversion,https://www.raspberrypi.com/documentation/accessories/ai-camera.html
+cam,hardware documentation,Camera Module 3,https://www.raspberrypi.com/products/camera-module-3/
+jet,hardware documentation,Jetson Orin Nano Super kit,https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/
+power,hardware documentation,Jetson Linux R36.4.4 modes,https://docs.nvidia.com/jetson/archives/r36.4.4/DeveloperGuide/SD/PlatformPowerAndPerformance/JetsonOrinNanoSeriesJetsonOrinNxSeriesAndJetsonAgxOrinSeries.html
+life,hardware documentation,Jetson lifecycle,https://developer.nvidia.com/embedded/lifecycle
+jetdoc,hardware documentation,Orin Nano kit connectors,https://developer.nvidia.com/embedded/learn/jetson-orin-nano-devkit-user-guide/hardware_spec.html
+edge,hardware documentation,Coral operator support,https://coral.ai/docs/edgetpu/models-intro/
+sd,hardware documentation,SD speed classes,https://www.sdcard.org/developers/sd-standard-overview/speed-class/
+weather,deployment reference,IEC 60529 catalogue,https://webstore.iec.ch/en/publication/2452
+nist,deployment reference,NIST IR 8259A,https://csrc.nist.gov/pubs/ir/8259/a/final
+ort,deployment reference,ONNX Runtime quantization,https://onnxruntime.ai/docs/performance/model-optimizations/quantization.html
+trt,deployment reference,TensorRT performance,https://docs.nvidia.com/deeplearning/tensorrt/latest/performance/best-practices.html
+connect,deployment reference,Camera profile requirements,https://connect.addaxai.com/camera-requirements/
+pvlib,deployment reference,Sandia plane of array irradiance,https://pvpmc.sandia.gov/modeling-guide/1-weather-design-inputs/plane-of-array-poa-irradiance/
+nasa,deployment reference,POWER daily service,https://power.larc.nasa.gov/docs/services/api/temporal/daily/
+terms,deployment reference,NASA POWER attribution,https://power.larc.nasa.gov/docs/referencing/
+jica,field report,JICA WBFD February 2024,https://www.jica.go.jp/about/dx/project/detail/__icsFiles/afieldfile/2024/04/30/JICA_WBFD_PoC_Final_Report_(Feb_2024)_vF_updated-10.03.2024.pdf
+bench,preprint,YOLO deer detection Table 5,https://arxiv.org/pdf/2509.20318
+md,abstract,Zualkernan et al. edge classification,https://doi.org/10.3390/computers11010013
+ieee,Exa discovery and DOI metadata,Rahman et al. European animals,https://doi.org/10.1109/ACCESS.2025.3598927
+pm12944408,full text,Two-stage wildlife system,https://pmc.ncbi.nlm.nih.gov/articles/PMC12944408/
+pm5226779,full text,WiseEye,https://pmc.ncbi.nlm.nih.gov/articles/PMC5226779/
+pm10611648,full text,Experimental detection geometry,https://pmc.ncbi.nlm.nih.gov/articles/PMC10611648/
+pm12568067,full text,Integrated multi-sensor edge device,https://pmc.ncbi.nlm.nih.gov/articles/PMC12568067/
+pm9185543,full text,Endotherm and ectotherm camera trap,https://pmc.ncbi.nlm.nih.gov/articles/PMC9185543/

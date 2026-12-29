@@ -71,3 +71,9 @@ The [competitor review](phase-4-competitors.md) compares desktop, hosted, connec
 [Phase 9 · Real-time alerts and connectivity](phase-9-alerts.md) · [Field protocol](phase-9-protocol.md) · [Evidence and replay](phase-9-methods.md)
 
 [Sources](assets/phase-9/sources.csv) · [Queue scenarios](assets/phase-9/scenarios.csv) · [Shared outages](assets/phase-9/shared.csv) · [Offline calculations](assets/phase-9/replay.py)
+
+## Phase 10 · Edge computing and hardware deployment
+
+[Study](phase-10-edge.md) · [Field protocol](phase-10-protocol.md) · [Evidence and reproduction](phase-10-methods.md) · [Source register](assets/phase-10/sources.csv)
+
+Field studies identify capture delay, transfer and battery service as independent constraints. The 2020–2024 POWER replay covers three distinct regional series across four Kerala reference areas. Its 540 scenarios test sensitivity to load, panel access and usable reserve. They provide no site uptime estimates. Camera compatibility, wet-season performance, local costs and operator acceptance remain unverified.

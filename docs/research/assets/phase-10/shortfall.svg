@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="472" viewBox="0 0 940 472">
+<title>When average sunlight hides a power shortage</title><rect width="940" height="472" fill="#f6f9f8"/><g font-family="sans-serif">
+<text x="28" y="38" font-size="24" fill="#153647">When average sunlight hides a power shortage</text>
+<text x="28" y="67" font-size="15" fill="#153647">Illustration   •   8 W constant load, 125 Wp panel, 50% solar access, 70% conversion, 1,827 days</text>
+<text x="30" y="155" font-size="17" fill="#153647">Wayanad*</text>
+<text x="135" y="124" font-size="14" fill="#153647">1 d</text>
+<rect x="203" y="110" width="616.0500000000001" height="18" fill="#ae4c21"/>
+<text x="827.0500000000001" y="124" font-size="14" fill="#153647">333</text>
+<text x="135" y="148" font-size="14" fill="#153647">3 d</text>
+<rect x="203" y="134" width="292.3" height="18" fill="#35738a"/>
+<text x="503.3" y="148" font-size="14" fill="#153647">158</text>
+<text x="135" y="172" font-size="14" fill="#153647">5 d</text>
+<rect x="203" y="158" width="160.95000000000002" height="18" fill="#126151"/>
+<text x="371.95000000000005" y="172" font-size="14" fill="#153647">87</text>
+<text x="30" y="251" font-size="17" fill="#153647">Munnar</text>
+<text x="135" y="220" font-size="14" fill="#153647">1 d</text>
+<rect x="203" y="206" width="399.6" height="18" fill="#ae4c21"/>
+<text x="610.6" y="220" font-size="14" fill="#153647">216</text>
+<text x="135" y="244" font-size="14" fill="#153647">3 d</text>
+<rect x="203" y="230" width="218.3" height="18" fill="#35738a"/>
+<text x="429.3" y="244" font-size="14" fill="#153647">118</text>
+<text x="135" y="268" font-size="14" fill="#153647">5 d</text>
+<rect x="203" y="254" width="144.3" height="18" fill="#126151"/>
+<text x="355.3" y="268" font-size="14" fill="#153647">78</text>
+<text x="30" y="347" font-size="17" fill="#153647">Periyar</text>
+<text x="135" y="316" font-size="14" fill="#153647">1 d</text>
+<rect x="203" y="302" width="412.55" height="18" fill="#ae4c21"/>
+<text x="623.55" y="316" font-size="14" fill="#153647">223</text>
+<text x="135" y="340" font-size="14" fill="#153647">3 d</text>
+<rect x="203" y="326" width="140.6" height="18" fill="#35738a"/>
+<text x="351.6" y="340" font-size="14" fill="#153647">76</text>
+<text x="135" y="364" font-size="14" fill="#153647">5 d</text>
+<rect x="203" y="350" width="75.85000000000001" height="18" fill="#126151"/>
+<text x="286.85" y="364" font-size="14" fill="#153647">41</text>
+<text x="28" y="407" font-size="15" fill="#153647">Bars count days with any unmet demand. Stored energy covers 1, 3 or 5 days at the stated load.</text>
+<text x="28" y="442" font-size="14" fill="#153647">* Silent Valley returned the same POWER series. These are simulated shortfalls, not observed camera outages.</text>
+</g></svg>

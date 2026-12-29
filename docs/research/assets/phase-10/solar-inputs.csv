@@ -1,0 +1,5 @@
+file,area,daily_series_sha256,url
+solar,Wayanad,49d24f2c993fb69db740c0aba8e570bb1c8c2a617362d07667d3aa2db48b417c,https://power.larc.nasa.gov/api/temporal/daily/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=76.1&latitude=11.6&start=20200101&end=20241231&format=JSON
+silent,Silent Valley,49d24f2c993fb69db740c0aba8e570bb1c8c2a617362d07667d3aa2db48b417c,https://power.larc.nasa.gov/api/temporal/daily/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=76.4&latitude=11.1&start=20200101&end=20241231&format=JSON
+munnar,Munnar,2d2130d69715c0ec12f70e706292a9ff1ac9f9ddae71498747fbeb536e3adb7c,https://power.larc.nasa.gov/api/temporal/daily/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=77.1&latitude=10.1&start=20200101&end=20241231&format=JSON
+periyar,Periyar,5ed120d9bac2edc93f8fbd73554d0a6962ec697a00945139f22c7b341a34fd10,https://power.larc.nasa.gov/api/temporal/daily/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=77.2&latitude=9.6&start=20200101&end=20241231&format=JSON

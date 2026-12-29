@@ -1,0 +1,18 @@
+item,unit,quantity_basis,quote_inr,quote_date,verification_before_purchase
+Existing camera or compatible connected trap,unit,per view,,,capture time and original export plus evidence transfer rights
+Compute board and accelerator,kit,per gateway,,,actual converted model trace on target
+Carrier and cooling,assembly,per gateway,,,sustained load inside final enclosure
+Optics and night illumination,assembly,per view,,,day and IR field overlap and safe operating limits
+Weatherproof housing and mounts,assembly,per enclosure,,,ingress and condensation after cable entry
+Storage and rotation media,card or drive,per station plus recovery spares,,,write endurance and power-loss recovery
+Clock and power monitor,assembly,per node,,,offset and energy calibration
+Radio modem antenna and cables,assembly,per uplink,,,permitted hardware and paired-site uplink test
+Solar panel and mounts,array,per off-grid power system,,,worst-season site harvest and mounting permission
+Protected battery pack,pack,per off-grid power system,,,usable Wh at operating temperature and current
+Charge controller conversion protection and isolation,assembly,per power system,,,qualified design and verified surge behaviour
+Bench meter and calibration,kit,shared,,,input range and transient sampling
+Installation permits and commissioning,visit,per installation,,,approved access and trained team
+Data SIM hosting and support,month,per subscription,,,coverage terms and incident volume
+Maintenance travel and labour,visit,planned plus failure visits,,,wet-season access and mean repair time
+Replacement components and batteries,unit,expected lifecycle failures,,,availability warranty and recovery
+Secure retirement and recycling,unit,per retired device,,,data erasure and authorized disposal
