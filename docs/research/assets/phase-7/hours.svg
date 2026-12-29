@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="420" viewBox="0 0 810 420">
+<title>Synthetic survey  /  Same stations, different apparent peaks</title><rect width="810" height="420" fill="#f5f8f7"/>
+<g font-family="sans-serif" fill="#193445">
+<text x="26" y="38" font-size="23" fill="#193445">Synthetic survey  /  Same stations, different apparent peaks</text>
+<text x="26" y="65" font-size="15" fill="#193445">Gap from previous observation   •   13 confirmed nights   •   Each clock hour has 13 active station-hours</text>
+<text x="26" y="110" font-size="16" fill="#193445">30 min</text>
+<path d="M98 193h672" stroke="#aebfbe"/>
+<rect x="100" y="117" width="21" height="76" fill="#006959"/>
+<text x="106" y="113" font-size="14" fill="#193445">4</text>
+<text x="102" y="211" font-size="12" fill="#193445">00</text>
+<rect x="128" y="193" width="21" height="0" fill="#006959"/>
+<text x="130" y="211" font-size="12" fill="#193445">01</text>
+<rect x="156" y="193" width="21" height="0" fill="#006959"/>
+<text x="158" y="211" font-size="12" fill="#193445">02</text>
+<rect x="184" y="193" width="21" height="0" fill="#006959"/>
+<text x="186" y="211" font-size="12" fill="#193445">03</text>
+<rect x="212" y="193" width="21" height="0" fill="#006959"/>
+<text x="214" y="211" font-size="12" fill="#193445">04</text>
+<rect x="240" y="193" width="21" height="0" fill="#006959"/>
+<text x="242" y="211" font-size="12" fill="#193445">05</text>
+<rect x="268" y="117" width="21" height="76" fill="#006959"/>
+<text x="274" y="113" font-size="14" fill="#193445">4</text>
+<text x="270" y="211" font-size="12" fill="#193445">06</text>
+<rect x="296" y="155" width="21" height="38" fill="#006959"/>
+<text x="302" y="151" font-size="14" fill="#193445">2</text>
+<text x="298" y="211" font-size="12" fill="#193445">07</text>
+<rect x="324" y="193" width="21" height="0" fill="#006959"/>
+<text x="326" y="211" font-size="12" fill="#193445">08</text>
+<rect x="352" y="193" width="21" height="0" fill="#006959"/>
+<text x="354" y="211" font-size="12" fill="#193445">09</text>
+<rect x="380" y="193" width="21" height="0" fill="#006959"/>
+<text x="382" y="211" font-size="12" fill="#193445">10</text>
+<rect x="408" y="193" width="21" height="0" fill="#006959"/>
+<text x="410" y="211" font-size="12" fill="#193445">11</text>
+<rect x="436" y="193" width="21" height="0" fill="#006959"/>
+<text x="438" y="211" font-size="12" fill="#193445">12</text>
+<rect x="464" y="193" width="21" height="0" fill="#006959"/>
+<text x="466" y="211" font-size="12" fill="#193445">13</text>
+<rect x="492" y="193" width="21" height="0" fill="#006959"/>
+<text x="494" y="211" font-size="12" fill="#193445">14</text>
+<rect x="520" y="193" width="21" height="0" fill="#006959"/>
+<text x="522" y="211" font-size="12" fill="#193445">15</text>
+<rect x="548" y="193" width="21" height="0" fill="#006959"/>
+<text x="550" y="211" font-size="12" fill="#193445">16</text>
+<rect x="576" y="155" width="21" height="38" fill="#006959"/>
+<text x="582" y="151" font-size="14" fill="#193445">2</text>
+<text x="578" y="211" font-size="12" fill="#193445">17</text>
+<rect x="604" y="174" width="21" height="19" fill="#006959"/>
+<text x="610" y="170" font-size="14" fill="#193445">1</text>
+<text x="606" y="211" font-size="12" fill="#193445">18</text>
+<rect x="632" y="193" width="21" height="0" fill="#006959"/>
+<text x="634" y="211" font-size="12" fill="#193445">19</text>
+<rect x="660" y="193" width="21" height="0" fill="#006959"/>
+<text x="662" y="211" font-size="12" fill="#193445">20</text>
+<rect x="688" y="193" width="21" height="0" fill="#006959"/>
+<text x="690" y="211" font-size="12" fill="#193445">21</text>
+<rect x="716" y="193" width="21" height="0" fill="#006959"/>
+<text x="718" y="211" font-size="12" fill="#193445">22</text>
+<rect x="744" y="155" width="21" height="38" fill="#006959"/>
+<text x="750" y="151" font-size="14" fill="#193445">2</text>
+<text x="746" y="211" font-size="12" fill="#193445">23</text>
+<text x="26" y="245" font-size="16" fill="#193445">60 min</text>
+<path d="M98 328h672" stroke="#aebfbe"/>
+<rect x="100" y="290" width="21" height="38" fill="#006959"/>
+<text x="106" y="286" font-size="14" fill="#193445">2</text>
+<text x="102" y="346" font-size="12" fill="#193445">00</text>
+<rect x="128" y="328" width="21" height="0" fill="#006959"/>
+<text x="130" y="346" font-size="12" fill="#193445">01</text>
+<rect x="156" y="328" width="21" height="0" fill="#006959"/>
+<text x="158" y="346" font-size="12" fill="#193445">02</text>
+<rect x="184" y="328" width="21" height="0" fill="#006959"/>
+<text x="186" y="346" font-size="12" fill="#193445">03</text>
+<rect x="212" y="328" width="21" height="0" fill="#006959"/>
+<text x="214" y="346" font-size="12" fill="#193445">04</text>
+<rect x="240" y="328" width="21" height="0" fill="#006959"/>
+<text x="242" y="346" font-size="12" fill="#193445">05</text>
+<rect x="268" y="271" width="21" height="57" fill="#006959"/>
+<text x="274" y="267" font-size="14" fill="#193445">3</text>
+<text x="270" y="346" font-size="12" fill="#193445">06</text>
+<rect x="296" y="328" width="21" height="0" fill="#006959"/>
+<text x="298" y="346" font-size="12" fill="#193445">07</text>
+<rect x="324" y="328" width="21" height="0" fill="#006959"/>
+<text x="326" y="346" font-size="12" fill="#193445">08</text>
+<rect x="352" y="328" width="21" height="0" fill="#006959"/>
+<text x="354" y="346" font-size="12" fill="#193445">09</text>
+<rect x="380" y="328" width="21" height="0" fill="#006959"/>
+<text x="382" y="346" font-size="12" fill="#193445">10</text>
+<rect x="408" y="328" width="21" height="0" fill="#006959"/>
+<text x="410" y="346" font-size="12" fill="#193445">11</text>
+<rect x="436" y="328" width="21" height="0" fill="#006959"/>
+<text x="438" y="346" font-size="12" fill="#193445">12</text>
+<rect x="464" y="328" width="21" height="0" fill="#006959"/>
+<text x="466" y="346" font-size="12" fill="#193445">13</text>
+<rect x="492" y="328" width="21" height="0" fill="#006959"/>
+<text x="494" y="346" font-size="12" fill="#193445">14</text>
+<rect x="520" y="328" width="21" height="0" fill="#006959"/>
+<text x="522" y="346" font-size="12" fill="#193445">15</text>
+<rect x="548" y="328" width="21" height="0" fill="#006959"/>
+<text x="550" y="346" font-size="12" fill="#193445">16</text>
+<rect x="576" y="309" width="21" height="19" fill="#006959"/>
+<text x="582" y="305" font-size="14" fill="#193445">1</text>
+<text x="578" y="346" font-size="12" fill="#193445">17</text>
+<rect x="604" y="309" width="21" height="19" fill="#006959"/>
+<text x="610" y="305" font-size="14" fill="#193445">1</text>
+<text x="606" y="346" font-size="12" fill="#193445">18</text>
+<rect x="632" y="328" width="21" height="0" fill="#006959"/>
+<text x="634" y="346" font-size="12" fill="#193445">19</text>
+<rect x="660" y="328" width="21" height="0" fill="#006959"/>
+<text x="662" y="346" font-size="12" fill="#193445">20</text>
+<rect x="688" y="328" width="21" height="0" fill="#006959"/>
+<text x="690" y="346" font-size="12" fill="#193445">21</text>
+<rect x="716" y="328" width="21" height="0" fill="#006959"/>
+<text x="718" y="346" font-size="12" fill="#193445">22</text>
+<rect x="744" y="309" width="21" height="19" fill="#006959"/>
+<text x="750" y="305" font-size="14" fill="#193445">1</text>
+<text x="746" y="346" font-size="12" fill="#193445">23</text>
+<text x="100" y="376" font-size="14" fill="#193445">Local hour (IST)   •   Bars show event starts, including those around midnight</text>
+<text x="100" y="399" font-size="14" fill="#193445">Fictional observations only. Empty bins here had working cameras.</text>
+</g></svg>

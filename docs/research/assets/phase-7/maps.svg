@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="420" viewBox="0 0 810 420">
+<title>Synthetic station maps  /  A hotspot depends on the rules</title><rect width="810" height="420" fill="#f5f8f7"/>
+<g font-family="sans-serif" fill="#193445">
+<text x="26" y="38" font-size="23" fill="#193445">Synthetic station maps  /  A hotspot depends on the rules</text>
+<text x="26" y="65" font-size="15" fill="#193445">Fictional 2 × 2 layout   •   Events per 100 active camera-trap nights   •   Gap from previous observation</text>
+<text x="30" y="107" font-size="17" fill="#193445">30 min  /  13 nights</text>
+<rect x="30" y="125" width="109" height="101" fill="#a8dbcb"/>
+<text x="40" y="147" font-size="15" fill="#163441">A</text>
+<text x="40" y="182" font-size="23" fill="#163441">100.0</text>
+<text x="40" y="208" font-size="13" fill="#163441">4 events / 4 n</text>
+<rect x="143" y="125" width="109" height="101" fill="#073545"/>
+<text x="153" y="147" font-size="15" fill="white">B</text>
+<text x="153" y="182" font-size="23" fill="white">400.0</text>
+<text x="153" y="208" font-size="13" fill="white">8 events / 2 n</text>
+<rect x="30" y="230" width="109" height="101" fill="#a8dbcb"/>
+<text x="40" y="252" font-size="15" fill="#163441">C</text>
+<text x="40" y="287" font-size="23" fill="#163441">100.0</text>
+<text x="40" y="313" font-size="13" fill="#163441">3 events / 3 n</text>
+<rect x="143" y="230" width="109" height="101" fill="#e2ebe8"/>
+<text x="153" y="252" font-size="15" fill="#163441">D</text>
+<text x="153" y="287" font-size="23" fill="#163441">0.0</text>
+<text x="153" y="313" font-size="13" fill="#163441">0 events / 4 n</text>
+<text x="290" y="107" font-size="17" fill="#193445">60 min  /  13 nights</text>
+<rect x="290" y="125" width="109" height="101" fill="#a8dbcb"/>
+<text x="300" y="147" font-size="15" fill="#163441">A</text>
+<text x="300" y="182" font-size="23" fill="#163441">100.0</text>
+<text x="300" y="208" font-size="13" fill="#163441">4 events / 4 n</text>
+<rect x="403" y="125" width="109" height="101" fill="#a8dbcb"/>
+<text x="413" y="147" font-size="15" fill="#163441">B</text>
+<text x="413" y="182" font-size="23" fill="#163441">100.0</text>
+<text x="413" y="208" font-size="13" fill="#163441">2 events / 2 n</text>
+<rect x="290" y="230" width="109" height="101" fill="#a8dbcb"/>
+<text x="300" y="252" font-size="15" fill="#163441">C</text>
+<text x="300" y="287" font-size="23" fill="#163441">66.7</text>
+<text x="300" y="313" font-size="13" fill="#163441">2 events / 3 n</text>
+<rect x="403" y="230" width="109" height="101" fill="#e2ebe8"/>
+<text x="413" y="252" font-size="15" fill="#163441">D</text>
+<text x="413" y="287" font-size="23" fill="#163441">0.0</text>
+<text x="413" y="313" font-size="13" fill="#163441">0 events / 4 n</text>
+<text x="550" y="107" font-size="17" fill="#193445">30 min  /  15 nights</text>
+<rect x="550" y="125" width="109" height="101" fill="#a8dbcb"/>
+<text x="560" y="147" font-size="15" fill="#163441">A</text>
+<text x="560" y="182" font-size="23" fill="#163441">100.0</text>
+<text x="560" y="208" font-size="13" fill="#163441">4 events / 4 n</text>
+<rect x="663" y="125" width="109" height="101" fill="#11645b"/>
+<text x="673" y="147" font-size="15" fill="white">B</text>
+<text x="673" y="182" font-size="23" fill="white">200.0</text>
+<text x="673" y="208" font-size="13" fill="white">8 events / 4 n</text>
+<rect x="550" y="230" width="109" height="101" fill="#a8dbcb"/>
+<text x="560" y="252" font-size="15" fill="#163441">C</text>
+<text x="560" y="287" font-size="23" fill="#163441">100.0</text>
+<text x="560" y="313" font-size="13" fill="#163441">3 events / 3 n</text>
+<rect x="663" y="230" width="109" height="101" fill="#e2ebe8"/>
+<text x="673" y="252" font-size="15" fill="#163441">D</text>
+<text x="673" y="287" font-size="23" fill="#163441">0.0</text>
+<text x="673" y="313" font-size="13" fill="#163441">0 events / 4 n</text>
+<text x="30" y="365" font-size="14" fill="#193445">Cell labels give station, rate, events and active nights (n). Darker cells have higher rates.</text>
+<text x="30" y="389" font-size="14" fill="#193445">Only the right panel treats two uncertain nights at B as active with no additional events.</text>
+</g></svg>

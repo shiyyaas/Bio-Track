@@ -1,0 +1,7 @@
+service,query,hits,screened
+Exa,camera trap encounter interval relative abundance index bias activity patterns camera traps study,rate limited,0
+Exa,Kerala Western Ghats camera trap survey activity overlap occupancy detection probability mammals,rate limited,0
+Exa,camera trap diversity Hill numbers coverage rarefaction site sampling effort,rate limited,0
+Europe PMC,"""camera trap"" AND ""time interval"" AND ""relative abundance""",42,35
+Europe PMC,"""camera traps"" AND ""Western Ghats"" AND occupancy",16,16
+Europe PMC,"""camera traps"" AND ""detection rate"" AND ""abundance""",180,35

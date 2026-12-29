@@ -1,5 +1,7 @@
 # BioTrack research plan
 
+[Phase 7 · Ecological analytics and biodiversity metrics](phase-7-ecology.md) · [Calculation rules](phase-7-protocol.md) · [Evidence and reproduction](phase-7-methods.md)
+
 [Phase 6 · Species classification and identification](phase-6-identification.md) · [Evidence and methods](phase-6-methods.md) · [Kerala trial](phase-6-trial.md)
 
 [Phase 5 · Wildlife detection and tracking](phase-5-detection.md) · [Evidence and methods](phase-5-methods.md) · [Field benchmark](phase-5-benchmark.md)

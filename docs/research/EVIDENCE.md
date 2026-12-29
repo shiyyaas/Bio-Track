@@ -53,3 +53,9 @@ The [competitor review](phase-4-competitors.md) compares desktop, hosted, connec
 [Phase 6 · Species classification and identification](phase-6-identification.md) · [Evidence and methods](phase-6-methods.md) · [Kerala trial](phase-6-trial.md)
 
 [Target coverage](assets/phase-6/coverage.csv) · [Source register](assets/phase-6/sources.csv) · [Reproducible audit](assets/phase-6/audit.py) · [External benchmark](assets/phase-6/transfer.csv)
+
+## Phase 7 · Ecological analytics and biodiversity metrics
+
+[Phase 7 · Ecological analytics and biodiversity metrics](phase-7-ecology.md) · [Calculation rules](phase-7-protocol.md) · [Evidence and reproduction](phase-7-methods.md)
+
+[Source register](assets/phase-7/sources.csv) · [Published table extract](assets/phase-7/ranthambhore.csv) · [Synthetic sensitivity analysis](assets/phase-7/rates.csv) · [Calculation script](assets/phase-7/analyse.py)

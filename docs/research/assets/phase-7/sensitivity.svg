@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="420" viewBox="0 0 810 420">
+<title>Synthetic survey  /  How counting choices change the result</title><rect width="810" height="420" fill="#f5f8f7"/>
+<g font-family="sans-serif" fill="#193445">
+<text x="26" y="38" font-size="23" fill="#193445">Synthetic survey  /  How counting choices change the result</text>
+<text x="26" y="65" font-size="15" fill="#193445">One taxon   •   21 observations   •   Four fictional stations   •   Events per 100 active camera-trap nights</text>
+<text x="35" y="106" font-size="17" fill="#193445">Gap since previous observation</text>
+<text x="35" y="153" font-size="14" fill="#193445">15 min</text>
+<rect x="100" y="132" width="206.76928" height="18" fill="#006959"/>
+<text x="313.76928" y="146" font-size="14" fill="#006959">161.54</text>
+<rect x="100" y="156" width="179.20000000000002" height="18" fill="#a24913"/>
+<text x="286.20000000000005" y="170" font-size="14" fill="#a24913">140.00</text>
+<text x="35" y="229" font-size="14" fill="#193445">30 min</text>
+<rect x="100" y="208" width="147.69228800000002" height="18" fill="#006959"/>
+<text x="254.69228800000002" y="222" font-size="14" fill="#006959">115.38</text>
+<rect x="100" y="232" width="128.0" height="18" fill="#a24913"/>
+<text x="235.0" y="246" font-size="14" fill="#a24913">100.00</text>
+<text x="35" y="305" font-size="14" fill="#193445">60 min</text>
+<rect x="100" y="284" width="78.76928" height="18" fill="#006959"/>
+<text x="185.76927999999998" y="298" font-size="14" fill="#006959">61.54</text>
+<rect x="100" y="308" width="68.26662400000001" height="18" fill="#a24913"/>
+<text x="175.266624" y="322" font-size="14" fill="#a24913">53.33</text>
+<text x="405" y="106" font-size="17" fill="#193445">Gap since last retained event</text>
+<text x="405" y="153" font-size="14" fill="#193445">15 min</text>
+<rect x="470" y="132" width="206.76928" height="18" fill="#006959"/>
+<text x="683.76928" y="146" font-size="14" fill="#006959">161.54</text>
+<rect x="470" y="156" width="179.20000000000002" height="18" fill="#a24913"/>
+<text x="656.2" y="170" font-size="14" fill="#a24913">140.00</text>
+<text x="405" y="229" font-size="14" fill="#193445">30 min</text>
+<rect x="470" y="208" width="167.384576" height="18" fill="#006959"/>
+<text x="644.384576" y="222" font-size="14" fill="#006959">130.77</text>
+<rect x="470" y="232" width="145.066624" height="18" fill="#a24913"/>
+<text x="622.066624" y="246" font-size="14" fill="#a24913">113.33</text>
+<text x="405" y="305" font-size="14" fill="#193445">60 min</text>
+<rect x="470" y="284" width="118.153856" height="18" fill="#006959"/>
+<text x="595.153856" y="298" font-size="14" fill="#006959">92.31</text>
+<rect x="470" y="308" width="102.4" height="18" fill="#a24913"/>
+<text x="579.4" y="322" font-size="14" fill="#a24913">80.00</text>
+<text x="35" y="370" font-size="16" fill="#006959">13 confirmed active nights</text>
+<text x="405" y="370" font-size="16" fill="#a24913">15 nights if unknown time was active</text>
+<text x="35" y="398" font-size="14" fill="#193445">An exact interval starts a new event. The second scenario assumes no additional observations.</text>
+</g></svg>
