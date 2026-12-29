@@ -1,0 +1,33 @@
+id,evidence,url
+9910505,Full paper,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9910505/fullTextXML
+12457454,Full paper,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12457454/fullTextXML
+7800121,Full paper,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7800121/fullTextXML
+occ,Full paper,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0133233
+kerway,Indexed abstract,https://api.openalex.org/works/https://doi.org/10.1016/j.gecco.2025.e03742
+block,Indexed abstract,https://api.crossref.org/works/10.1111/ecog.02881
+abdb,Official portal or catalogue,https://surveyofindia.gov.in/pages/administrative-boundary-data-base-abdb-
+policy,Official portal or catalogue,https://www.surveyofindia.gov.in/pages/national-geospatial-policy-2022
+guide,Official portal or catalogue,https://surveyofindia.gov.in/pages/new-guidelines-on-geospatial-data-2021
+bhu,Official portal or catalogue,https://bhuvan.nrsc.gov.in/bhuvan_links.php
+geo,Dataset documentation or metadata,https://www.geoboundaries.org/api/current/gbOpen/IND/ADM1/
+esa,Dataset documentation or metadata,https://esa-worldcover.org/en/data-access
+leg,Dataset documentation or metadata,https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v200
+dem,Dataset documentation or metadata,https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM
+gbif,Guidance or specification,https://docs.gbif.org/sensitive-species-best-practices/master/en/
+sensitive,Guidance or specification,https://docs.gbif.org/georeferencing-best-practices/1.0/en/
+geojson,Guidance or specification,https://www.rfc-editor.org/rfc/rfc7946.txt
+cam,Guidance or specification,https://camtrap-dp.tdwg.org/data/
+gpkg,Guidance or specification,https://www.geopackage.org/
+osm,Guidance or specification,https://operations.osmfoundation.org/policies/tiles/
+epsg,Technical reference,https://epsg.io/32643
+epsg2,Technical reference,https://epsg.io/3857
+proj,Technical reference,https://proj.org/en/stable/operations/projections/utm.html
+circuit,Technical reference,https://docs.circuitscape.org/Circuitscape.jl/stable/
+gi,Technical reference,https://pro.arcgis.com/en/pro-app/latest/tool-reference/spatial-statistics/hot-spot-analysis.htm
+h3,Technical reference,https://h3geo.org/docs/core-library/restable/
+ST_Covers,Technical reference,https://postgis.net/docs/ST_Covers.html
+ST_Contains,Technical reference,https://postgis.net/docs/ST_Contains.html
+ST_DWithin,Technical reference,https://postgis.net/docs/ST_DWithin.html
+ST_Distance,Technical reference,https://postgis.net/docs/ST_Distance.html
+ST_IsValid,Technical reference,https://postgis.net/docs/ST_IsValid.html
+ST_Transform,Technical reference,https://postgis.net/docs/ST_Transform.html

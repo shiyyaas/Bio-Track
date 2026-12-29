@@ -59,3 +59,9 @@ The [competitor review](phase-4-competitors.md) compares desktop, hosted, connec
 [Phase 7 · Ecological analytics and biodiversity metrics](phase-7-ecology.md) · [Calculation rules](phase-7-protocol.md) · [Evidence and reproduction](phase-7-methods.md)
 
 [Source register](assets/phase-7/sources.csv) · [Published table extract](assets/phase-7/ranthambhore.csv) · [Synthetic sensitivity analysis](assets/phase-7/rates.csv) · [Calculation script](assets/phase-7/analyse.py)
+
+## Phase 8 · GIS and spatial wildlife analytics
+
+[Phase 8 · GIS and spatial wildlife analytics](phase-8-gis.md) · [Kerala map](assets/phase-8/kerala.svg) · [Field protocol](phase-8-protocol.md) · [Evidence and reproduction](phase-8-methods.md)
+
+[Sources](assets/phase-8/sources.csv) · [Input hashes](assets/phase-8/inputs.csv) · [Reference GeoJSON](assets/phase-8/kerala-grid.geojson) · [Grid sensitivity](assets/phase-8/grids.csv)

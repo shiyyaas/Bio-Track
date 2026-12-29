@@ -1,0 +1,8 @@
+signed_m,station_m,boundary_m,footprint_m,low_m,high_m,decision
+-41,10,10,20,-81,-1,outside
+-40,10,10,20,-80,0,review
+-6,10,10,20,-46,34,review
+0,10,10,20,-40,40,review
+25,10,10,20,-15,65,review
+40,10,10,20,0,80,review
+41,10,10,20,1,81,inside

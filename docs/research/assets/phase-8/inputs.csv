@@ -1,0 +1,6 @@
+file,bytes,sha256,url
+boundary,46172362,dd6318049544f0d13df2c66a53698e98be4f8b08c13916cce31933cf08dd4c40,https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM1/geoBoundaries-IND-ADM1.geojson
+N06E075.tif,14485973,b12ad89fcfd0f4b69fae04844d613abd768cfa01ea989e6688386d759035ec59,https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N06E075_Map.tif
+N09E075.tif,75590338,913f22dd9ba2b05f52eeb104ca88aa5162ec2d0a5dcef1124d4f19546ac49558,https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N09E075_Map.tif
+N12E072.tif,11493386,df9c3244d807322ac585390afd8e13e4d6fa2b8a7c3efd9d132e948f2a04a8c9,https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N12E072_Map.tif
+N12E075.tif,127650362,f9269901e07d86c2e180d661d0e8924e3ee57dd589f7433b9874861b3c65a978,https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N12E075_Map.tif

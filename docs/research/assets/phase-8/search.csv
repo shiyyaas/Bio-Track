@@ -1,0 +1,6 @@
+service,query,total_or_status,returned
+Exa,Kerala forest division GIS maps KFD elephant corridors Kerala spatial mapping,free limit,0
+Exa,Western Ghats elephant connectivity resistance model validation conflict Kerala camera trap hotspots,results,7
+Europe PMC,"""Western Ghats"" AND elephant AND connectivity",30,30
+Europe PMC,"Kerala AND ""human wildlife conflict"" AND spatial",11,11
+Europe PMC,"""camera trap"" AND ""corridor"" AND connectivity AND validation",72,40
