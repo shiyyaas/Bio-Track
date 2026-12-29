@@ -73,3 +73,7 @@ These are unresolved referrals, not established permissions. Ask the competent i
 Read CORE.md, AGENTS.md, research indexes, Git history and relevant earlier studies. Three Exa queries reached the service limit. Direct retrieval supplied the linked official CERT-In documents and Kerala orders. Rechecked order identifiers and dates against the earlier Malayalam review. Extraction was imperfect. India Code returned intermediary pages, and official Gazette and Kerala Forest Department retrieval did not establish a current consolidated rule set. Use the private reproductions for issue spotting. Refresh the legal register against authenticated texts, later amendments, judgments and local instructions before acting.
 
 The [register](assets/phase-13/sources.csv) distinguishes official texts, archived copies, commentary, guidance and abstract evidence. The [conservation ethics paper](https://doi.org/10.1111/csp2.374) was reviewed at abstract level via Crossref. External works remain subject to their respective terms. Only factual summaries and links are included. No external media, texts, personal data or field locations were redistributed. The diagram, worksheets and synthetic examples are original.
+
+### Product scope alignment (29 December 2026)
+
+The [updated product access scope](../../CORE.md#users-access-and-deployment) requires approval of researchers and anonymous public education. This is a product decision, not a legal conclusion or authorization to disclose data; the legal review and outstanding permission checks still apply.

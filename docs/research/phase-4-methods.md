@@ -2,6 +2,10 @@
 
 [Report](phase-4-competitors.md) · [Source register](assets/phase-4/sources.csv) · [Search log](assets/phase-4/search.csv) · [Proposed trials](phase-4-trial.md)
 
+## Kerala-specific follow-up (29 December 2026)
+
+The [local solutions companion](phase-4-kerala-solutions.md) adds a targeted web search of Kerala institutional and government sources, historical official reports and one news report. See the [source register with access and reuse limits](assets/phase-4/kerala-sources.csv) and [executed searches](assets/phase-4/kerala-search.csv). No exhaustive screening total was recorded. Full text or indexed excerpts were used as explicitly documented; authenticated product functions, APIs and current operational status were not tested. The local sources supplement rather than alter the original international comparison and calculations.
+
 ## Scope and evidence strength
 
 Desk review on 28 December 2026 using the workspace clock. Earlier studies covered regional survey practice, incident response, data rights and model concepts. The remaining decision was whether existing workflows could already serve BioTrack. We included named alternatives from the Phase 3 discussion and added overlapping platforms and integration options found in their documentation. Hardware, software components and operating programmes have different roles.

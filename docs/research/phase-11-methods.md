@@ -37,3 +37,7 @@ python3 docs/research/assets/phase-11/capacity.py | diff - docs/research/assets/
 ```
 
 This deterministic fluid calculation ignores burst variance, nonuniform media sizes, video decoding, GPU batching, human review time and simultaneous network recovery. It cannot provide latency percentiles or an availability guarantee. Measure per-stage arrival and service traces on authorized hardware, including blanks, IR, rainy foliage and mixed species. Replay identical traces with isolated and shared worker capacity. Report independent passage misses under the [field protocol](phase-10-protocol.md). No wildlife performance or active-night estimate was measured in Phase 11.
+
+### Product scope alignment (29 December 2026)
+
+The [updated access and deployment scope](../../CORE.md#users-access-and-deployment) adds three access levels and scoped researcher approvals. Existing calculations and technology comparisons do not validate authentication, authorization, disclosure controls or either warning path; these require new implementation tests.

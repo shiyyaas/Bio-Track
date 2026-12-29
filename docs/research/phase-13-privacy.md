@@ -79,7 +79,7 @@ Generate public outputs server-side from an approved snapshot. Remove EXIF, file
 
 ## 5. Security decisions that change the design
 
-The [Phase 11 architecture](phase-11-architecture.md) separates survey processing from duty dispatch. Extend it with restricted originals, a separate location crosswalk and a disclosure-reviewed export store. An anonymous public viewer should have no route to the raw store. A full role-management product remains deferred. Named accounts, scoped access and revocation are necessary for a real pilot.
+The [Phase 11 architecture](phase-11-architecture.md) separates survey processing from duty dispatch. Extend it with restricted originals, a separate location crosswalk and a disclosure-reviewed export store. An anonymous public viewer should have no route to the raw store. [CORE.md](../../CORE.md#users-access-and-deployment) now requires role-based access and Forest Department researcher approval in the first release. Named privileged and researcher accounts, scoped access, approval and revocation are required; public access is anonymous and limited to cleared publications. Researcher approval alone does not authorize sensitive coordinates or identifiable footage. The existing pilot safeguards and permissions remain required.
 
 |Failure|Proposed protection|Evidence to collect|
 |---|---|---|

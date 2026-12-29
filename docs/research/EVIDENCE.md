@@ -1,5 +1,7 @@
 # Initial evidence review
 
+**Scope update (29 December 2026):** See [CORE.md](../../CORE.md#users-access-and-deployment) for the owner-approved access levels and manual/automatic warning requirements. These are product decisions, not newly verified evidence; the evidence and field-validation limitations below remain unchanged.
+
 Full study index: [README.md](README.md). Evidence state and remaining needs: [STATUS.md](STATUS.md). Document conventions: [STYLE.md](STYLE.md).
 
 The repository contained a project description and agent instructions. The missing pieces were a research method, evidence for design choices and a local baseline. This targeted review inspected primary technical documentation and source files linked below. It did not test software or evaluate field footage.
@@ -42,13 +44,9 @@ The [dataset audit](phase-3-datasets.md) compares Kerala image-linked occurrence
 
 ## Phase 4 · Existing solutions
 
+The [Kerala-specific companion](phase-4-kerala-solutions.md) adds eight named or grouped local solutions/programmes and the departmental monitoring baseline, with [source access and reuse limits](assets/phase-4/kerala-sources.csv) and a [search log](assets/phase-4/kerala-search.csv). Official descriptions and historical reports establish feature overlap, not current uptime, interoperability, operational approval or uniqueness. The research application portal was evidenced through indexed public text, not an authenticated workflow.
+
 The [competitor review](phase-4-competitors.md) compares desktop, hosted, connected and operational alternatives. The [evidence register](assets/phase-4/sources.csv) and [methods](phase-4-methods.md) distinguish product documentation, pinned code and published studies. The [trial](phase-4-trial.md) is proposed. No local product ranking or performance result has been established.
-
-## Phase 4b · Kerala systems and early warning
-
-The [Kerala review](phase-4-kerala-solutions.md) profiles 25 state and state-relevant systems, maps an eleven-stage early-warning workflow, and compares research and biodiversity features. The [inventory](assets/phase-4-kerala/inventory.csv), [early-warning matrix](assets/phase-4-kerala/early-warning-matrix.csv), [research matrix](assets/phase-4-kerala/research-matrix.csv) and [decision matrix](assets/phase-4-kerala/biotrack-matrix.csv) carry the source IDs; the [methods](phase-4-kerala-methods.md) record the 27-entry search log, evidence grading, reproduction and limits.
-
-Verified primary sources cover HAWK, SHIKRA, REACH, BIOMIS/E-PBR, SARPA and the state portals. The Mankulam, Pulpally and Vadasserikkara deployments, the WildWatch workflow and vendor performance claims are **reported**, not independently tested. No API, memorandum of understanding or field reliability figure was verified. The decision is to integrate with WildWatch, the call centre, HAWK and REACH, and to build the camera-trap analytics and three-tier access layer that no Kerala system currently documents.
 
 ## Phase 5 · Detection and tracking
 

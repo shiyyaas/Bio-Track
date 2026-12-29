@@ -174,7 +174,7 @@ The tables below are a compact view. Repository links, exact licence strings, ev
 | Privacy masking | OpenCV | Apache-2.0 | Python library | Modify and integrate |
 | Three-tier access and sensitive locations | Custom | N/A | Build inside BioTrack | Build independently |
 
-**Keycloak plus Casbin.** Keycloak provides OIDC, users, groups and approval flows under Apache-2.0 (V). Casbin adds project-scoped policy rules as code (V). The three tiers from Phase 4b become groups and policies, not a new identity system.
+**Keycloak plus Casbin.** Keycloak provides OIDC, users, groups and approval flows under Apache-2.0 (V). Casbin adds project-scoped policy rules as code (V). The three tiers in CORE become groups and policies, not a new identity system.
 
 **Do not build authentication.** A BCA student can integrate Keycloak; writing a secure password reset, MFA and session system from scratch is a distraction and a risk.
 

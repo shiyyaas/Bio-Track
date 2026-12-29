@@ -51,3 +51,7 @@ done
 [Decision cases](assets/phase-9/gates.csv) check twelve pure-function expectations for origin, time, location, approval, duplicate and changed exposure. Age uncertainty uses a hypothetical 120-second boundary. A test candidate is only a result label. These examples do not run the original sixteen operational drills, exercise a provider or implement the incident database.
 
 [Message examples](assets/phase-9/messages.csv) count GSM basic characters in the specific English draft and UTF-16 units in the Malayalam draft. The illustrative limits are 160/153 and 70/67 for single/concatenated messages. A production estimator must handle GSM extension characters, provider transformations and template variables. Field reviewers must approve wording in both languages.
+
+### Product scope alignment (29 December 2026)
+
+The owner-approved [warning scope](../../CORE.md#warning-initiation-and-response) adds manual initiation by authorized officers alongside automatic live-camera warnings. The original simulations evaluate camera transport, not manual reporting, role permissions or dispatch authority; test both pathways separately before operational use.

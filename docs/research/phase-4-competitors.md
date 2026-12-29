@@ -4,6 +4,8 @@
 
 [Evidence matrix](assets/phase-4/matrix.csv) · [Source register](assets/phase-4/sources.csv) · [Comparative trial](phase-4-trial.md) · [Methods and costs](phase-4-methods.md)
 
+**Kerala-specific follow-up (29 December 2026):** [Initial comparison of local solutions](phase-4-kerala-solutions.md) documents AI warning projects, BIOMIS, the Forest Department research application platform, and official GIS systems. Compare these against BioTrack before implementing overlapping features. Current operation and integration remain unverified.
+
 ## What changes for BioTrack?
 
 [CORE.md](../../CORE.md) combines archived survey work and live response. The strongest competing workflow already covers both. Connect supports historical card uploads, detection, human verification, camera health, maps, exports and selective alerts. The desktop application covers disconnected review. A team selecting those two products still needs to verify how corrections, camera identities and effort transfer between them.

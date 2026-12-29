@@ -6,12 +6,12 @@ REACH,Research permits,No,No,,Proprietary,No,"MongoDB, Node.js, Vue.js (vendor: 
 BIOMIS / e-PBR,Biodiversity register,No,No,,Unclear; portal calls itself an open-source framework,No,NIC-hosted national portal,PBR reference data only,"Manual lookup or export, if offered",No,BIOMIS portal; NIC article,No repository or licence found despite the 'open source' wording.
 Kerala Forest GeoPortal,GIS,No,No,,Proprietary / unclear,No,KSDI state GIS,"Map layers, if terms allow",Link only; no documented service,No,KSDI portal,Could not be opened during this review.
 M-STrIPES,Patrol and conflict,No,Yes (installer and Android app),,Proprietary,"Yes, on Windows desktop (not source)","Java desktop, PostgreSQL, PostGIS, GDAL; Android app by IGIS",Patrol and conflict records for comparison,Manual export or screen reference,No,WII software page; installation manual; Play Store,Desktop installer is downloadable; source is not public.
-GEC Idukki AI monitoring,Early warning,No,No,,Proprietary / research,No,"Edge AI cameras, local alerts (reported)",None verified,None,No,KFD reporting; Phase 4b,Mankulam pilot. No public repository.
-Mission Real-Time Monitoring,Early warning,No,No,,Government / vendor,No,"AI cameras, LoRaWAN (Tata Motors MoU)",None verified,None,No,Government press release; Phase 4b,Pilot; no API or source.
-Pulpally AI fence,Early warning,No,No,,Government / vendor,No,"Thermal and laser IR, AI camera, alarms",None verified,None,No,Phase 4b,Site-specific; no software package.
-Vadasserikkara plan,Early warning,No,No,,Government,No,AI cameras and thermal drone (announced),None,None,No,Phase 4b,"Plan, not a deployed system."
-ANIDERS,Early warning,No,No,,Vendor,No,Intrusion detection and repellent device,None,None,No,Kerala Calling; Phase 4b,Vendor product.
-SARPA,Snakebite response,No,No,,Proprietary,No,Mobile and web (vendor: Leopard Tech Labs),None,None,No,Phase 4b,Separate hazard pathway.
+GEC Idukki AI monitoring,Early warning,No,No,,Proprietary / research,No,"Edge AI cameras, local alerts (reported)",None verified,None,No,KFD reporting; Phase 4 Kerala review,Mankulam pilot. No public repository.
+Mission Real-Time Monitoring,Early warning,No,No,,Government / vendor,No,"AI cameras, LoRaWAN (Tata Motors MoU)",None verified,None,No,Government press release; Phase 4 Kerala review,Pilot; no API or source.
+Pulpally AI fence,Early warning,No,No,,Government / vendor,No,"Thermal and laser IR, AI camera, alarms",None verified,None,No,Phase 4 Kerala review,Site-specific; no software package.
+Vadasserikkara plan,Early warning,No,No,,Government,No,AI cameras and thermal drone (announced),None,None,No,Phase 4 Kerala review,"Plan, not a deployed system."
+ANIDERS,Early warning,No,No,,Vendor,No,Intrusion detection and repellent device,None,None,No,Kerala Calling; Phase 4 Kerala review,Vendor product.
+SARPA,Snakebite response,No,No,,Proprietary,No,Mobile and web (vendor: Leopard Tech Labs),None,None,No,Phase 4 Kerala review,Separate hazard pathway.
 VAN System,Forest inventory,No,No,,Proprietary,No,Android app and web portal (Leopard Tech Labs),None,None,No,Leopard Tech Labs client page,"Inventory, not camera-trap analytics."
 TIMBER / FIREWATCH / ECOFRAME,Forest administration,No,No,,Proprietary,No,Web portals (Leopard Tech Labs),Workflow patterns only,None,No,Leopard Tech Labs works,Separate administrative systems.
-ONAG,Mortality dashboard,No,No,,Government / unclear,No,Reported dashboard,None verified,None,No,Kerala Calling; Phase 4b,No public portal; may be SHIKRA under another name.
+ONAG,Mortality dashboard,No,No,,Government / unclear,No,Reported dashboard,None verified,None,No,Kerala Calling; Phase 4 Kerala review,No public portal; may be SHIKRA under another name.

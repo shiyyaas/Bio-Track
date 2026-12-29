@@ -4,6 +4,8 @@
 
 **Proposed procedure for testing only.** No recipient list, channel, threshold or public release power has been approved. Run replay with external delivery disabled. Any later delivery drill must use an isolated test environment, consenting test recipients and conspicuous test messages. Keep normal response arrangements intact.
 
+The [updated product scope](../../CORE.md#warning-initiation-and-response) requires testing both a policy-authorized automatic live-camera warning and an independently verified current manual report entered by an authorized duty officer. Run both through the same release, freshness, recipient, acknowledgement, deduplication and audit checks. Verify that public and researcher accounts cannot initiate either path and that archive import, correction or reprocessing cannot dispatch.
+
 ## Separate evidence, incidents and delivery attempts
 
 | Record | Stable identity and evidence | What can change |

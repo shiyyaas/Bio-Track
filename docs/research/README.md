@@ -7,6 +7,8 @@ This is the entry point for BioTrack's research. It records what we set out to l
 - **Initial evidence review and source limitations:** [EVIDENCE.md](EVIDENCE.md)
 - **Product scope:** [CORE.md](../../CORE.md)
 
+The owner-approved [access and deployment scope](../../CORE.md#users-access-and-deployment) now makes research/learning the primary experience, adds three access levels and requires Forest Department-controlled manual and automatic warnings. These are product requirements, not new evidence or validated capabilities; interpret earlier pilot protocols under this scope without weakening archive isolation or release safeguards.
+
 Each phase has up to three documents: a **study** that states a decision, an **evidence** file with sources, methods and reproduction, and a **protocol or trial** that proposes the field test. Data, charts and scripts live under `assets/phase-N/`. The suffix on the third document varies with what that phase needs (protocol, trial, benchmark, pilot, acquisition); the table treats them as equivalent.
 
 ## Index of studies
@@ -17,8 +19,7 @@ Each phase has up to three documents: a **study** that states a decision, an **e
 | 1 | Camera trapping and conservation in Kerala | [study](phase-1-kerala.md) | [search log](phase-1-methods.md) · [field companion](phase-1-field.md) | [baseline protocol](01-baseline.md) | [assets](assets/phase-1/) |
 | 2 | Human–wildlife conflict and early warning | [study](phase-2-conflict.md) | [methods](phase-2-methods.md) | [pilot protocol](phase-2-pilot.md) | [assets](assets/phase-2/) |
 | 3 | Wildlife datasets and availability | [study](phase-3-datasets.md) | [methods](phase-3-methods.md) · [species audit](phase-3-species-audit.md) | [acquisition plan](phase-3-acquisition.md) | [assets](assets/phase-3/) |
-| 4 | Existing solutions and competitors | [study](phase-4-competitors.md) | [methods](phase-4-methods.md) | [comparative trial](phase-4-trial.md) | [assets](assets/phase-4/) |
-| 4b | Kerala systems and early warning | [study](phase-4-kerala-solutions.md) | [methods](phase-4-kerala-methods.md) | — | [assets](assets/phase-4-kerala/) |
+| 4 | Existing solutions and competitors | [study](phase-4-competitors.md) · [Kerala solutions](phase-4-kerala-solutions.md) | [methods](phase-4-methods.md) | [comparative trial](phase-4-trial.md) | [assets](assets/phase-4/) |
 | 5 | Wildlife detection and tracking | [study](phase-5-detection.md) | [methods](phase-5-methods.md) | [field benchmark](phase-5-benchmark.md) | [assets](assets/phase-5/) |
 | 6 | Species classification and identification | [study](phase-6-identification.md) | [methods](phase-6-methods.md) | [Kerala trial](phase-6-trial.md) | [assets](assets/phase-6/) |
 | 7 | Ecological analytics and biodiversity metrics | [study](phase-7-ecology.md) | [methods](phase-7-methods.md) | [calculation rules](phase-7-protocol.md) | [assets](assets/phase-7/) |

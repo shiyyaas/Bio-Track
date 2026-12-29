@@ -50,3 +50,7 @@ Run each [drill](assets/phase-13/drills.csv) with fabricated identifiers and a f
 Count failures and delays per exercise. For screening, independently label authorized whole bursts and report missed person-bearing bursts divided by all reference person-bearing bursts, with uncertainty and counts by lighting and site class. Measure both erroneous withholding of usable wildlife evidence and missed human content. Report median and worst time to revoke access and document whether the disconnected copy remained readable. A zero in a small trial cannot establish safety.
 
 Stop the affected operation for unapproved capture, an exposed sensitive record, an unauthorized send, a lost legal hold, an unowned reporting deadline or an unresolved community safety concern. Preserve urgent fallback channels. Resume only after accountable review, corrective action and a witnessed repeat of the failed case.
+
+### Product scope alignment (29 December 2026)
+
+Before any operational pilot, verify department approval, rejection, expiry and revocation of researcher access; deny cross-role operations on APIs, media, maps and exports; inspect cleared public snapshots for sensitive locations and personal information; and audit both manual and automatic warning workflows with delivery disabled or isolated consenting test recipients.

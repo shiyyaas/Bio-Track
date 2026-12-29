@@ -47,3 +47,7 @@ python3 docs/research/assets/phase-12/contrast.py | diff - docs/research/assets/
 ```
 
 Ratios cover solid fill values only. Zoom, browser rendering, glare, interactive states and assistive technology were not tested. Third-party sources are linked and summarized in original language under their respective terms. No third-party content licence or redistribution permission is assumed. The task prompts, worksheet and calculations are original.
+
+### Product scope alignment (29 December 2026)
+
+The [updated product scope](../../CORE.md#users-access-and-deployment) includes anonymous public education, approved researcher analytics and Forest Department administration. The existing UX research does not establish usability or access safety for all three experiences.
