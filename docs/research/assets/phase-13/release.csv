@@ -1,0 +1,4 @@
+synthetic_view,count,decision
+All stations including protected group,21,review jointly
+Other stations only,20,withhold paired breakdown
+Protected group inferred by subtraction,1,never publish as a separate row

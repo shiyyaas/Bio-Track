@@ -89,3 +89,9 @@ The proposed pilot compares existing tools with a modular application, local jou
 [Research](phase-12-ux.md) · [Usability trial](phase-12-trial.md) · [Methods](phase-12-methods.md) · [Sources](assets/phase-12/sources.csv)
 
 Two original static concepts separate historical review and incident acceptance. Ten solid text colour combinations were checked mathematically. The 18 proposed tasks require local validation. No users, live alerts or production interfaces were tested.
+
+## Phase 13 · Privacy, security, ethics and law
+
+[Study](phase-13-privacy.md) · [Legal evidence](phase-13-law.md) · [Incident procedure](phase-13-protocol.md) · [Source register](assets/phase-13/sources.csv)
+
+The review separates Kerala field permissions, incidental personal data, ecological sensitivity, research reuse and response authority. DPDP commencement and rule details require a controlling Gazette refresh. All 12 proposed approvals remain pending. The 18 synthetic incident scenarios have not been executed.

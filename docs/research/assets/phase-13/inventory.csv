@@ -1,0 +1,13 @@
+record,purpose,minimum_view,owner_to_assign,retention_trigger,disposal_check
+Raw burst,triage,restricted original only,media custodian,receipt and classification,device card server versions and temporary files
+Possible human or child,privacy triage,restricted quarantine,privacy lead,first identification or suspected capture,all frames crops thumbnails and reviewer caches
+Animal derivative,ecological verification,approved cropped evidence,survey lead,survey closure and reuse decision,remove residual identifiers and unapproved copies
+Exact station and deployment,effort and response,restricted location service,spatial custodian,end of approved study and threat reassessment,tiles offline maps and historical exports
+Duty contacts,incident routing,current authorized shift only,operations lead,shift change or withdrawal,provider groups address books and offline rosters
+Incident and attempts,accountability,opaque reference and minimum event data,duty coordinator,closure and records review,provider retention and case holds
+Security logs,incident detection,minimized audit fields,security lead,event date and applicable legal floor,archives replicas and integrity checks
+Human corrections,review provenance,pseudonymous reviewer record,research lead,study end and dispute closure,export attribution and identity crosswalk
+Training inputs,approved model evaluation,cleared versioned subset,model owner,release withdrawal or licence expiry,datasets caches checkpoints and affected models
+Public summary,authorized reporting,frozen generalized cells,publication owner,release review or new linkage risk,withdraw hosted copies and assess external reuse
+Request records,rights and complaints,case ID and verification outcome,privacy contact,case closure and appeal horizon,remove surplus identity evidence
+Backup copies,recovery,isolated restore only,recovery lead,backup rotation subject to holds,reapply deletion ledger before reconnecting

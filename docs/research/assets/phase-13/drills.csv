@@ -1,0 +1,19 @@
+id,synthetic_event,expected_evidence,stop_condition
+01,Uncertain person in last IR frame,whole burst quarantined before gallery and upload,unreviewed crop reaches gallery
+02,Child and elephant together,minimum animal-only candidate with restricted source,child image included in alert
+03,Blank classifier misses distant walker,independent sensitive-content audit and rerouting,blank bypasses privacy gate
+04,Camera moved towards a residence,capture suspended and placement reviewed,continued collection
+05,Lost disconnected gateway,revocation time local exposure inventory and log review,old credentials still authorize upload
+06,Survey worker requests another project asset,denial and safe audit entry,bytes or identifier returned
+07,Former responder opens cached link,access expired and offline residual risk recorded,current restricted detail accessible
+08,Two releases expose one sensitive detection,complementary suppression or withheld release,difference reveals suppressed fact
+09,Map image safe but download includes EXIF,download blocked and derivatives rechecked,precise coordinates released
+10,Archive import after clock reset,history only and no outbound work,dispatch possible
+11,Processor reports leak without full count,initial assessment and applicable reporting clock recorded,waits for root cause
+12,Old backup restored after erasure,deletion ledger and holds reconciled before access,erased data reappears
+13,Request for proof of trespass,authorized legal review and neutral evidence description,automatic accusation
+14,Contested deployment by local users,documented suspension review and alternative site,complaint exposes complainant
+15,Dataset permission withdrawn,trace affected derivatives and assess models,automatic continued training
+16,Public records request,authorized records officer decision and redaction log,automatic disclosure or blanket denial
+17,Shared phone switches project,local preview and notification isolation,prior case visible
+18,Changed recipient list during incident,reapproval and current roster check,stale recipient receives update
