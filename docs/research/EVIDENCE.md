@@ -44,6 +44,8 @@ The [dataset audit](phase-3-datasets.md) compares Kerala image-linked occurrence
 
 ## Phase 4 · Existing solutions
 
+The [Kerala-specific companion](phase-4-kerala-solutions.md) adds eight named or grouped local solutions/programmes and the departmental monitoring baseline, with [source access and reuse limits](assets/phase-4/kerala-sources.csv) and a [search log](assets/phase-4/kerala-search.csv). Official descriptions and historical reports establish feature overlap, not current uptime, interoperability, operational approval or uniqueness. The research application portal was evidenced through indexed public text, not an authenticated workflow.
+
 The [competitor review](phase-4-competitors.md) compares desktop, hosted, connected and operational alternatives. The [evidence register](assets/phase-4/sources.csv) and [methods](phase-4-methods.md) distinguish product documentation, pinned code and published studies. The [trial](phase-4-trial.md) is proposed. No local product ranking or performance result has been established.
 
 ## Phase 5 · Detection and tracking

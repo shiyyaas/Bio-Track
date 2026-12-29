@@ -66,6 +66,10 @@ These block whole groups of phases. They are ordered roughly by how cheaply they
 1. **Phase 3 acquisition verification** — confirm whether any catalogue entries resolve to downloadable, correctly licensed Kerala triggers (the taxonomy side is now done in the [species audit](phase-3-species-audit.md)).
 2. **Phase 14 automation** — stand up the L1–L3 test harness so that when code and data exist, validation is not the bottleneck.
 
+### Kerala-specific competitor follow-up
+
+The [initial local solutions inventory](phase-4-kerala-solutions.md) is complete as a limited desk pass. Remaining Phase 4 work: verify deployment status and operators; expand the Kerala project inventory; obtain authorized interfaces, licences and walkthroughs; compare research/public access and operational warning features separately; test permitted integration and document adopt/integrate/build decisions. No local system was tested and no phase evidence state changes.
+
 ## 5. Honest bottom line
 
 The plan is **internally complete and externally unvalidated**. Fourteen phases each end in a decision and, where possible, a reproducible calculation. The two desk-only gaps that needed no partner (G6 taxonomy/status, G7 DPDP verification) are now closed. None of the research has been tested against Kerala cameras, footage, reviewers or responders. The fastest real progress is no longer another desk phase; it is securing G1, the field partner that the remaining evidence depends on.

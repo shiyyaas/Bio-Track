@@ -4,6 +4,10 @@
 
 This is a proposed experiment, linked to the [desk review](phase-4-competitors.md). No product has been run on BioTrack footage. Use the [empty result sheet](assets/phase-4/results.csv) to record one row per case, configuration, operator and repeat. Keep confidential evidence outside Git.
 
+## Kerala-specific comparators (proposed)
+
+Use the [initial Kerala inventory](phase-4-kerala-solutions.md) to request approved demonstrations and integration specifications for GEC Idukki monitoring, Pulpally and other warning programmes, BIOMIS, the Forest Department research application platform, the Forest Geo-Portal and the secure conflict GIS-MIS. Evaluate software and programmes as separate categories. Test a cleared camera-event handoff, a permitted GIS/data round-trip, a synthetic application-to-dataset authorization flow, and disclosure-safe public summaries. Do not file real applications, obtain restricted records or send live alerts for testing. Record unsupported or inaccessible capabilities as unverified, not absent.
+
 ## Comparators
 
 - **Survey** — Existing manual process, Timelapse, AddaxAI Desktop and the same AddaxAI output reviewed through Timelapse. Add TRAPPER or Agouti if the actual bottleneck is shared curation. Compare a hosted tool only with approved data terms.
