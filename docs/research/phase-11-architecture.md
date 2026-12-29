@@ -2,7 +2,7 @@
 
 [Decision tests and data contracts](phase-11-protocol.md) · [Sources and calculations](phase-11-methods.md) · [Project scope](../../CORE.md)
 
-**Decision** — Keep one authoritative project database, a private media store and separate processes for survey processing and urgent work. Give each field installation a local capture journal. An authorized connected camera can submit a time-limited candidate for review. An SD card, a correction and a model rerun can never initiate dispatch.
+**Decision** — Keep one authoritative project database, a private media store and separate processes for survey processing and urgent work. Give each field installation a local capture journal. An authorized connected camera can submit a time-limited candidate for review; an authorized duty officer may separately record a verified current manual report. An SD card, a correction and a model rerun can never initiate dispatch.
 
 Start by testing whether existing tools can provide capture and review. Build the smallest missing integration around deployment history, approved incident handling and auditable ecological results. The stack below is a candidate to benchmark. No procurement, software implementation, performance claim or stack commitment follows from this review.
 
@@ -33,6 +33,7 @@ flowchart TB
   A --> D[("PostgreSQL and PostGIS")]
   A --> O[("Private media store")]
   L --> D
+  M["Authorized duty officer · verified current report"] -->|Audited manual intake| D
   D --> B["Survey workers"]
   O --> B
   B --> R["Review and revision API"]
@@ -46,7 +47,7 @@ flowchart TB
   V --> U["Dashboard, maps and exports"]
 ```
 
-*Figure 1. Proposed process boundaries. Both paths write evidence to the same database. Only authenticated live intake can create an eligible candidate. The database enforces that distinction through separate write permissions and relationships. Arrows show the primary flow. The live journal retains pending envelopes through outages.*
+*Figure 1. Proposed process boundaries. Both paths write evidence to the same database. Only authenticated live intake can create a camera-derived eligible candidate; separately authorized manual intake records verified current evidence. The database enforces that distinction through separate write permissions and relationships. Arrows show the primary flow. The live journal retains pending envelopes through outages.*
 
 **One application, several process types.** Keep deployments, media, inference, review, surveys, spatial rules and incidents in separate modules with explicit write interfaces and shared migrations. Run the API, survey workers, live workers and dispatcher separately. Only the dispatcher receives provider credentials. Only approved releases can enter its queue. Restrict database connections per pool, reserve compute and uplink for live traffic and cap concurrent exports. Separate queues on a shared saturated GPU still compete. Measure that bottleneck under simultaneous loads.
 
@@ -112,4 +113,4 @@ Estimate monthly cost from retained GB-months by storage class, version history,
 3. Add an isolated live route and run [failure and recovery tests](phase-11-protocol.md) while importing a large survey. Compare deadline misses and operator workload with the existing process.
 4. Only then choose the hosting boundary, worker system and model runtime. Require field evidence and duty-owner approval before any production alerting.
 
-Full role administration remains deferred under CORE.md. Device authentication, restricted access to exact locations and a controlled release authority are minimum safeguards for any real trial.
+**Updated product scope (29 December 2026).** [CORE.md](../../CORE.md#users-access-and-deployment) now includes the Forest Department admin, approved researcher and anonymous public/student access levels in the first release. Use one authoritative backend with server-enforced scoped authorization and distinct admin, researcher and public interfaces. Serve public educational aggregates from disclosure-reviewed published snapshots; serve approved researchers only permitted research records and exports. Keep raw media, live camera operations, precise sensitive coordinates and incident/dispatch endpoints restricted. The manual warning path is a separate authenticated duty-officer intake for independently verified current evidence; it must satisfy the same release and delivery safeguards as automatic live-camera warnings. Archive, correction and model rerun paths remain ineligible. No hosting provider, implementation, permission grant or field validation is implied by this scope decision.

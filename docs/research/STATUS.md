@@ -13,6 +13,10 @@ This register answers one question: **how far is the research actually done, and
 
 No phase has reached **Field-validated**. Several have **Calculated** results; the rest are **Desk**. Every phase that proposes a field test is labelled **Proposed** on that test. This is expected for a pre-development dossier, but it must not be mistaken for completion.
 
+## Product scope update — 29 December 2026
+
+[CORE.md](../../CORE.md#users-access-and-deployment) now defines Forest Department administration, approved researcher access and public/student education, with both manual and automatic warnings restricted to authorized department operations. This is an owner-approved requirement, not a research result. The research evidence states below are unchanged. Future validation must cover registration/approval/revocation, cross-role access denials, safe publication and exports, and both warning paths including archive isolation.
+
 ## 2. Phase-by-phase status
 
 | Phase | Decision (short) | Evidence state | Field-validated | What still needs work |

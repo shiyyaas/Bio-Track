@@ -7,6 +7,8 @@ This is the entry point for BioTrack's research. It records what we set out to l
 - **Initial evidence review and source limitations:** [EVIDENCE.md](EVIDENCE.md)
 - **Product scope:** [CORE.md](../../CORE.md)
 
+The owner-approved [access and deployment scope](../../CORE.md#users-access-and-deployment) now makes research/learning the primary experience, adds three access levels and requires Forest Department-controlled manual and automatic warnings. These are product requirements, not new evidence or validated capabilities; interpret earlier pilot protocols under this scope without weakening archive isolation or release safeguards.
+
 Each phase has up to three documents: a **study** that states a decision, an **evidence** file with sources, methods and reproduction, and a **protocol or trial** that proposes the field test. Data, charts and scripts live under `assets/phase-N/`. The suffix on the third document varies with what that phase needs (protocol, trial, benchmark, pilot, acquisition); the table treats them as equivalent.
 
 ## Index of studies

@@ -38,3 +38,7 @@ Report raw counts by task, language, device and connection. For small samples sh
 **Pause and redesign** after an unsafe archive action, false acceptance, sensitive disclosure or silent loss of evidence. Distinguish attempts blocked by safeguards from completed harms. Retest the affected workflow with new cases. Agree operational deadlines and tolerances with duty owners before trials. Zero observed errors in a small round cannot establish safety.
 
 Store anonymized codes in the worksheet. Keep consent records separately under approved retention arrangements. Exclude names, contacts, exact locations, real footage and unrestricted recordings from GitHub. Share aggregate findings only after disclosure review.
+
+### Product scope alignment (29 December 2026)
+
+Extend the proposed trial with anonymous public species/statistics exploration, researcher registration and approval/rejection, scoped research graph/map/export tasks, and admin camera and incident tasks. Verify that researcher and public accounts cannot access operational controls or sensitive records. Test both authorized warning initiation paths using isolated test recipients only. Record per-role task completion, errors and denied-access outcomes separately.

@@ -62,7 +62,7 @@ sequenceDiagram
 
 ## 3. Eligibility and spatial decisions
 
-Only a live intake transaction can mint an eligibility record. Require a foreign key to that record for a candidate. Deny import and model workers write access to eligibility, release and outbox tables. Reprocessing can append analysis but cannot mint eligibility. A human review of historical media has no dispatch action.
+Only a live intake transaction can mint a camera-derived eligibility record. The updated [product scope](../../CORE.md#warning-initiation-and-response) also permits a separate authenticated manual duty-officer intake grounded in independently verified current evidence; it must mint its own audited eligibility record, use the same freshness, authorization and dispatch gates, and never accept archive processing as its trigger. Require a foreign key to that record for a candidate. Deny import and model workers write access to eligibility, release and outbox tables. Reprocessing can append analysis but cannot mint eligibility. A human review of historical media has no dispatch action.
 
 For corrected capture time t, combined uncertainty u and approved useful window W, the earliest expiry is t − u + W. At intake, review, retry and dispatch require current time plus a conservative bound on remaining work to be strictly earlier than expiry. Reject unknown bounds, future-clock anomalies and invalid or superseded policy. Use the [Phase 9 gate fixtures](assets/phase-9/gates.csv) under their original assumptions and add downstream-delay cases. W requires local approval.
 

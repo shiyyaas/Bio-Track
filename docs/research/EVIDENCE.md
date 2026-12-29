@@ -1,5 +1,7 @@
 # Initial evidence review
 
+**Scope update (29 December 2026):** See [CORE.md](../../CORE.md#users-access-and-deployment) for the owner-approved access levels and manual/automatic warning requirements. These are product decisions, not newly verified evidence; the evidence and field-validation limitations below remain unchanged.
+
 Full study index: [README.md](README.md). Evidence state and remaining needs: [STATUS.md](STATUS.md). Document conventions: [STYLE.md](STYLE.md).
 
 The repository contained a project description and agent instructions. The missing pieces were a research method, evidence for design choices and a local baseline. This targeted review inspected primary technical documentation and source files linked below. It did not test software or evaluate field footage.

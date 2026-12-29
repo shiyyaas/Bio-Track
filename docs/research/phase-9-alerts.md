@@ -12,6 +12,8 @@ For each use case, agree on the earliest plausible exposure time, required actio
 
 **Illustration.** An independently reconstructed exposure at 18:12, four minutes for protective action and one minute of allowance imply a decision before 18:07. A frame at 18:00 that reaches a phone at 18:01 leaves six minutes for review and decision. A decision at 18:08 misses the target even if every delivery status was successful. Reconstruct ranges when the time of exposure is uncertain. These times are invented.
 
+**Product scope update:** [CORE.md](../../CORE.md#warning-initiation-and-response) requires both automatic policy-authorized live detection warnings and authorized manual duty-officer initiation from independently verified current evidence. Both use the same freshness, authorization, deduplication and incident lifecycle; archive imports cannot dispatch. This supervised pilot remains proposed and does not establish permission for live use.
+
 A fixed camera observes a place at capture. It cannot establish the animal's current position, direction or speed. A zone match can initiate restricted review. Public warning requires separate authority, evidence and procedures.
 
 ## 2. What Indian deployments establish

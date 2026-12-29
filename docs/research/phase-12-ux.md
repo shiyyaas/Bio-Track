@@ -4,7 +4,7 @@
 
 **Decision** — Give survey teams a work queue and responders a persistent duty inbox. A survey filter can hide yesterday's observations. It must never hide today's open incident. Conversely, importing an SD card with a recent elephant image must never offer a dispatch action.
 
-This is a proposed design for Kerala. The screens use fabricated records. No forest officer, reviewer or responder has tested them. The design leaves technology and role administration open.
+This is a proposed design for Kerala. The screens use fabricated records. No forest officer, reviewer or responder has tested them. The design leaves the technology choice open. The updated [product scope](../../CORE.md#users-access-and-deployment) requires three first-release experiences: an anonymous educational portal, an approved researcher workspace for graphs, maps, species and research exports, and a Forest Department admin workspace that includes the research tools plus camera operations, researcher approval and manual/automatic incident warnings. The original usability findings and proposed trials remain unvalidated.
 
 ## 1. Choose the starting screen by task
 
