@@ -95,3 +95,9 @@ Two original static concepts separate historical review and incident acceptance.
 [Study](phase-13-privacy.md) · [Legal evidence](phase-13-law.md) · [Incident procedure](phase-13-protocol.md) · [Source register](assets/phase-13/sources.csv)
 
 The review separates Kerala field permissions, incidental personal data, ecological sensitivity, research reuse and response authority. DPDP commencement and rule details require a controlling Gazette refresh. All 12 proposed approvals remain pending. The 18 synthetic incident scenarios have not been executed.
+
+## Phase 14 · Testing, evaluation and validation
+
+[Study](phase-14-testing.md) · [Validation protocol](phase-14-protocol.md) · [Evidence and reproduction](phase-14-methods.md) · [Acceptance matrix](assets/phase-14/validation-matrix.csv) · [Sources](assets/phase-14/sources.csv)
+
+The study adds a five-layer validation scheme (component, integration, offline model evaluation, field acceptance, production monitoring), a per-module acceptance matrix and disaggregated-reporting rules drawn from ISO/IEC/IEEE 29119, ISO/IEC 25010 and the NIST AI RMF. Reproducible sample-size and zero-failure calculations set precision expectations before fieldwork. No component, model, dataset or alert was tested; every acceptance limit remains to be agreed locally.
