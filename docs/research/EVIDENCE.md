@@ -38,7 +38,7 @@ The [Kerala study](phase-2-conflict.md) separates reported harm, applications an
 
 ## Phase 3 · Wildlife datasets
 
-The [dataset audit](phase-3-datasets.md) compares Kerala image-linked occurrences, regional camera-derived records and external camera imagery. See the [source catalogue](assets/phase-3/catalogue.csv), [methods and licence checks](phase-3-methods.md) and [local acquisition plan](phase-3-acquisition.md). Media availability and field validation remain separate decisions.
+The [dataset audit](phase-3-datasets.md) compares Kerala image-linked occurrences, regional camera-derived records and external camera imagery. See the [source catalogue](assets/phase-3/catalogue.csv), [methods and licence checks](phase-3-methods.md) and [local acquisition plan](phase-3-acquisition.md). Media availability and field validation remain separate decisions. The [target species audit](phase-3-species-audit.md) resolves three name conflicts, finds 18 of the 20 targets in Schedule I (2 in Schedule II) under the 2022 schedules, and flags CITES values as secondary.
 
 ## Phase 4 · Existing solutions
 

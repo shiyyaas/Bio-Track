@@ -16,7 +16,7 @@ Each phase has up to three documents: a **study** that states a decision, an **e
 | 0 | Scoping review and study design | [CORE.md](../../CORE.md) | [evidence review](EVIDENCE.md) | [first study protocol](01-baseline.md) | — |
 | 1 | Camera trapping and conservation in Kerala | [study](phase-1-kerala.md) | [search log](phase-1-methods.md) · [field companion](phase-1-field.md) | [baseline protocol](01-baseline.md) | [assets](assets/phase-1/) |
 | 2 | Human–wildlife conflict and early warning | [study](phase-2-conflict.md) | [methods](phase-2-methods.md) | [pilot protocol](phase-2-pilot.md) | [assets](assets/phase-2/) |
-| 3 | Wildlife datasets and availability | [study](phase-3-datasets.md) | [methods](phase-3-methods.md) | [acquisition plan](phase-3-acquisition.md) | [assets](assets/phase-3/) |
+| 3 | Wildlife datasets and availability | [study](phase-3-datasets.md) | [methods](phase-3-methods.md) · [species audit](phase-3-species-audit.md) | [acquisition plan](phase-3-acquisition.md) | [assets](assets/phase-3/) |
 | 4 | Existing solutions and competitors | [study](phase-4-competitors.md) | [methods](phase-4-methods.md) | [comparative trial](phase-4-trial.md) | [assets](assets/phase-4/) |
 | 5 | Wildlife detection and tracking | [study](phase-5-detection.md) | [methods](phase-5-methods.md) | [field benchmark](phase-5-benchmark.md) | [assets](assets/phase-5/) |
 | 6 | Species classification and identification | [study](phase-6-identification.md) | [methods](phase-6-methods.md) | [Kerala trial](phase-6-trial.md) | [assets](assets/phase-6/) |

@@ -2,7 +2,7 @@
 
 **Decision** — Proceed with public-data experiments on import, label review and detection. Reserve Kerala performance claims for independently sampled local deployments. This search found useful regional evidence but did not verify a downloadable Kerala camera-trap archive containing consecutive triggers, blanks, infrared imagery, deployment histories and verified species labels together.
 
-[20-group coverage matrix](assets/phase-3/coverage.csv) · [Dataset catalogue](assets/phase-3/catalogue.csv) · [Methods and licence audit](phase-3-methods.md) · [Collection and validation plan](phase-3-acquisition.md)
+[20-group coverage matrix](assets/phase-3/coverage.csv) · [Dataset catalogue](assets/phase-3/catalogue.csv) · [Methods and licence audit](phase-3-methods.md) · [Collection and validation plan](phase-3-acquisition.md) · [Species name, status and schedule audit](phase-3-species-audit.md)
 
 ## What is available?
 
