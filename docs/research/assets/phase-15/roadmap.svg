@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="720" viewBox="0 0 1080 720" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1080" height="720" fill="#ffffff"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#52606d"/></marker></defs>
+<text x="24" y="38" font-size="22" font-weight="700" fill="#1f2933">Integration order and dependencies</text>
+<text x="24" y="62" font-size="12" fill="#52606d">M0 is a gate. M1 and M2 can run in parallel. M6 starts only after M4 and M5.</text>
+<rect x="410" y="100" width="300" height="82" rx="8" fill="#fbe9e7" stroke="#b03a2e" stroke-width="1.4"/>
+<text x="422" y="124" font-size="13" font-weight="700" fill="#1f2933">M0 · Licence and standards gate</text>
+<text x="422" y="144" font-size="10.5" fill="#52606d">1–2 weeks · freeze Camtrap DP</text>
+<text x="422" y="159" font-size="10.5" fill="#52606d">legal review of NC and AGPL</text>
+<rect x="150" y="220" width="300" height="82" rx="8" fill="#e8f5ee" stroke="#2e7d5b" stroke-width="1.4"/>
+<text x="162" y="244" font-size="13" font-weight="700" fill="#1f2933">M1 · Offline import</text>
+<text x="162" y="264" font-size="10.5" fill="#52606d">2–4 weeks · SQLite, AddaxAI</text>
+<text x="162" y="279" font-size="10.5" fill="#52606d">adapter, duplicate and resume</text>
+<rect x="670" y="220" width="300" height="82" rx="8" fill="#fdf3e0" stroke="#b7791f" stroke-width="1.4"/>
+<text x="682" y="244" font-size="13" font-weight="700" fill="#1f2933">M2 · AI baseline</text>
+<text x="682" y="264" font-size="10.5" fill="#52606d">4–8 weeks · MegaDetector,</text>
+<text x="682" y="279" font-size="10.5" fill="#52606d">SpeciesNet, Kerala test set</text>
+<rect x="410" y="340" width="300" height="82" rx="8" fill="#e6f0f7" stroke="#1f5f8b" stroke-width="1.4"/>
+<text x="422" y="364" font-size="13" font-weight="700" fill="#1f2933">M3 · Storage and API</text>
+<text x="422" y="384" font-size="10.5" fill="#52606d">6–10 weeks · PostGIS, SeaweedFS</text>
+<text x="422" y="399" font-size="10.5" fill="#52606d">FastAPI, review and correction</text>
+<rect x="150" y="460" width="300" height="82" rx="8" fill="#e8f5ee" stroke="#2e7d5b" stroke-width="1.4"/>
+<text x="162" y="484" font-size="13" font-weight="700" fill="#1f2933">M4 · Analytics and exports</text>
+<text x="162" y="504" font-size="10.5" fill="#52606d">10–14 weeks · effort, RAI,</text>
+<text x="162" y="519" font-size="10.5" fill="#52606d">diversity, Camtrap DP export</text>
+<rect x="670" y="460" width="300" height="82" rx="8" fill="#e6f0f7" stroke="#1f5f8b" stroke-width="1.4"/>
+<text x="682" y="484" font-size="13" font-weight="700" fill="#1f2933">M5 · Alerts and incidents</text>
+<text x="682" y="504" font-size="10.5" fill="#52606d">12–16 weeks · queue, Apprise,</text>
+<text x="682" y="519" font-size="10.5" fill="#52606d">acknowledgement, escalation</text>
+<rect x="410" y="580" width="300" height="82" rx="8" fill="#fbe9e7" stroke="#b03a2e" stroke-width="1.4"/>
+<text x="422" y="604" font-size="13" font-weight="700" fill="#1f2933">M6 · Three-tier web and pilot</text>
+<text x="422" y="624" font-size="10.5" fill="#52606d">14–20 weeks · Keycloak, Casbin,</text>
+<text x="422" y="639" font-size="10.5" fill="#52606d">masking, shadow pilot</text>
+<path d="M500,182 L500,200 L360,200" fill="none" stroke="#52606d" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M620,182 L620,200 L760,200" fill="none" stroke="#52606d" stroke-width="1.4" marker-end="url(#a)"/>
+<line x1="300" y1="302" x2="560" y2="336" stroke="#52606d" stroke-width="1.4" marker-end="url(#a)"/>
+<line x1="820" y1="302" x2="560" y2="336" stroke="#52606d" stroke-width="1.4" marker-end="url(#a)"/>
+<line x1="560" y1="422" x2="300" y2="456" stroke="#52606d" stroke-width="1.4" marker-end="url(#a)"/>
+<line x1="560" y1="422" x2="820" y2="456" stroke="#52606d" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M300,542 L300,560 L500,560" fill="none" stroke="#52606d" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M560,542 L560,560 L880,560" fill="none" stroke="#52606d" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="24" y="700" font-size="10.5" fill="#52606d">Durations are estimates, not commitments. Acceptance measures and stop conditions are in the integration plan.</text>
+</svg>

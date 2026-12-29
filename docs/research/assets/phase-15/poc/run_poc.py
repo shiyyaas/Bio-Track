@@ -149,7 +149,7 @@ for name, fn in [("P1 Camtrap DP validation", p1_camtrap_dp), ("P2 Apprise offli
     run(name, fn)
 
 with RESULTS.open("w", newline="") as f:
-    w = csv.DictWriter(f, fieldnames=["test", "status", "detail", "elapsed_ms", "maxrss_mb", "environment"])
+    w = csv.DictWriter(f, fieldnames=["test", "status", "detail", "elapsed_ms", "maxrss_mb", "environment"], lineterminator="\n")
     w.writeheader(); w.writerows(rows)
 print(f"wrote {RESULTS}")
 failures = [r for r in rows if r["status"] == "fail"]

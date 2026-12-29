@@ -109,3 +109,9 @@ The review separates Kerala field permissions, incidental personal data, ecologi
 [Study](phase-14-testing.md) · [Validation protocol](phase-14-protocol.md) · [Evidence and reproduction](phase-14-methods.md) · [Acceptance matrix](assets/phase-14/validation-matrix.csv) · [Sources](assets/phase-14/sources.csv)
 
 The study adds a five-layer validation scheme (component, integration, offline model evaluation, field acceptance, production monitoring), a per-module acceptance matrix and disaggregated-reporting rules drawn from ISO/IEC/IEEE 29119, ISO/IEC 25010 and the NIST AI RMF. Reproducible sample-size and zero-failure calculations set precision expectations before fieldwork. No component, model, dataset or alert was tested; every acceptance limit remains to be agreed locally.
+
+## Phase 15 · Software reuse and self-hosted integration
+
+[Study](phase-15-reuse.md) · [Evidence and reproduction](phase-15-methods.md) · [Integration plan](phase-15-integration.md) · [Component register](assets/phase-15/components.csv) · [Kerala availability](assets/phase-15/kerala-availability.csv) · [Sources](assets/phase-15/sources.csv)
+
+Sixteen Kerala systems were audited: none exposes public source code, and only M-STrIPES offers downloadable software (a closed Windows installer and Android app). The study assesses 64 reusable components and 55 repository licences. Twenty can be reused directly, nine self-hosted, three modified and two built; twenty-five are deferred and five rejected. Six PoC probes passed in GitHub Actions run 52516705363: Camtrap DP validation, Apprise parsing, SQLite WAL resume, ONNX CPU inference, a licence gate and FFmpeg frame extraction. No wildlife model ran on Kerala footage, no camera or database was deployed, and no legal opinion was obtained.

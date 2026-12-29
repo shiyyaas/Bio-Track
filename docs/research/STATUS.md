@@ -33,6 +33,7 @@ No phase has reached **Field-validated**. Several have **Calculated** results; t
 | 12 | Survey queue and responder duty inbox; no dispatch from imports | Calculated | No | Usability sessions with reviewers and duty officers; SUS and task success |
 | 13 | Synthetic records and disabled delivery until documented | Desk | No | Site permissions, purpose mapping, containment and recovery drills (DPDP dates verified) |
 | 14 | Five-layer validation; gate on decision margin and held-out-site intervals | Calculated | No | Executed L1–L3 tests once code exists; L4 field acceptance |
+| 15 | Reuse a permissive core; build the Kerala layer; no mandatory government or hosted API | Calculated + Tested (component) | No | MegaDetector/SpeciesNet on Kerala footage; legal review of CC BY-NC and AGPL; KFD API terms |
 
 ## 3. Cross-cutting gaps
 
@@ -50,6 +51,7 @@ These block whole groups of phases. They are ordered roughly by how cheaply they
 | G8 | Camera compatibility and dated local hardware quotes | phases 10, 11 | Vendor + partner |
 | G9 | Local labour, connectivity and cost figures | phases 4, 10, 11 | Partner-dependent |
 | G10 | Documented API, data-sharing terms and measured reliability for Kerala systems | phases 4b, 9, 11, 14 | Needs partner and memorandum |
+| G11 | Written licence opinion for CC BY-NC weights, AGPL components and GPL process boundaries, plus a BioTrack repository licence | phases 5, 6, 9, 15 | Legal review |
 
 ### G6 — resolved 29 December 2026
 
@@ -63,6 +65,10 @@ These block whole groups of phases. They are ordered roughly by how cheaply they
 
 [Phase 4b](phase-4-kerala-solutions.md) found no public API documentation for WildWatch, Mission Real-Time Monitoring, SHIKRA, ONAG, the Kerala GeoPortal or BIOMIS, and no measured false-alarm or latency figure for any Kerala early-warning system. The visible integration path is HAWK's DCMS API and the call centre's SMS ticket. Confirm the rest in writing before designing an adapter: endpoint, schema, authentication, rate limits, retention and the department's data-sharing terms. Treat ONAG and SHIKRA as unresolved until the department says whether they are one function.
 
+### G11 — open
+
+[Phase 15](phase-15-reuse.md) found that the closest regional classifier is CC BY-NC 4.0, that several useful components are AGPL-3.0, and that the BioTrack repository itself has no licence. A written opinion must cover government use, redistribution to another department, network use and GPL process boundaries. The M0 gate in the [integration plan](phase-15-integration.md) blocks implementation until this is resolved.
+
 ## 4. What needs no partner and can start now
 
 1. **Phase 3 acquisition verification** — confirm whether any catalogue entries resolve to downloadable, correctly licensed Kerala triggers (the taxonomy side is now done in the [species audit](phase-3-species-audit.md)).
@@ -70,4 +76,4 @@ These block whole groups of phases. They are ordered roughly by how cheaply they
 
 ## 5. Honest bottom line
 
-The plan is **internally complete and externally unvalidated**. Fourteen phases each end in a decision and, where possible, a reproducible calculation. The two desk-only gaps that needed no partner (G6 taxonomy/status, G7 DPDP verification) are now closed. None of the research has been tested against Kerala cameras, footage, reviewers or responders. The fastest real progress is no longer another desk phase; it is securing G1, the field partner that the remaining evidence depends on.
+The plan is **internally complete and externally unvalidated**. Fifteen phases each end in a decision and, where possible, a reproducible calculation. The two desk-only gaps that needed no partner (G6 taxonomy/status, G7 DPDP verification) are now closed. None of the research has been tested against Kerala cameras, footage, reviewers or responders. The fastest real progress is no longer another desk phase; it is securing G1, the field partner that the remaining evidence depends on.

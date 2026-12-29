@@ -1,0 +1,56 @@
+full_name,url,licence_spdx,stars,archived,last_push,language,description
+PetervanLunteren/AddaxAI,https://github.com/PetervanLunteren/AddaxAI,MIT,217,False,2026-12-28,Python,"AI-assisted camera trap analysis: detection, species recognition, verification, dashboards and exports. Free, open source, for Windows, macOS and Linux."
+saulgreenberg/Timelapse,https://github.com/saulgreenberg/Timelapse,GPL-3.0,10,False,2026-12-24,C#,"Timelapse is an image analysis tool for camera traps, designed to facilitate efficient, large-scale data encoding. Scientists use Timelapse to visually analyze "
+bluenviron/mediamtx,https://github.com/bluenviron/mediamtx,MIT,21034,False,2026-12-29,Go,"Ready-to-use Media-over-QUIC / SRT / WebRTC / RTSP / RTMP / LL-HLS / MPEG-TS / RTP live media server and media proxy that allows to read, publish, proxy, record"
+AlexxIT/go2rtc,https://github.com/AlexxIT/go2rtc,MIT,15047,False,2026-12-27,Go,Ultimate camera streaming application and universal low-latency media gateway
+blakeblackshear/frigate,https://github.com/blakeblackshear/frigate,MIT,39064,False,2026-12-28,Python,Network video recorder (NVR) with realtime local object detection for IP cameras
+tus/tusd,https://github.com/tus/tusd,MIT,3946,False,2026-12-27,Go,Reference server implementation in Go of tus: the open protocol for resumable file uploads
+seaweedfs/seaweedfs,https://github.com/seaweedfs/seaweedfs,Apache-2.0,36832,False,2026-12-29,Go,"SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of"
+minio/minio,https://github.com/minio/minio,AGPL-3.0,61295,True,2026-04-24,Go,"MinIO is a high-performance, S3 compatible object store, open sourced under GNU AGPLv3 license."
+FFmpeg/FFmpeg,https://github.com/FFmpeg/FFmpeg,NOASSERTION,71025,False,2026-12-29,C,Mirror of https://git.ffmpeg.org/ffmpeg.git
+opencv/opencv,https://github.com/opencv/opencv,Apache-2.0,92251,False,2026-12-29,C++,Open Source Computer Vision Library
+agentmorris/MegaDetector,https://github.com/agentmorris/MegaDetector,MIT,362,False,2026-12-29,Python,MegaDetector is an AI model that helps conservation folks spend less time doing boring things with camera trap images.
+google/cameratrapai,https://github.com/google/cameratrapai,Apache-2.0,604,False,2026-12-27,Python,AI models trained by Google to classify species in images from motion-triggered wildlife cameras.
+Imageomics/bioclip,https://github.com/Imageomics/bioclip,NOASSERTION,293,False,2026-09-29,Python,"This is the repository for the BioCLIP model and the TreeOfLife-10M dataset [CVPR'24 Oral, Best Student Paper]."
+cvat-ai/cvat,https://github.com/cvat-ai/cvat,MIT,17384,False,2026-12-29,Python,"CVAT is a leading data annotation platform for image, video, audio, and 3D datasets. It offers open-source, cloud, and enterprise products, as well as labeling "
+HumanSignal/label-studio,https://github.com/HumanSignal/label-studio,Apache-2.0,28949,False,2026-12-29,TypeScript,Label Studio is a multi-type data labeling and annotation tool with standardized output format
+voxel51/fiftyone,https://github.com/voxel51/fiftyone,Apache-2.0,11449,False,2026-12-28,TypeScript,Refine high-quality datasets and visual AI models
+mlflow/mlflow,https://github.com/mlflow/mlflow,Apache-2.0,30833,False,2026-12-29,Python,"The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-"
+iterative/dvc,https://github.com/treeverse/dvc,Apache-2.0,16071,False,2026-12-25,Python,🦉 Data Versioning and ML Experiments
+microsoft/onnxruntime,https://github.com/microsoft/onnxruntime,MIT,348,False,2026-12-29,C++,"ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator"
+ultralytics/ultralytics,https://github.com/ultralytics/ultralytics,AGPL-3.0,64624,False,2026-12-29,Python,"Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, image classification, pose estimation, object track"
+PetervanLunteren/AddaxAI-Connect,https://github.com/PetervanLunteren/AddaxAI-Connect,MIT,19,False,2026-12-28,Python,"Real-time wildlife monitoring system with AI predictions, notifications and web interface"
+weecology/DeepForest,https://github.com/weecology/DeepForest,MIT,811,False,2026-12-22,Python,Python Package for Airborne RGB machine learning
+microsoft/PyTorch-Wildlife,https://github.com/microsoft/SPARROW-Playground,MIT,17,False,2026-12-07,Jupyter Notebook,"SPARROW Playground (formerly PyTorch-Wildlife): notebooks and scripts for trying the Microsoft AI for Good biodiversity tools on Sparrow Engine — camera traps, "
+tdwg/camtrap-dp,https://github.com/tdwg/camtrap-dp,MIT,81,False,2026-09-28,HTML,Camera Trap Data Package (Camtrap DP)
+inbo/camtrapdp,https://github.com/inbo/camtrapdp,NOASSERTION,19,False,2026-11-10,R,R package to read and manipulate Camera Trap Data Packages (Camtrap DP)
+scikit-bio/scikit-bio,https://github.com/scikit-bio/scikit-bio,BSD-3-Clause,1278,False,2026-12-22,Python,"scikit-bio: a community-driven Python library for bioinformatics, providing versatile data structures, algorithms and educational resources."
+statsmodels/statsmodels,https://github.com/statsmodels/statsmodels,BSD-3-Clause,11852,False,2026-12-29,Python,Statsmodels: statistical modeling and econometrics in Python
+apache/superset,https://github.com/apache/superset,Apache-2.0,76165,False,2026-12-29,Python,Apache Superset is a Data Visualization and Data Exploration Platform
+grafana/grafana,https://github.com/grafana/grafana,AGPL-3.0,78640,False,2026-12-29,Go,"The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elastics"
+plotly/plotly.py,https://github.com/plotly/plotly.py,MIT,19013,False,2026-12-28,Python,The interactive graphing library for Python :sparkles:
+postgis/postgis,https://github.com/postgis/postgis,GPL-2.0,2294,False,2026-12-29,C,PostGIS spatial database extension to PostgreSQL [mirror]
+Leaflet/Leaflet,https://github.com/Leaflet/Leaflet,BSD-2-Clause,46153,False,2026-12-29,JavaScript,🍃 number one JavaScript library for interactive maps 🇺🇦
+maplibre/maplibre-gl-js,https://github.com/maplibre/maplibre-gl-js,NOASSERTION,12439,False,2026-12-29,TypeScript,MapLibre GL JS - Interactive vector tile maps in the browser
+uber/h3,https://github.com/uber/h3,Apache-2.0,6833,False,2026-12-28,C,Hexagonal hierarchical geospatial indexing system
+caronc/apprise,https://github.com/caronc/apprise,BSD-2-Clause,18313,False,2026-12-29,Python,Apprise - Push Notifications that work with just about every platform!
+gotify/server,https://github.com/gotify/server,NOASSERTION,16646,False,2026-12-26,Go,A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui)
+binwiederhier/ntfy,https://github.com/binwiederhier/ntfy,Apache-2.0,36417,False,2026-12-29,Go,Send push notifications to your phone or desktop using PUT/POST
+node-red/node-red,https://github.com/node-red/node-red,Apache-2.0,24046,False,2026-12-23,JavaScript,Low-code programming for event-driven applications
+n8n-io/n8n,https://github.com/n8n-io/n8n,NOASSERTION,215928,False,2026-12-29,TypeScript,"Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
+PADAS/er-server,https://github.com/PADAS/er-server,Apache-2.0,13,False,2026-12-08,Python,OpenSource ER Server aka DAS
+PADAS/gundi-core,https://github.com/PADAS/gundi-core,Apache-2.0,0,False,2026-11-21,Python,Common utilities for Gundi
+thingsboard/thingsboard,https://github.com/thingsboard/thingsboard,NOASSERTION,22840,False,2026-12-29,Java,"All-in-one IoT Platform - Device management, data collection, processing and visualization."
+eclipse-mosquitto/mosquitto,https://github.com/eclipse-mosquitto/mosquitto,NOASSERTION,11614,False,2026-12-10,C,Eclipse Mosquitto - An open source MQTT broker
+keycloak/keycloak,https://github.com/keycloak/keycloak,Apache-2.0,38807,False,2026-12-29,Java,Open Source Identity and Access Management For Modern Applications and Services
+goauthentik/authentik,https://github.com/goauthentik/authentik,NOASSERTION,26827,False,2026-12-29,Python,The authentication glue you need.
+ory/kratos,https://github.com/ory/kratos,Apache-2.0,14071,False,2026-07-29,Go,"Headless cloud-native authentication and identity management written in Go. Scales to a billion+ users. Replace Homegrown, Auth0, Okta, Firebase with better UX "
+casbin/casbin,https://github.com/apache/casbin,Apache-2.0,20573,False,2026-12-15,Go,"Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC."
+openfga/openfga,https://github.com/openfga/openfga,Apache-2.0,6345,False,2026-12-27,Go,A high-performance and flexible authorization/permission engine built for developers and inspired by Google Zanzibar.
+fastapi/fastapi,https://github.com/fastapi/fastapi,MIT,105892,False,2026-12-29,Python,"FastAPI framework, high performance, easy to learn, fast to code, ready for production"
+sqlalchemy/sqlalchemy,https://github.com/sqlalchemy/sqlalchemy,MIT,12387,False,2026-12-28,Python,The Database Toolkit for Python
+pydantic/pydantic,https://github.com/pydantic/pydantic,MIT,30541,False,2026-12-29,Python,Data validation using Python type hints
+valkey-io/valkey,https://github.com/valkey-io/valkey,BSD-3-Clause,28193,False,2026-12-29,C,A flexible distributed key-value database that is optimized for caching and other realtime workloads.
+frictionlessdata/frictionless-py,https://github.com/frictionlessdata/frictionless-py,MIT,870,False,2026-11-24,Python,"Data management framework for Python that provides functionality to describe, extract, validate, and transform tabular data"
+shiyyaas/Bio-Track,https://github.com/shiyyaas/Bio-Track,NONE,0,False,2026-12-29,,
+PADAS/das-web-react,https://github.com/PADAS/das-web-react,Apache-2.0,5,False,2026-12-23,JavaScript,A React version of the EarthRanger web client.

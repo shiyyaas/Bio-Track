@@ -1,7 +1,7 @@
 test,status,detail,elapsed_ms,maxrss_mb,environment
-P1 Camtrap DP validation,pass,Camtrap DP 1.0.2 example valid; control rejected with 2 error(s),1947.1,32.4,Python 3.13.15 Linux
-P2 Apprise offline parse,pass,accepted 4 local/external schemes; nothing sent,322.9,54.8,Python 3.13.15 Linux
-P3 SQLite WAL resume,pass,"WAL=wal; resume inserted 1, skipped 2 duplicate(s), 3 rows",11.1,55.3,Python 3.13.15 Linux
-P4 ONNX CPU inference,pass,"ONNX Runtime 1.32.0; mean 0.014 ms over 200 CPU runs (synthetic graph, not a wildlife model)",165.9,118.5,Python 3.13.15 Linux
-P5 Licence gate,pass,"{'ok': 49, 'review': 10, 'blocked': 3, 'build': 2}",0.6,118.5,Python 3.13.15 Linux
-P6 FFmpeg frame extraction,skip,SKIP: ffmpeg not installed locally; CI installs it,0.1,118.5,Python 3.13.15 Linux
+P1 Camtrap DP validation,pass,Camtrap DP 1.0.2 example valid; control rejected with 2 error(s),2329.1,33.3,Python 3.12.16 Linux
+P2 Apprise offline parse,pass,accepted 4 local/external schemes; nothing sent,489.8,58.4,Python 3.12.16 Linux
+P3 SQLite WAL resume,pass,"WAL=wal; resume inserted 1, skipped 2 duplicate(s), 3 rows",9.3,58.6,Python 3.12.16 Linux
+P4 ONNX CPU inference,pass,"ONNX Runtime 1.32.0; mean 0.009 ms over 200 CPU runs (synthetic graph, not a wildlife model)",156.8,133.4,Python 3.12.16 Linux
+P5 Licence gate,pass,"{'ok': 49, 'review': 10, 'blocked': 3, 'build': 2}",0.5,133.4,Python 3.12.16 Linux
+P6 FFmpeg frame extraction,pass,decoded a synthetic clip and wrote 4 JPEG frames,264.9,133.4,Python 3.12.16 Linux

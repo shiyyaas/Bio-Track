@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="520" viewBox="0 0 1080 520" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1080" height="520" fill="#ffffff"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#52606d"/></marker></defs>
+<text x="24" y="40" font-size="21" font-weight="700" fill="#1f2933">Reuse decisions for 64 components</text>
+<text x="24" y="64" font-size="12" fill="#52606d">Counts from components.csv. Licence screen: 49 pass, 10 review, 3 blocked, 2 custom builds.</text>
+<text x="24" y="130" font-size="13" fill="#1f2933">Reuse directly</text>
+<rect x="230" y="110" width="440" height="28" rx="4" fill="#e8f5ee" stroke="#2e7d5b" stroke-width="1.2"/>
+<text x="680" y="130" font-size="13" font-weight="700" fill="#1f2933">20</text>
+<text x="24" y="188" font-size="13" fill="#1f2933">Self-host</text>
+<rect x="230" y="168" width="198" height="28" rx="4" fill="#e6f0f7" stroke="#1f5f8b" stroke-width="1.2"/>
+<text x="438" y="188" font-size="13" font-weight="700" fill="#1f2933">9</text>
+<text x="24" y="246" font-size="13" fill="#1f2933">Modify and integrate</text>
+<rect x="230" y="226" width="66" height="28" rx="4" fill="#fdf3e0" stroke="#b7791f" stroke-width="1.2"/>
+<text x="306" y="246" font-size="13" font-weight="700" fill="#1f2933">3</text>
+<text x="24" y="304" font-size="13" fill="#1f2933">Build independently</text>
+<rect x="230" y="284" width="44" height="28" rx="4" fill="#fbe9e7" stroke="#b03a2e" stroke-width="1.2"/>
+<text x="284" y="304" font-size="13" font-weight="700" fill="#1f2933">2</text>
+<text x="24" y="362" font-size="13" fill="#1f2933">Defer</text>
+<rect x="230" y="342" width="550" height="28" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.2"/>
+<text x="790" y="362" font-size="13" font-weight="700" fill="#1f2933">25</text>
+<text x="24" y="420" font-size="13" fill="#1f2933">Reject</text>
+<rect x="230" y="400" width="110" height="28" rx="4" fill="#fbe9e7" stroke="#b03a2e" stroke-width="1.2"/>
+<text x="350" y="420" font-size="13" font-weight="700" fill="#1f2933">5</text>
+<text x="24" y="476" font-size="10.5" fill="#52606d">Defer is large because many components are useful later but add no first-release value.</text>
+</svg>

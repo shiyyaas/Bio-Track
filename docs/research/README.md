@@ -29,6 +29,7 @@ Each phase has up to three documents: a **study** that states a decision, an **e
 | 12 | UI/UX and dashboard design | [study](phase-12-ux.md) | [methods](phase-12-methods.md) | [usability trial](phase-12-trial.md) | [assets](assets/phase-12/) |
 | 13 | Privacy, security, ethics and law | [study](phase-13-privacy.md) | [legal review](phase-13-law.md) | [incident procedure](phase-13-protocol.md) | [assets](assets/phase-13/) |
 | 14 | Testing, evaluation and validation | [study](phase-14-testing.md) | [methods](phase-14-methods.md) | [validation protocol](phase-14-protocol.md) | [assets](assets/phase-14/) |
+| 15 | Software reuse and self-hosted integration | [study](phase-15-reuse.md) | [methods](phase-15-methods.md) | [integration plan](phase-15-integration.md) | [assets](assets/phase-15/) |
 
 ## Phase 0 · Scoping review and study design
 
