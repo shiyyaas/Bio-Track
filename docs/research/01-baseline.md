@@ -1,5 +1,7 @@
 # Study 01 · What does one camera card cost to review?
 
+[Phase 1 study](phase-1-kerala.md) · [Evidence review](EVIDENCE.md) · [Research plan](README.md)
+
 **Proposed pilot.** Decide whether BioTrack should first address blank review, species identification or metadata repair. Start with manual work so later comparisons have a baseline.
 
 ## Field walkthrough

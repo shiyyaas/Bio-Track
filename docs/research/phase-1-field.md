@@ -1,5 +1,7 @@
 # Field companion · From a memory card to a defensible result
 
+[Kerala study](phase-1-kerala.md) · [Search log](phase-1-methods.md) · [Baseline protocol](01-baseline.md)
+
 Proposed workflow for the [Kerala study](phase-1-kerala.md). Confirm local permission, safety, community consultation and data handling procedures before field use. This is a design proposal, not a departmental operating procedure.
 
 ## Before and during sampling

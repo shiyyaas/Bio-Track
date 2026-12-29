@@ -23,3 +23,7 @@ Run all official BioTrack builds, automated build validation, research builds, a
 - Check the workflow result and logs before reporting success. Fix failures in the source or workflow, push the correction, and rerun remotely.
 - Use workflow artifacts for development and research testing. Download them to the target device when manual validation is needed. Report CI results separately from camera compatibility, offline processing, inference speed, and alert delivery tests. Use test recipients for simulated alerts.
 - Keep credentials, identifiable field footage, and sensitive wildlife coordinates out of public artifacts and logs. Publish a release only when the owner requests one.
+
+## Documentation conventions (required)
+
+Write, name and index research documents as described in [docs/research/STYLE.md](docs/research/STYLE.md). Record the evidence state and what still needs research in [docs/research/STATUS.md](docs/research/STATUS.md). When a phase is added or changed, update its study, evidence and protocol files together with the [research index](docs/research/README.md), [EVIDENCE.md](docs/research/EVIDENCE.md) and [STATUS.md](docs/research/STATUS.md) in the same commit.

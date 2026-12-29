@@ -1,6 +1,6 @@
 # Phase 4 · Existing solutions and competitors for BioTrack
 
-**Recommendation** — Benchmark AddaxAI Desktop for survey review and AddaxAI Connect with EarthRanger for connected monitoring before designing a new platform. Test Nightjar as a hardware and service alternative. Start with an adapter and a local evaluation dataset if the existing tools pass. Keep the implementation stack open.
+**Decision** — Benchmark AddaxAI Desktop for survey review and AddaxAI Connect with EarthRanger for connected monitoring before designing a new platform. Test Nightjar as a hardware and service alternative. Start with an adapter and a local evaluation dataset if the existing tools pass. Keep the implementation stack open.
 
 [Evidence matrix](assets/phase-4/matrix.csv) · [Source register](assets/phase-4/sources.csv) · [Comparative trial](phase-4-trial.md) · [Methods and costs](phase-4-methods.md)
 

@@ -2,7 +2,7 @@
 
 [Usability study](phase-12-trial.md) · [Evidence and design checks](phase-12-methods.md) · [Project scope](../../CORE.md)
 
-**Give survey teams a work queue and responders a persistent duty inbox.** A survey filter can hide yesterday's observations. It must never hide today's open incident. Conversely, importing an SD card with a recent elephant image must never offer a dispatch action.
+**Decision** — Give survey teams a work queue and responders a persistent duty inbox. A survey filter can hide yesterday's observations. It must never hide today's open incident. Conversely, importing an SD card with a recent elephant image must never offer a dispatch action.
 
 This is a proposed design for Kerala. The screens use fabricated records. No forest officer, reviewer or responder has tested them. The design leaves technology and role administration open.
 

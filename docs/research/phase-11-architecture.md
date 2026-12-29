@@ -2,7 +2,7 @@
 
 [Decision tests and data contracts](phase-11-protocol.md) · [Sources and calculations](phase-11-methods.md) · [Project scope](../../CORE.md)
 
-**Pilot recommendation.** Keep one authoritative project database, a private media store and separate processes for survey processing and urgent work. Give each field installation a local capture journal. An authorized connected camera can submit a time-limited candidate for review. An SD card, a correction and a model rerun can never initiate dispatch.
+**Decision** — Keep one authoritative project database, a private media store and separate processes for survey processing and urgent work. Give each field installation a local capture journal. An authorized connected camera can submit a time-limited candidate for review. An SD card, a correction and a model rerun can never initiate dispatch.
 
 Start by testing whether existing tools can provide capture and review. Build the smallest missing integration around deployment history, approved incident handling and auditable ecological results. The stack below is a candidate to benchmark. No procurement, software implementation, performance claim or stack commitment follows from this review.
 

@@ -1,6 +1,6 @@
 # Phase 2 · Human–wildlife conflict and early warning in Kerala
 
-**Recommended first test** — In one consenting forest division, replay archived elephant encounters and simulate a handoff to a duty officer. Measure whether a verified warning would give someone time to act. Compare against the existing reporting process. Keep live dispatch disabled. Wayanad is a candidate because documentation exists, pending a local partner, usable records and connectivity measurements.
+**Decision** — In one consenting forest division, replay archived elephant encounters and simulate a handoff to a duty officer. Measure whether a verified warning would give someone time to act. Compare against the existing reporting process. Keep live dispatch disabled. Wayanad is a candidate because documentation exists, pending a local partner, usable records and connectivity measurements.
 
 [Evidence and search methods](phase-2-methods.md) · [Response and evaluation protocol](phase-2-pilot.md) · [Source register](assets/phase-2/sources.csv)
 
