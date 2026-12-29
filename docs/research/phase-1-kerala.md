@@ -1,6 +1,8 @@
 # Phase 1 · Camera trapping and wildlife conservation in Kerala
 
-**Decision for BioTrack** — Start with a traceable survey workflow. A reviewer should be able to open a number on a chart, see the encounters behind it, inspect the original files and recover the camera placement, downtime and counting rules. Test conflict warnings separately with simulated recipients.
+[Baseline protocol](01-baseline.md) · [Field companion](phase-1-field.md) · [Search log](phase-1-methods.md) · [Evidence](EVIDENCE.md)
+
+**Decision** — Start with a traceable survey workflow. A reviewer should be able to open a number on a chart, see the encounters behind it, inspect the original files and recover the camera placement, downtime and counting rules. Test conflict warnings separately with simulated recipients.
 
 This is a desk study. The [baseline protocol](01-baseline.md) still requires field observations. Source IDs below resolve to the [bibliography with DOI links and review depth](assets/phase-1/sources.csv). The [research log](phase-1-methods.md) describes selection, uncertainty and reuse.
 

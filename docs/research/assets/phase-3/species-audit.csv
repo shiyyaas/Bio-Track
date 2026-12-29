@@ -1,0 +1,21 @@
+common_name,repo_target,gbif_status,gbif_accepted_name,iucn_name_used,iucn_category,cites_appendix,speciesplus_id,wpa_2022_schedule,wpa_schedule_ref,notes
+Asian elephant,Elephas maximus,ACCEPTED,Elephas maximus,Elephas maximus,ENDANGERED,App. I,5690,I,Sch I Part A #83 (Elephas maximus),
+Tiger,Panthera tigris,ACCEPTED,Panthera tigris,Panthera tigris,ENDANGERED,App. I,6047,I,Sch I Part A #49 (Panthera tigris),
+Leopard,Panthera pardus,ACCEPTED,Panthera pardus,Panthera pardus,VULNERABLE,App. I,8619,I,Sch I Part A #43 (Panthera pardus),
+Wild boar,Sus scrofa,ACCEPTED,Sus scrofa,Sus scrofa,LEAST CONCERN,,,II,Sch II Part A #23 (Sus scrofa),
+Lion-tailed macaque,Macaca silenus,ACCEPTED,Macaca silenus,Macaca silenus,ENDANGERED,App. I,11089,I,Sch I Part A #131 (Macaca silenus),
+Nilgiri tahr,Nilgiritragus hylocrius,SYNONYM,Hemitragus hylocrius,Nilgiritragus hylocrius,ENDANGERED,,,I,Sch I Part A #156 (Nilgiritragus hylocrius),GBIF accepts Hemitragus hylocrius; IUCN and WPA use Nilgiritragus hylocrius
+Malabar grey hornbill,Ocyceros griseus,ACCEPTED,Ocyceros griseus,Ocyceros griseus,VULNERABLE,,,I,Sch I Part B #53 (Ocyceros griseus),
+Great hornbill,Buceros bicornis,ACCEPTED,Buceros bicornis,Buceros bicornis,VULNERABLE,App. I,5527,I,Sch I Part B #52 (Buceros bicornis),
+Small Indian civet,Viverricula indica,ACCEPTED,Viverricula indica,Viverricula indica,LEAST CONCERN,App. III,8845,I,Sch I Part A #55 (Viverricula indica),
+Stripe-necked mongoose,Urva vitticollis,SYNONYM,Herpestes vitticollis,Urva vitticollis,LEAST CONCERN,App. III,8897,I,Sch I Part A #102 (as Urva vitticolla),GBIF accepts Herpestes vitticollis; WPA lists Urva vitticolla
+Leopard cat,Prionailurus bengalensis,ACCEPTED,Prionailurus bengalensis,Prionailurus bengalensis,LEAST CONCERN,App. II,10598,I,Sch I Part A #44 (Prionailurus bengalensis),
+Nilgiri marten,Martes gwatkinsii,ACCEPTED,Martes gwatkinsii,Martes gwatkinsii,VULNERABLE,App. III,7173,I,Sch I Part A #93 (Martes gwatkinsii),
+Brown palm civet,Paradoxurus jerdoni,ACCEPTED,Paradoxurus jerdoni,Paradoxurus jerdoni,LEAST CONCERN,App. III,6090,I,"Sch I Part A #51 (Jerdon's Palm Civet, Paradoxurus jerdoni)",
+Indian giant squirrel,Ratufa indica,ACCEPTED,Ratufa indica,Ratufa indica,LEAST CONCERN,App. II,9376,I,Sch I Part A #149 (Ratufa indica),
+Gaur group,Bos gaurus,SYNONYM,Bos frontalis,Bos gaurus,VULNERABLE,App. I,5874,I,Sch I Part A #175 (Bos gaurus),GBIF accepts Bos frontalis gaurus; IUCN and WPA use Bos gaurus
+Dhole,Cuon alpinus,ACCEPTED,Cuon alpinus,Cuon alpinus,ENDANGERED,App. II,5289,I,Sch I Part A #20 (Cuon alpinus),
+Sloth bear,Melursus ursinus,ACCEPTED,Melursus ursinus,Melursus ursinus,VULNERABLE,App. I,7567,I,Sch I Part A #18 (Melursus ursinus),
+Sambar,Rusa unicolor,ACCEPTED,Rusa unicolor,Rusa unicolor,VULNERABLE,,,I,Sch I Part A #65 (Rusa unicolor),
+Chital,Axis axis,ACCEPTED,Axis axis,Axis axis,LEAST CONCERN,,,II,Sch II Part A #11 (Axis axis),
+Nilgiri langur,Semnopithecus johnii,ACCEPTED,Semnopithecus johnii,Semnopithecus johnii,VULNERABLE,,,I,Sch I Part A #134 (Semnopithecus johnii),

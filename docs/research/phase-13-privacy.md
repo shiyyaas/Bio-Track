@@ -2,7 +2,7 @@
 
 [Legal evidence and applicability](phase-13-law.md) · [Field and incident procedures](phase-13-protocol.md) · [Approval register](assets/phase-13/approvals.csv) · [Sources](assets/phase-13/sources.csv)
 
-**Start with synthetic records and disabled delivery.** Before a real Kerala installation, document who can authorize the site, why capturing people is necessary or avoidable, who controls each processing purpose, what leaves the device and how records expire. A deployment that cannot answer those questions should remain a simulation.
+**Decision** — Start with synthetic records and disabled delivery. Before a real Kerala installation, document who can authorize the site, why capturing people is necessary or avoidable, who controls each processing purpose, what leaves the device and how records expire. A deployment that cannot answer those questions should remain a simulation.
 
 This is a desk study against [CORE.md](../../CORE.md). It proposes safeguards for a pilot. It provides no legal clearance, field results or assurance that a system has passed security testing.
 

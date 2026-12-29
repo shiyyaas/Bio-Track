@@ -1,5 +1,7 @@
 # Phase 2 · Can a warning arrive while action is still possible?
 
+[Study](phase-2-conflict.md) · [Evidence](phase-2-methods.md) · [Sources](assets/phase-2/sources.csv)
+
 Proposed evaluation for [Kerala](phase-2-conflict.md). This is a simulation design. No system was deployed, nobody was contacted and no latency or accuracy was measured.
 
 ## Walk through a decision before configuring alerts

@@ -1,5 +1,7 @@
 # Initial evidence review
 
+Full study index: [README.md](README.md). Evidence state and remaining needs: [STATUS.md](STATUS.md). Document conventions: [STYLE.md](STYLE.md).
+
 The repository contained a project description and agent instructions. The missing pieces were a research method, evidence for design choices and a local baseline. This targeted review inspected primary technical documentation and source files linked below. It did not test software or evaluate field footage.
 
 ## Findings and limits
@@ -36,7 +38,7 @@ The [Kerala study](phase-2-conflict.md) separates reported harm, applications an
 
 ## Phase 3 · Wildlife datasets
 
-The [dataset audit](phase-3-datasets.md) compares Kerala image-linked occurrences, regional camera-derived records and external camera imagery. See the [source catalogue](assets/phase-3/catalogue.csv), [methods and licence checks](phase-3-methods.md) and [local acquisition plan](phase-3-acquisition.md). Media availability and field validation remain separate decisions.
+The [dataset audit](phase-3-datasets.md) compares Kerala image-linked occurrences, regional camera-derived records and external camera imagery. See the [source catalogue](assets/phase-3/catalogue.csv), [methods and licence checks](phase-3-methods.md) and [local acquisition plan](phase-3-acquisition.md). Media availability and field validation remain separate decisions. The [target species audit](phase-3-species-audit.md) resolves three name conflicts, finds 18 of the 20 targets in Schedule I (2 in Schedule II) under the 2022 schedules, and flags CITES values as secondary.
 
 ## Phase 4 · Existing solutions
 
@@ -95,3 +97,9 @@ Two original static concepts separate historical review and incident acceptance.
 [Study](phase-13-privacy.md) · [Legal evidence](phase-13-law.md) · [Incident procedure](phase-13-protocol.md) · [Source register](assets/phase-13/sources.csv)
 
 The review separates Kerala field permissions, incidental personal data, ecological sensitivity, research reuse and response authority. DPDP commencement and rule details require a controlling Gazette refresh. All 12 proposed approvals remain pending. The 18 synthetic incident scenarios have not been executed.
+
+## Phase 14 · Testing, evaluation and validation
+
+[Study](phase-14-testing.md) · [Validation protocol](phase-14-protocol.md) · [Evidence and reproduction](phase-14-methods.md) · [Acceptance matrix](assets/phase-14/validation-matrix.csv) · [Sources](assets/phase-14/sources.csv)
+
+The study adds a five-layer validation scheme (component, integration, offline model evaluation, field acceptance, production monitoring), a per-module acceptance matrix and disaggregated-reporting rules drawn from ISO/IEC/IEEE 29119, ISO/IEC 25010 and the NIST AI RMF. Reproducible sample-size and zero-failure calculations set precision expectations before fieldwork. No component, model, dataset or alert was tested; every acceptance limit remains to be agreed locally.

@@ -1,5 +1,7 @@
 # Phase 1 · Search and evidence log
 
+[Study](phase-1-kerala.md) · [Field companion](phase-1-field.md) · [Sources](assets/phase-1/sources.csv)
+
 **Scope** — Targeted desk review for [Camera trapping and wildlife conservation in Kerala](phase-1-kerala.md), 28 December 2026 as recorded by the workspace clock. The existing [Phase 0 review](EVIDENCE.md) addressed data standards and counting conventions. This pass adds regional field evidence and survey design. It did not collect field observations or run a model.
 
 ## Search trail

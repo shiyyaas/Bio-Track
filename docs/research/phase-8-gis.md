@@ -1,6 +1,6 @@
 # Phase 8 · GIS and spatial wildlife analytics for BioTrack
 
-**Decision for the first field trial.** Show verified detections beside camera effort, preserve the capture location and its uncertainty, and let officers review versioned response zones. Keep movement hypotheses and reported incidents on separate layers. A camera can establish where an observation was made. It cannot locate the animal now or establish a route from two time-ordered sightings.
+**Decision** — Show verified detections beside camera effort, preserve the capture location and its uncertainty, and let officers review versioned response zones. Keep movement hypotheses and reported incidents on separate layers. A camera can establish where an observation was made. It cannot locate the animal now or establish a route from two time-ordered sightings.
 
 [Field and GIS protocol](phase-8-protocol.md) · [Evidence and reproduction](phase-8-methods.md) · [GIS-ready Kerala grid](assets/phase-8/kerala-grid.geojson) · [Source register](assets/phase-8/sources.csv)
 

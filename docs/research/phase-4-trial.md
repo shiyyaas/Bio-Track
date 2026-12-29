@@ -1,5 +1,7 @@
 # Phase 4 · Comparative trial design
 
+[Study](phase-4-competitors.md) · [Evidence](phase-4-methods.md) · [Sources](assets/phase-4/sources.csv)
+
 This is a proposed experiment, linked to the [desk review](phase-4-competitors.md). No product has been run on BioTrack footage. Use the [empty result sheet](assets/phase-4/results.csv) to record one row per case, configuration, operator and repeat. Keep confidential evidence outside Git.
 
 ## Comparators

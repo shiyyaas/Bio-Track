@@ -1,8 +1,8 @@
 # Phase 6 · Species classification and identification for BioTrack
 
-**Start with assisted identification.** Compare SpeciesNet crops with the Central India classifier on shared taxa. Build an expert review set first for the species neither can name. Keep the two hornbills, lion-tailed macaque and Nilgiri tahr on the priority list even when the installed classifier lacks a label. A model upgrade must pass a taxon-by-taxon check before it changes what appears in survey reports.
+**Decision** — Start with assisted identification. Compare SpeciesNet crops with the Central India classifier on shared taxa. Build an expert review set first for the species neither can name. Keep the two hornbills, lion-tailed macaque and Nilgiri tahr on the priority list even when the installed classifier lacks a label. A model upgrade must pass a taxon-by-taxon check before it changes what appears in survey reports.
 
-[Evidence and reproduction](phase-6-methods.md) · [Kerala trial](phase-6-trial.md) · [Source register](assets/phase-6/sources.csv)
+[Evidence and reproduction](phase-6-methods.md) · [Kerala trial](phase-6-trial.md) · [Source register](assets/phase-6/sources.csv) · [Target species audit](phase-3-species-audit.md)
 
 ## Which targets can the models name?
 

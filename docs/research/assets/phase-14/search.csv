@@ -1,0 +1,11 @@
+service,query,hits_or_status,returned
+Exa,ISO/IEC/IEEE 29119 software testing standard test processes documentation,results,4
+Exa,NIST AI Risk Management Framework trustworthy AI characteristics evaluation,results,4
+Exa,Mitchell model cards for model reporting 2019 Gebru datasheets for datasets,results,3
+Exa,System Usability Scale Brooke 1996 SUS questionnaire scoring usability evaluation,results,3
+Exa,camera trap relative abundance index detection rate validation occupancy modelling Mackenzie effort,results,4
+Exa,The ML Test Score rubric for ML production readiness Breck 2017 Google tests,results,3
+Exa,sample size estimation sensitivity specificity confidence interval diagnostic accuracy Buderer,results,3
+Exa,ISO/IEC 25010 product quality model characteristics 2023 SQuaRE,results,3
+Tavily,two searches on Nilgiri tahr and brown palm civet IUCN status,plan limit exceeded,0
+Note,The Tavily quota was exhausted during a preceding species audit; no Tavily results were used in this study. All evidence above came from Exa and direct public documents.,,

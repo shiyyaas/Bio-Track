@@ -1,6 +1,6 @@
 # Phase 9 · Real-time alerts and connectivity for BioTrack
 
-**Recommendation.** Start with one supervised elephant-warning scenario at a forest fringe. Record the original evidence locally, move the smallest useful evidence first, and give one authorized operator responsibility for the incident. Keep historic imports out of dispatch. A station without a verified live path should appear as survey-only or degraded. Keep existing local warning arrangements in service throughout the pilot.
+**Decision** — Start with one supervised elephant-warning scenario at a forest fringe. Record the original evidence locally, move the smallest useful evidence first, and give one authorized operator responsibility for the incident. Keep historic imports out of dispatch. A station without a verified live path should appear as survey-only or degraded. Keep existing local warning arrangements in service throughout the pilot.
 
 [Delivery and field protocol](phase-9-protocol.md) · [Research methods and replay](phase-9-methods.md) · [Source register](assets/phase-9/sources.csv)
 

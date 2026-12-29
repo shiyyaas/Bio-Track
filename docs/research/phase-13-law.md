@@ -2,11 +2,11 @@
 
 [Main study](phase-13-privacy.md) · [Incident procedure](phase-13-protocol.md) · [Source register](assets/phase-13/sources.csv) · [Search record](assets/phase-13/search.csv)
 
-**Review date 29 December 2026.** Planning analysis only. Legal effect depends on the operator, commencement, amendments, judgments, notifications, permits and actual purposes. Obtain controlling texts and qualified Indian review before real processing. In particular, the DPDP timeline below comes from a secondary compilation. The official commencement Gazette and subsequent corrections could not be independently verified here.
+**Review date 29 December 2026.** Planning analysis only. Legal effect depends on the operator, commencement, amendments, judgments, notifications, permits and actual purposes. Obtain controlling texts and qualified Indian review before real processing. The DPDP commencement dates below were verified on 29 December 2026 against the official Gazette: the Act is [Gazette CG-DL-E-12082023-248045](https://egazette.gov.in/WriteReadData/2023/248045.pdf) (assent 11 August 2023); commencement is [G.S.R. 843(E)](https://egazette.gov.in/WriteReadData/2025/267647.pdf) and the Rules are G.S.R. 846(E), both dated 13 November 2025. A draft corrigendum to the Rules dated 16 December 2025 is outstanding and should be checked before relying on a deadline.
 
 ## 1. Which provisions apply when?
 
-Read the [2023 Act, Gazette copy on a private host](https://www.dpdpa.com/DPDPA_2023_official.pdf) alongside the [section 1 commencement analysis](https://www.dpdpa.com/dpdpa2023/chapter-1/section1.html) and [2025 Rules reproduction](https://www.dpdpa.com/dpdparules.html). Section 1 allows different commencement dates. The compilation attributes the following schedule to G.S.R. 843(E) of 13 November 2025. Verify publication dates and any changes before calculating a real deadline.
+Read the [Act](https://egazette.gov.in/WriteReadData/2023/248045.pdf) with the [commencement notification G.S.R. 843(E)](https://egazette.gov.in/WriteReadData/2025/267647.pdf) and the Rules G.S.R. 846(E). Section 1 allows different commencement dates, and the notification sets three tranches measured from publication on 13 November 2025. Note that G.S.R. 843(E) is the commencement notification, not the Rules; earlier secondary compilations conflated the two numbers.
 
 |Reported date|Selected provisions|Practical consequence|
 |---|---|---|

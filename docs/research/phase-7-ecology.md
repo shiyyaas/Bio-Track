@@ -1,6 +1,6 @@
 # Phase 7 · Ecological analytics and biodiversity metrics for BioTrack
 
-**Release recommendation.** Give survey leads a verified species list, active effort, encounter rates, observed diversity, accumulation and hourly detection profiles. Put the observations, effort and review status behind every number. Hold back division rankings, population claims and automatic corridor designations. Occupancy estimates belong in a separately reviewed analysis once repeated sampling supports them.
+**Decision** — Give survey leads a verified species list, active effort, encounter rates, observed diversity, accumulation and hourly detection profiles. Put the observations, effort and review status behind every number. Hold back division rankings, population claims and automatic corridor designations. Occupancy estimates belong in a separately reviewed analysis once repeated sampling supports them.
 
 [Calculation rules and field trial](phase-7-protocol.md) · [Evidence and reproduction](phase-7-methods.md) · [Source register](assets/phase-7/sources.csv)
 

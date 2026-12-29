@@ -1,0 +1,9 @@
+id,source,url,used_for,reuse,accessed
+gbif_match,GBIF species match API,https://api.gbif.org/v1/species/match,Accepted name and synonym status for each target,"GBIF data, CC BY 4.0; cite GBIF",2026-12-29
+gbif_species,GBIF species API,https://api.gbif.org/v1/species/,Authoritative accepted scientific name,"GBIF data, CC BY 4.0; cite GBIF",2026-12-29
+wikidata,"Wikidata Query Service (P225, P141, P7603, P2040)",https://query.wikidata.org/,"IUCN category, CITES appendix and Species+ identifier","Wikidata, CC0",2026-12-29
+iucn,IUCN Red List of Threatened Species,https://www.iucnredlist.org/,Provenance of IUCN categories (API returned 403 to scripts),(c) IUCN; cite; do not redistribute assessments,2026-12-29
+speciesplus,CITES Species+ taxon concepts,https://speciesplus.net/,Verification target for CITES appendix and Species+ ID,CITES / UNEP-WCMC terms; cite,2026-12-29
+wpa_sched_I,"India Code, Schedule I of the Wild Life (Protection) Act 1972 (as amended by Act 18 of 2022)",https://upload.indiacode.nic.in/schedulefile?aid=AC_CEN_16_18_00007_197253_1517807324579&rid=759,Schedule I membership and entry numbers,"Government of India, India Code; cite",2026-12-29
+wpa_sched_II,"India Code, Schedule II of the same Act",https://upload.indiacode.nic.in/schedulefile?aid=AC_CEN_16_18_00007_197253_1517807324579&rid=760,"Schedule II membership (chital, wild boar)","Government of India, India Code; cite",2026-12-29
+wpa_act,Wild Life (Protection) Amendment Act 2022 (No. 18 of 2022),https://ntca.gov.in/wp-content/uploads/2025/08/The-Wild-Life-Protection-Amendment-Act-2022_compressed.pdf,Schedules substituted; effective 1 April 2023,Government of India; cite,2026-12-29

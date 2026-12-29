@@ -1,38 +1,41 @@
 # BioTrack research plan
 
-[Phase 13 · Privacy, security, ethics and law](phase-13-privacy.md) · [Legal review](phase-13-law.md) · [Incident procedure](phase-13-protocol.md) · [Approval register](assets/phase-13/approvals.csv)
+This is the entry point for BioTrack's research. It records what we set out to learn, in what order, and what each phase decided.
 
-[Phase 12 · UI/UX and dashboard design](phase-12-ux.md) · [Survey concept](assets/phase-12/survey.svg) · [Duty concept](assets/phase-12/duty.svg) · [Usability trial](phase-12-trial.md) · [Evidence](phase-12-methods.md)
+- **Where the evidence stands and what still needs research:** [STATUS.md](STATUS.md)
+- **How these documents are written and named:** [STYLE.md](STYLE.md)
+- **Initial evidence review and source limitations:** [EVIDENCE.md](EVIDENCE.md)
+- **Product scope:** [CORE.md](../../CORE.md)
 
-[Phase 11 · System architecture and technology stack](phase-11-architecture.md) · [Contracts and trial](phase-11-protocol.md) · [Evidence and calculations](phase-11-methods.md)
+Each phase has up to three documents: a **study** that states a decision, an **evidence** file with sources, methods and reproduction, and a **protocol or trial** that proposes the field test. Data, charts and scripts live under `assets/phase-N/`. The suffix on the third document varies with what that phase needs (protocol, trial, benchmark, pilot, acquisition); the table treats them as equivalent.
 
-[Phase 10 · Edge computing and hardware deployment](phase-10-edge.md) · [Field protocol and procurement](phase-10-protocol.md) · [Evidence and calculations](phase-10-methods.md)
+## Index of studies
 
-[Phase 9 · Real-time alerts and connectivity](phase-9-alerts.md) · [Field protocol](phase-9-protocol.md) · [Evidence and replay](phase-9-methods.md)
+| Phase | Topic | Study | Evidence | Protocol / trial / plan | Data |
+| --- | --- | --- | --- | --- | --- |
+| 0 | Scoping review and study design | [CORE.md](../../CORE.md) | [evidence review](EVIDENCE.md) | [first study protocol](01-baseline.md) | — |
+| 1 | Camera trapping and conservation in Kerala | [study](phase-1-kerala.md) | [search log](phase-1-methods.md) · [field companion](phase-1-field.md) | [baseline protocol](01-baseline.md) | [assets](assets/phase-1/) |
+| 2 | Human–wildlife conflict and early warning | [study](phase-2-conflict.md) | [methods](phase-2-methods.md) | [pilot protocol](phase-2-pilot.md) | [assets](assets/phase-2/) |
+| 3 | Wildlife datasets and availability | [study](phase-3-datasets.md) | [methods](phase-3-methods.md) · [species audit](phase-3-species-audit.md) | [acquisition plan](phase-3-acquisition.md) | [assets](assets/phase-3/) |
+| 4 | Existing solutions and competitors | [study](phase-4-competitors.md) | [methods](phase-4-methods.md) | [comparative trial](phase-4-trial.md) | [assets](assets/phase-4/) |
+| 5 | Wildlife detection and tracking | [study](phase-5-detection.md) | [methods](phase-5-methods.md) | [field benchmark](phase-5-benchmark.md) | [assets](assets/phase-5/) |
+| 6 | Species classification and identification | [study](phase-6-identification.md) | [methods](phase-6-methods.md) | [Kerala trial](phase-6-trial.md) | [assets](assets/phase-6/) |
+| 7 | Ecological analytics and biodiversity metrics | [study](phase-7-ecology.md) | [methods](phase-7-methods.md) | [calculation rules](phase-7-protocol.md) | [assets](assets/phase-7/) |
+| 8 | GIS and spatial wildlife analytics | [study](phase-8-gis.md) | [methods](phase-8-methods.md) | [field protocol](phase-8-protocol.md) | [assets](assets/phase-8/) |
+| 9 | Real-time alerts and connectivity | [study](phase-9-alerts.md) | [methods](phase-9-methods.md) | [field protocol](phase-9-protocol.md) | [assets](assets/phase-9/) |
+| 10 | Edge computing and hardware deployment | [study](phase-10-edge.md) | [methods](phase-10-methods.md) | [field protocol](phase-10-protocol.md) | [assets](assets/phase-10/) |
+| 11 | System architecture and technology stack | [study](phase-11-architecture.md) | [methods](phase-11-methods.md) | [contracts and trial](phase-11-protocol.md) | [assets](assets/phase-11/) |
+| 12 | UI/UX and dashboard design | [study](phase-12-ux.md) | [methods](phase-12-methods.md) | [usability trial](phase-12-trial.md) | [assets](assets/phase-12/) |
+| 13 | Privacy, security, ethics and law | [study](phase-13-privacy.md) | [legal review](phase-13-law.md) | [incident procedure](phase-13-protocol.md) | [assets](assets/phase-13/) |
+| 14 | Testing, evaluation and validation | [study](phase-14-testing.md) | [methods](phase-14-methods.md) | [validation protocol](phase-14-protocol.md) | [assets](assets/phase-14/) |
 
-[Phase 8 · GIS and spatial wildlife analytics](phase-8-gis.md) · [Kerala map](assets/phase-8/kerala.svg) · [Field protocol](phase-8-protocol.md) · [Evidence and reproduction](phase-8-methods.md)
-
-[Phase 7 · Ecological analytics and biodiversity metrics](phase-7-ecology.md) · [Calculation rules](phase-7-protocol.md) · [Evidence and reproduction](phase-7-methods.md)
-
-[Phase 6 · Species classification and identification](phase-6-identification.md) · [Evidence and methods](phase-6-methods.md) · [Kerala trial](phase-6-trial.md)
-
-[Phase 5 · Wildlife detection and tracking](phase-5-detection.md) · [Evidence and methods](phase-5-methods.md) · [Field benchmark](phase-5-benchmark.md)
-
-[Phase 4 · Existing solutions and competitors](phase-4-competitors.md) · [Evidence matrix](assets/phase-4/matrix.csv) · [Comparative trial](phase-4-trial.md)
-
-[Phase 3 · Wildlife datasets and availability](phase-3-datasets.md) · [Coverage matrix](assets/phase-3/coverage.csv) · [Acquisition plan](phase-3-acquisition.md)
-
-[Phase 2 · Human–wildlife conflict and early warning in Kerala](phase-2-conflict.md) · [Pilot protocol](phase-2-pilot.md) · [Evidence methods](phase-2-methods.md)
-
-[Phase 1 · Camera trapping and wildlife conservation in Kerala](phase-1-kerala.md) · [Field companion](phase-1-field.md) · [Search log](phase-1-methods.md)
-
-**Phase 0 · Scoping review and study design**
+## Phase 0 · Scoping review and study design
 
 [CORE.md](../../CORE.md) defines the product idea. This plan asks which parts work under Kerala field conditions, what evidence would change the design, and what we can learn before choosing a technology stack.
 
 **Start with one survey and one response scenario.** Follow an archived camera card from import to a verified survey report. Separately, trace a simulated elephant sighting from capture to acknowledgement. The first workflow can tolerate delays but must preserve rare sightings. In the second, a correct identification can still arrive too late to help.
 
-Read the [initial evidence review](EVIDENCE.md) for findings and limitations, then use the [first study protocol](01-baseline.md) to collect evidence. No local performance figures have been established.
+Read the [initial evidence review](EVIDENCE.md) for findings and limitations, then use the [first study protocol](01-baseline.md) to collect evidence. No local performance figures have been established. [STATUS.md](STATUS.md) tracks which of these questions now have desk evidence, which have reproducible calculations, and which still require field work.
 
 ## What to research and in what order
 

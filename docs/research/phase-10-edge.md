@@ -2,7 +2,7 @@
 
 [Field trial and procurement](phase-10-protocol.md) · [Evidence and calculations](phase-10-methods.md) · [Source register](assets/phase-10/sources.csv)
 
-**Keep existing traps for surveys. Start the alert trial at a powered forest-fringe post with one camera and a local processor.** Test an autonomous camera only where the post cannot see the approach or receive timely images. The first purchase decision depends on whether an animal appears in a usable frame before it leaves, how the camera releases that frame and how much energy a complete station consumes overnight.
+**Decision** — Keep existing traps for surveys. Start the alert trial at a powered forest-fringe post with one camera and a local processor. Test an autonomous camera only where the post cannot see the approach or receive timely images. The first purchase decision depends on whether an animal appears in a usable frame before it leaves, how the camera releases that frame and how much energy a complete station consumes overnight.
 
 These are proposed trials. No BioTrack hardware was tested. No Kerala authority has endorsed these configurations. The calculations below use public regional sunlight and hypothetical loads.
 
