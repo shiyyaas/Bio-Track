@@ -28,6 +28,12 @@ Suppose a connected camera in Wayanad records three elephants crossing its field
 
 The camera coordinates indicate where the sighting occurred. The animals may have moved since capture.
 
+## Operating principle
+
+BioTrack runs on infrastructure the Forest Department or an approved research partner controls. The core capture, review, analysis and alert path must work without a government portal or third-party hosted API. External services are optional adapters behind a local interface, never a prerequisite for processing or for the research record. SMS and messaging gateways may remain external, but the alert queue, acknowledgement and audit trail stay local.
+
+Adopt open standards and reusable open-source components where their licences permit modification and redistribution. Do not rebuild a capability that can be legally reused.
+
 ## First release
 
 | Module | Core capabilities |
@@ -45,6 +51,8 @@ The camera coordinates indicate where the sighting occurred. The animals may hav
 | Alerts and incidents | In-app, SMS and Telegram warnings, duplicate suppression, acknowledgement, escalation and resolution |
 | Species encyclopedia | Common, Malayalam and scientific names, habitat, conservation status and local sighting history |
 | Reports and exports | Survey and incident reports, spreadsheets, spatial data and standardized camera-trap records |
+| Access control | Three tiers: forest administrator, approved researcher, student or public. Project-scoped raw media, sensitive-species coordinates masked, every access logged |
+| Deployment | Self-hosted services on department or partner infrastructure, offline-capable core, optional SMS and messaging adapters |
 | Settings | Confidence thresholds, encounter intervals, recipients, retention and sensitive location protection |
 
 ## Interpreting results
@@ -55,4 +63,4 @@ The camera coordinates indicate where the sighting occurred. The animals may hav
 
 ## Future work
 
-Role-based access, individual animal re-identification, population estimation, bioacoustic monitoring, remote sensor networks, satellite connectivity, drone monitoring and predictive corridor forecasting are deferred. Technology choices remain open.
+Individual animal re-identification, population estimation, bioacoustic monitoring, remote sensor networks, satellite connectivity, drone monitoring and predictive corridor forecasting are deferred. Technology choices remain open.

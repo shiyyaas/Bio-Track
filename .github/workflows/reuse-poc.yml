@@ -1,0 +1,33 @@
+name: Reuse PoC
+
+on:
+  push:
+    branches: [research/phase-15-reuse]
+    paths:
+      - "docs/research/assets/phase-15/**"
+      - ".github/workflows/reuse-poc.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  poc:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ensure ffmpeg
+        run: ffmpeg -version >/dev/null 2>&1 || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg)
+      - name: Install pinned probes
+        run: pip install -r docs/research/assets/phase-15/poc/requirements.txt
+      - name: Run probes
+        run: python docs/research/assets/phase-15/poc/run_poc.py
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reuse-poc-results
+          path: docs/research/assets/phase-15/poc-results.csv

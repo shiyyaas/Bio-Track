@@ -1,0 +1,21 @@
+id,date,tool,query,result,source_ids
+Q1,2026-12-29,GitHub API,55 repository metadata requests,"Licence, stars, archive state and last push collected",S1-S41
+Q2,2026-12-29,GitHub search,addaxai connect,"AddaxAI-Connect found, MIT",S19
+Q3,2026-12-29,GitHub search,camtrapdp,"inbo/camtrapdp found, MIT",S9
+Q4,2026-12-29,GitHub search,WildWatch Kerala,No result,S42
+Q5,2026-12-29,GitHub search,HAWK Kerala forest,No result,S43
+Q6,2026-12-29,GitHub search,M-STrIPES,Irrelevant results only (Bee Movie repositories),S47
+Q7,2026-12-29,GitHub search,BIOMIS biodiversity,No result,S46
+Q8,2026-12-29,GitHub search,Kerala forest department,No result,S42-S49
+Q9,2026-12-29,GitHub search,GEC Idukki wildlife,No result,S50
+Q10,2026-12-29,Tavily,WildWatch Kerala source code,Vendor and launch reporting only; no repository,S42
+Q11,2026-12-29,Tavily,HAWK source code,WTI project page; no repository,S43
+Q12,2026-12-29,Tavily,M-STrIPES source code,WII installer and Play Store app; no source,"S47,S48"
+Q13,2026-12-29,Tavily,BIOMIS source code,Portal and NIC article; no repository,S46
+Q14,2026-12-29,Exa,"SpeciesNet, AddaxAI model zoo, TRAPPER licence",Kaggle Apache-2.0; per-model licence table; GPL-3.0,"S2,S3,S6,S11"
+Q15,2026-12-29,Tavily,EarthRanger and Gundi source,"PADAS/er-server and gundi-core, both Apache-2.0",S31-S33
+Q16,2026-12-29,GitHub API,PADAS repositories,"er-server, das-web-react, gundi-core licences confirmed",S31-S33
+Q17,2026-12-29,GitHub API,AddaxAI models.json,"Per-model licences: MIT, Apache-2.0, CC-BY-NC, AGPL",S2
+Q18,2026-12-29,Tavily,GBIF backbone licence,CC-BY-4.0,S27
+Q19,2026-12-29,Tavily,REACH Leopard Tech Labs,Vendor page confirms build and stack,"S44,S45"
+Q20,2026-12-29,CRAN,"camtrapR, unmarked, vegan DESCRIPTION","GPL (>=2), GPL (>=3), GPL-2",S8

@@ -1,0 +1,51 @@
+id,title,publisher,url,accessed,type,licence,note
+S1,AddaxAI repository,Peter van Lunteren,https://github.com/PetervanLunteren/AddaxAI,2026-12-29,Repository,MIT,App code; model licences separate
+S2,AddaxAI model catalogue,Addax Data Science,https://raw.githubusercontent.com/PetervanLunteren/AddaxAI/main/models.json,2026-12-29,Data file,MIT,Per-model licence URLs
+S3,AddaxAI model zoo,Addax Data Science,https://docs.addaxai.com/docs/reference/model-zoo,2026-12-29,Documentation,MIT,Model list and regions
+S4,MegaDetector repository and licence,Dan Morris / Microsoft,https://github.com/agentmorris/MegaDetector,2026-12-29,Repository,MIT,Weights listed under the repository
+S5,SpeciesNet repository,Google,https://github.com/google/cameratrapai,2026-12-29,Repository,Apache-2.0,Inference code
+S6,SpeciesNet model card,Google / Kaggle,https://www.kaggle.com/models/google/speciesnet,2026-12-29,Model card,Apache-2.0,Weights licence stated on the model card
+S7,Camtrap DP standard,TDWG,https://github.com/tdwg/camtrap-dp,2026-12-29,Standard,MIT,Version 1.0.2 profile
+S8,camtrapR,Jürgen Niedballa et al. / CRAN,https://cran.r-project.org/package=camtrapR,2026-12-29,R package,GPL (>=2),Camera-trap analysis
+S9,camtrapdp R package,INBO,https://github.com/inbo/camtrapdp,2026-12-29,R package,MIT,Read and write Camtrap DP
+S10,Timelapse,Saul Greenberg,https://github.com/saulgreenberg/Timelapse,2026-12-29,Repository,GPL-3.0,Windows desktop review
+S11,TRAPPER,Open Science Conservation Fund,https://gitlab.com/trapper-project/trapper,2026-12-29,Repository,GPL-3.0,Full camera-trap platform
+S12,MediaMTX,Mediamtx,https://github.com/bluenviron/mediamtx,2026-12-29,Repository,MIT,RTSP/WebRTC gateway
+S13,go2rtc,AlexxIT,https://github.com/AlexxIT/go2rtc,2026-12-29,Repository,MIT,Camera gateway
+S14,Frigate,Frigate contributors,https://github.com/blakeblackshear/frigate,2026-12-29,Repository,MIT,Local NVR
+S15,SeaweedFS,SeaweedFS,https://github.com/seaweedfs/seaweedfs,2026-12-29,Repository,Apache-2.0,S3-compatible object store
+S16,MinIO,MinIO,https://github.com/minio/minio,2026-12-29,Repository,AGPL-3.0,Archived 24 Apr 2026
+S17,FFmpeg,FFmpeg,https://github.com/FFmpeg/FFmpeg,2026-12-29,Repository,LGPL-2.1-or-later,Build-dependent
+S18,OpenCV,OpenCV,https://github.com/opencv/opencv,2026-12-29,Repository,Apache-2.0,Vision I/O
+S19,AddaxAI Connect,Peter van Lunteren,https://github.com/PetervanLunteren/AddaxAI-Connect,2026-12-29,Repository,MIT,Connected workflow
+S20,BioCLIP,Imageomics Institute,https://github.com/Imageomics/bioclip,2026-12-29,Repository,MIT,Open-vocabulary model
+S21,CVAT,CVAT.ai,https://github.com/cvat-ai/cvat,2026-12-29,Repository,MIT,Annotation
+S22,Ultralytics,Ultralytics,https://github.com/ultralytics/ultralytics,2026-12-29,Repository,AGPL-3.0,Enterprise licence alternative
+S23,ONNX Runtime,Microsoft,https://github.com/microsoft/onnxruntime,2026-12-29,Repository,MIT,CPU inference
+S24,PostGIS,PostGIS,https://github.com/postgis/postgis,2026-12-29,Repository,GPL-2.0,Spatial database
+S25,Leaflet,Leaflet,https://github.com/Leaflet/Leaflet,2026-12-29,Repository,BSD-2-Clause,Web maps
+S26,H3,Uber,https://github.com/uber/h3,2026-12-29,Repository,Apache-2.0,Hexagonal index
+S27,GBIF Backbone Taxonomy,GBIF Secretariat,https://www.gbif.org/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c,2026-12-29,Dataset,CC-BY-4.0,Dated offline snapshot
+S28,Apprise,Chris Caron,https://github.com/caronc/apprise,2026-12-29,Repository,BSD-2-Clause,Notifications
+S29,Gotify,Gotify,https://github.com/gotify/server,2026-12-29,Repository,MIT,Self-hosted push
+S30,n8n licence,n8n,https://github.com/n8n-io/n8n/blob/master/LICENSE.md,2026-12-29,Licence,Sustainable Use License,Not OSI-approved
+S31,EarthRanger server,PADAS / AI2,https://github.com/PADAS/er-server,2026-12-29,Repository,Apache-2.0,Django incident platform
+S32,EarthRanger web client,PADAS / AI2,https://github.com/PADAS/das-web-react,2026-12-29,Repository,Apache-2.0,Optional Mapbox dependency is closed
+S33,Gundi core,PADAS,https://github.com/PADAS/gundi-core,2026-12-29,Repository,Apache-2.0,Conservation data bus
+S34,ThingsBoard licence,ThingsBoard,https://github.com/thingsboard/thingsboard/blob/master/LICENSE,2026-12-29,Licence,BSL-1.1,Business Source License
+S35,Keycloak,Red Hat,https://github.com/keycloak/keycloak,2026-12-29,Repository,Apache-2.0,Identity
+S36,Casbin,Casbin,https://github.com/casbin/casbin,2026-12-29,Repository,Apache-2.0,Authorization
+S37,FastAPI,FastAPI,https://github.com/fastapi/fastapi,2026-12-29,Repository,MIT,API
+S38,SQLAlchemy,SQLAlchemy,https://github.com/sqlalchemy/sqlalchemy,2026-12-29,Repository,MIT,ORM
+S39,Pydantic,Pydantic,https://github.com/pydantic/pydantic,2026-12-29,Repository,MIT,Validation
+S40,PostgreSQL licence,PostgreSQL Global Development Group,https://www.postgresql.org/about/licence/,2026-12-29,Licence,PostgreSQL,Permissive
+S41,frictionless,Frictionless Data,https://github.com/frictionlessdata/frictionless-py,2026-12-29,Repository,MIT,Data package validation
+S42,WildWatch launch report,New Indian Express,https://www.newindianexpress.com/states/kerala/2024/Dec/25/wildwatch-app-to-tackle-human-wildlife-conflicts-in-kerala,2026-12-29,News,Copyright,Leopard Tech Labs; state data centre
+S43,HAWK project page,Wildlife Trust of India,https://www.wti.org.in/projects/hawk/,2026-12-29,Project page,Copyright,WTI + NTT DATA; access levels
+S44,REACH portal,Kerala Forest Department,https://research.forest.kerala.gov.in/,2026-12-29,Portal,Proprietary,Live permit workflow
+S45,REACH project page,Leopard Tech Labs,https://leopardtechlabs.com/works/reach,2026-12-29,Vendor page,Copyright,MongoDB/Node/Vue stack
+S46,BIOMIS portal,National Biodiversity Authority / NIC,https://biomis.nic.in/,2026-12-29,Portal,Unclear,Calls itself an open-source framework; no repository
+S47,M-STrIPES software,Wildlife Institute of India,https://www.wii.gov.in/m-stripes-software,2026-12-29,Software page,Proprietary,Installer downloads
+S48,M-STrIPES installation manual,WII / NTCA,https://wii.gov.in/uploads/media/software/mstripes/install_desktop.pdf,2026-12-29,Manual,Copyright,"Windows, Java, PostgreSQL, GDAL"
+S49,Kerala Forest GeoPortal / KSDI,Kerala State Spatial Data Infrastructure,https://ksdi.kerala.gov.in/,2026-12-29,Portal,Unclear,Not opened during review
+S50,Phase 4b Kerala systems,BioTrack,phase-4-kerala-solutions.md,2026-12-29,Study,CC BY 4.0 (proposed),Prior findings
