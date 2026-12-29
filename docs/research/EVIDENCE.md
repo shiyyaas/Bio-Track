@@ -77,3 +77,9 @@ The [competitor review](phase-4-competitors.md) compares desktop, hosted, connec
 [Study](phase-10-edge.md) · [Field protocol](phase-10-protocol.md) · [Evidence and reproduction](phase-10-methods.md) · [Source register](assets/phase-10/sources.csv)
 
 Field studies identify capture delay, transfer and battery service as independent constraints. The 2020–2024 POWER replay covers three distinct regional series across four Kerala reference areas. Its 540 scenarios test sensitivity to load, panel access and usable reserve. They provide no site uptime estimates. Camera compatibility, wet-season performance, local costs and operator acceptance remain unverified.
+
+## Phase 11 · System architecture and technology stack
+
+[Study](phase-11-architecture.md) · [Design contracts](phase-11-protocol.md) · [Evidence and calculations](phase-11-methods.md) · [Source register](assets/phase-11/sources.csv)
+
+The proposed pilot compares existing tools with a modular application, local journals and reserved live processing. Nine illustrative workload cases show how sustained arrivals affect recovery after a processing outage. The 22 failure cases remain unexecuted. No implementation, deployment or final stack decision is implied.

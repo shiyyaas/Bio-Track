@@ -1,0 +1,23 @@
+id,stimulus,expected_observable,stop_if
+01,Recent card upload with live flag,archive provenance and zero releases,client chooses trust class
+02,Old card matches transmitted preview,linked media variants and prior incident unchanged,automatic new incident
+03,Retry after lost intake ACK,same receipt and one work item,second observation
+04,Same device key with changed payload,quarantine conflict,overwrite
+05,Crash after object write before database commit,staged orphan reconciled or expired,visible unverified media
+06,Crash after intake transaction before reply,repeat returns committed receipt,missing work
+07,Lease expires then previous worker finishes,stale result fenced out,new result overwritten
+08,Two simultaneous incident candidates,serialized scope and one release for same exposure,duplicate warning
+09,Clock reset or unknown uncertainty,restricted review,live dispatch
+10,Boundary uncertainty or expired authority,review with recorded zone revision,automatic release
+11,Expiry during queue or reconnect,survey retained and release suppressed,deadline renewed
+12,Provider timeout after possible acceptance,unknown outcome and reconciliation,blind repeat
+13,Old acknowledgement after escalation,history only for superseded revision,current release closed
+14,Reviewer conflict on same observation,version conflict and both edits recoverable,lost correction
+15,Model rerun on historical live record,new inference revision only,new alert
+16,Restore from older backup,dispatch disabled until external reconciliation,repeated prior send
+17,Simultaneous bulk import and live burst,measure live deadlines with reserved capacity,unreported starvation
+18,Media store unavailable,metadata receipt distinct from original receipt,device deletes sole copy
+19,Public map and export include rare species,approved generalized release or withheld,precise location or EXIF disclosed
+20,Corrected deployment downtime,affected effort snapshot recomputed and prior version retained,silent denominator change
+21,Lost field unit,credential revoked and device blocked,continued authenticated uploads
+22,Newer unsupported schema,explicit rejection with local retention,acknowledged data loss

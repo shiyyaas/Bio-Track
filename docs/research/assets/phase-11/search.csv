@@ -1,0 +1,4 @@
+service,query,result
+Exa,wildlife camera trap software architecture offline workflows Camtrap DP Trapper Agouti Wildlife Insights ingestion,rate limited
+Exa,postgresql skip locked job queue reliability leases transactional outbox worker failures,rate limited
+Exa,camera trap real time alerts architecture edge offline store forward wildlife conservation,rate limited

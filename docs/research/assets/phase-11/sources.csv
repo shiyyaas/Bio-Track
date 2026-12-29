@@ -1,0 +1,26 @@
+key,evidence_used,url
+pg,SKIP LOCKED queue semantics,https://www.postgresql.org/docs/current/sql-select.html
+wal,WAL concurrency and local storage,https://sqlite.org/wal.html
+sync,FULL synchronous commits,https://sqlite.org/pragma.html#pragma_synchronous
+outbox,Dual writes and duplicate consumption,https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html
+celery,Late acknowledgement and task idempotence,https://docs.celeryq.dev/en/stable/userguide/tasks.html
+fast,Heavy computation caveat,https://fastapi.tiangolo.com/tutorial/background-tasks/
+geo,Geography distance in metres,https://postgis.net/docs/ST_DWithin.html
+cover,Boundary inclusion,https://postgis.net/docs/ST_Covers.html
+cam,Deployment media and observation tables,https://camtrap-dp.tdwg.org/data/
+s3,Multipart checksums and cleanup,https://docs.aws.amazon.com/AmazonS3/latest/userguide/mpuoverview.html
+tiles,Offline tile restrictions,https://operations.osmfoundation.org/policies/tiles/
+pitr,Base backups and continuous WAL archive,https://www.postgresql.org/docs/current/continuous-archiving.html
+version,Major support dates,https://www.postgresql.org/support/versioning/
+license,Vendor licence options,https://www.ultralytics.com/license
+ort,Execution provider priority,https://onnxruntime.ai/docs/execution-providers/
+tus,HEAD offset and PATCH,https://tus.io/protocols/resumable-upload
+actions,Action pinning,https://docs.github.com/en/actions/reference/security/secure-use
+otel,Telemetry minimization,https://opentelemetry.io/docs/security/handling-sensitive-data/
+django,GIS framework alternative,https://docs.djangoproject.com/en/5.2/ref/contrib/gis/
+mqtt,MQTT protocol versions,https://mqtt.org/mqtt-specification/
+leaf,GeoJSON layers,https://leafletjs.com/reference.html
+upload,File validation and isolation,https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html
+addax,Archive alert suppression and resume,https://connect.addaxai.com/upload-sd-card/
+desktop,Local processing,https://addaxdatascience.com/addaxai/
+connect,Device compatibility,https://connect.addaxai.com/camera-requirements/
