@@ -15,8 +15,8 @@ jobs:
   poc:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Ensure ffmpeg
@@ -27,7 +27,7 @@ jobs:
         run: python docs/research/assets/phase-15/poc/run_poc.py
       - name: Upload results
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: reuse-poc-results
           path: docs/research/assets/phase-15/poc-results.csv
