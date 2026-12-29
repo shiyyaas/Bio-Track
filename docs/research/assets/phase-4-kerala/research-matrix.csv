@@ -1,0 +1,8 @@
+platform,media_import,ai_species_id,count_tracking,effort_rai,occupancy,dashboards,gis_maps,historical_playback,species_encyclopedia,reports_export,researcher_registration,public_access,sensitive_data,api,source_ids
+REACH,N,N,N,N,N,P,N,N,N,Y,Y,N,P,N,S16
+BIOMIS and E-PBR,P,N,N,N,N,P,Y,P,Y,Y,P,Y,P,?,"S18,S19"
+HAWK,N,N,N,N,N,Y,Y,N,P,Y,N,N,Y,Y,"S11,S12"
+M-STrIPES,N,N,N,P,N,Y,Y,N,N,P,N,N,P,N,"S23,S24"
+Kerala GeoPortal,N,N,N,N,N,P,Y,N,N,P,N,P,P,?,S21
+WildWatch,P,N,N,N,N,P,Y,N,N,P,N,Y,P,?,S9
+India Biodiversity Portal,P,N,N,N,N,P,Y,P,Y,Y,P,Y,P,P,S34

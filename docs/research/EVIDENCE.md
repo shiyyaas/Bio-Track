@@ -44,6 +44,12 @@ The [dataset audit](phase-3-datasets.md) compares Kerala image-linked occurrence
 
 The [competitor review](phase-4-competitors.md) compares desktop, hosted, connected and operational alternatives. The [evidence register](assets/phase-4/sources.csv) and [methods](phase-4-methods.md) distinguish product documentation, pinned code and published studies. The [trial](phase-4-trial.md) is proposed. No local product ranking or performance result has been established.
 
+## Phase 4b · Kerala systems and early warning
+
+The [Kerala review](phase-4-kerala-solutions.md) profiles 25 state and state-relevant systems, maps an eleven-stage early-warning workflow, and compares research and biodiversity features. The [inventory](assets/phase-4-kerala/inventory.csv), [early-warning matrix](assets/phase-4-kerala/early-warning-matrix.csv), [research matrix](assets/phase-4-kerala/research-matrix.csv) and [decision matrix](assets/phase-4-kerala/biotrack-matrix.csv) carry the source IDs; the [methods](phase-4-kerala-methods.md) record the 27-entry search log, evidence grading, reproduction and limits.
+
+Verified primary sources cover HAWK, SHIKRA, REACH, BIOMIS/E-PBR, SARPA and the state portals. The Mankulam, Pulpally and Vadasserikkara deployments, the WildWatch workflow and vendor performance claims are **reported**, not independently tested. No API, memorandum of understanding or field reliability figure was verified. The decision is to integrate with WildWatch, the call centre, HAWK and REACH, and to build the camera-trap analytics and three-tier access layer that no Kerala system currently documents.
+
 ## Phase 5 · Detection and tracking
 
 [Phase 5 · Wildlife detection and tracking](phase-5-detection.md) · [Evidence and methods](phase-5-methods.md) · [Field benchmark](phase-5-benchmark.md)

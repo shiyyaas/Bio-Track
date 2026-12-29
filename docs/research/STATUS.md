@@ -22,6 +22,7 @@ No phase has reached **Field-validated**. Several have **Calculated** results; t
 | 2 | Replay archived elephant incidents and simulate a handoff | Desk | No | Local incident records, responder walk-through, lead-time estimate |
 | 3 | Public-data experiments now; Kerala claims only from local deployment | Calculated | No | Local labelled archive; target taxonomy and status audited ([audit](phase-3-species-audit.md)) |
 | 4 | Benchmark AddaxAI Desktop/Connect and Nightjar before building | Desk + Calculated | No | Hands-on round-trip of a corrected burst; India availability and terms |
+| 4b | Kerala: integrate with the existing warning stack; build camera-trap analytics and tiered access | Desk | No | API, data-sharing terms and measured reliability for WildWatch, Mission RTM, SHIKRA and the GeoPortal (G10) |
 | 5 | Benchmark MegaDetector versions; peak visible count; keep uncertain for review | Calculated | No | Detector run on Kerala footage; small-animal and night recall; site-held-out test |
 | 6 | Assisted identification; six gap taxa manual; taxon-by-taxon upgrade gate | Calculated | No | Kerala trial per taxon; unknown-taxon false acceptance (target taxonomy audited) |
 | 7 | Report verified lists and effort; hold population and corridor claims | Calculated | No | Encounter-interval and downtime sensitivity on real surveys; occupancy once repeated sampling exists |
@@ -48,6 +49,7 @@ These block whole groups of phases. They are ordered roughly by how cheaply they
 | G7 | Independent verification of the DPDP commencement Gazette and Rules | phase 13 | **Resolved 29 Dec 2026** ([Phase 13](phase-13-law.md)) |
 | G8 | Camera compatibility and dated local hardware quotes | phases 10, 11 | Vendor + partner |
 | G9 | Local labour, connectivity and cost figures | phases 4, 10, 11 | Partner-dependent |
+| G10 | Documented API, data-sharing terms and measured reliability for Kerala systems | phases 4b, 9, 11, 14 | Needs partner and memorandum |
 
 ### G6 — resolved 29 December 2026
 
@@ -56,6 +58,10 @@ These block whole groups of phases. They are ordered roughly by how cheaply they
 ### G7 — resolved 29 December 2026
 
 [Phase 13](phase-13-law.md) now cites the official Gazette rather than a private compilation. The Act received assent on 11 August 2023 (CG-DL-E-12082023-248045); commencement is G.S.R. 843(E) and the Rules are G.S.R. 846(E), both dated 13 November 2025, in three tranches (13 November 2025, 13 November 2026, 13 May 2027). An earlier secondary compilation had conflated the commencement number with the Rules number. A draft Rule corrigendum dated 16 December 2025 is outstanding and should be checked.
+
+### G10 — open
+
+[Phase 4b](phase-4-kerala-solutions.md) found no public API documentation for WildWatch, Mission Real-Time Monitoring, SHIKRA, ONAG, the Kerala GeoPortal or BIOMIS, and no measured false-alarm or latency figure for any Kerala early-warning system. The visible integration path is HAWK's DCMS API and the call centre's SMS ticket. Confirm the rest in writing before designing an adapter: endpoint, schema, authentication, rate limits, retention and the department's data-sharing terms. Treat ONAG and SHIKRA as unresolved until the department says whether they are one function.
 
 ## 4. What needs no partner and can start now
 

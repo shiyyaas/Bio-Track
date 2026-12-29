@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="852" viewBox="0 0 1220 852" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1220" height="852" fill="#ffffff"/>
+<text x="24" y="34" font-size="20" font-weight="700" fill="#1f2933">From camera trigger to field response, and back</text>
+<text x="24" y="56" font-size="12" fill="#52606d">Illustrative workflow assembled from documented Kerala systems. Evidence tags: V verified, R reported, U unknown. It is not a claim that one platform performs every step.</text>
+<rect x="24" y="80" width="1172" height="52" rx="8" fill="#f5f7fa" stroke="#d9e2ec"/>
+<rect x="24" y="80" width="8" height="52" rx="4" fill="#2f6f9f"/>
+<circle cx="58" cy="106" r="15" fill="#2f6f9f"/>
+<text x="58" y="111" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="84" y="102" font-size="12" font-weight="700" fill="#2f6f9f">DETECT</text>
+<text x="84" y="120" font-size="13" font-weight="700" fill="#1f2933">Trigger</text>
+<text x="274" y="102" font-size="11.5" fill="#1f2933">A passive infrared or motion sensor triggers a camera and it</text>
+<text x="274" y="117" font-size="11.5" fill="#1f2933">captures a still or burst</text>
+<text x="784" y="102" font-size="11" fill="#52606d">All camera-trap deployments</text>
+<text x="784" y="120" font-size="10.5" fill="#2f6f9f">Evidence: V (devices) / U (settings) | Fails: Foliage, rain and heat trigger blanks</text>
+<line x1="58" y1="132" x2="58" y2="140" stroke="#2f6f9f" stroke-width="2"/>
+<rect x="24" y="140" width="1172" height="52" rx="8" fill="#f5f7fa" stroke="#d9e2ec"/>
+<rect x="24" y="140" width="8" height="52" rx="4" fill="#2f6f9f"/>
+<circle cx="58" cy="166" r="15" fill="#2f6f9f"/>
+<text x="58" y="171" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="84" y="162" font-size="12" font-weight="700" fill="#2f6f9f">DETECT</text>
+<text x="84" y="180" font-size="13" font-weight="700" fill="#1f2933">Edge analytics</text>
+<text x="274" y="162" font-size="11.5" fill="#1f2933">On-device software classifies animal, person, vehicle or blank</text>
+<text x="274" y="177" font-size="11.5" fill="#1f2933">before transmission</text>
+<text x="784" y="162" font-size="11" fill="#52606d">Mankulam, Pulpally, ANIDERS, Mission Real-Time Monitoring</text>
+<text x="784" y="180" font-size="10.5" fill="#2f6f9f">Evidence: R | Fails: No edge model means every frame travels</text>
+<line x1="58" y1="192" x2="58" y2="200" stroke="#2f6f9f" stroke-width="2"/>
+<rect x="24" y="200" width="1172" height="52" rx="8" fill="#f5f7fa" stroke="#d9e2ec"/>
+<rect x="24" y="200" width="8" height="52" rx="4" fill="#2f6f9f"/>
+<circle cx="58" cy="226" r="15" fill="#2f6f9f"/>
+<text x="58" y="231" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="84" y="222" font-size="12" font-weight="700" fill="#2f6f9f">DETECT</text>
+<text x="84" y="240" font-size="13" font-weight="700" fill="#1f2933">Transport</text>
+<text x="274" y="222" font-size="11.5" fill="#1f2933">LoRaWAN, cellular, WiFi, Telegram or SMS carries the</text>
+<text x="274" y="237" font-size="11.5" fill="#1f2933">detection; some systems store and forward</text>
+<text x="784" y="222" font-size="11" fill="#52606d">Mission RTM (LoRaWAN), Mankulam (Telegram/SIM), Pulpally (local alarms)</text>
+<text x="784" y="240" font-size="10.5" fill="#2f6f9f">Evidence: R | Fails: No signal, power loss or SIM failure</text>
+<line x1="58" y1="252" x2="58" y2="260" stroke="#2f6f9f" stroke-width="2"/>
+<rect x="24" y="260" width="1172" height="52" rx="8" fill="#f5f7fa" stroke="#d9e2ec"/>
+<rect x="24" y="260" width="8" height="52" rx="4" fill="#b7791f"/>
+<circle cx="58" cy="286" r="15" fill="#b7791f"/>
+<text x="58" y="291" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="84" y="282" font-size="12" font-weight="700" fill="#b7791f">DECIDE</text>
+<text x="84" y="300" font-size="13" font-weight="700" fill="#1f2933">Ingest</text>
+<text x="274" y="282" font-size="11.5" fill="#1f2933">A platform or control room logs the detection or incident</text>
+<text x="784" y="282" font-size="11" fill="#52606d">WildWatch, Mission RTM, local systems</text>
+<text x="784" y="300" font-size="10.5" fill="#b7791f">Evidence: R | Fails: Duplicates and unknown source</text>
+<line x1="58" y1="312" x2="58" y2="320" stroke="#b7791f" stroke-width="2"/>
+<rect x="24" y="320" width="1172" height="52" rx="8" fill="#f5f7fa" stroke="#d9e2ec"/>
+<rect x="24" y="320" width="8" height="52" rx="4" fill="#b7791f"/>
+<circle cx="58" cy="346" r="15" fill="#b7791f"/>
+<text x="58" y="351" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="84" y="342" font-size="12" font-weight="700" fill="#b7791f">DECIDE</text>
+<text x="84" y="360" font-size="13" font-weight="700" fill="#1f2933">Risk assessment</text>
+<text x="274" y="342" font-size="11.5" fill="#1f2933">Species, distance or buffer, time, group size and local rules</text>
+<text x="274" y="357" font-size="11.5" fill="#1f2933">set priority</text>
+<text x="784" y="342" font-size="11" fill="#52606d">WildWatch questionnaire; Pulpally 100 m; Vadasserikkara 1 km</text>
+<text x="784" y="360" font-size="10.5" fill="#b7791f">Evidence: R | Fails: Over-alert or under-alert</text>
+<line x1="58" y1="372" x2="58" y2="380" stroke="#b7791f" stroke-width="2"/>
+<rect x="24" y="380" width="1172" height="52" rx="8" fill="#f5f7fa" stroke="#d9e2ec"/>
+<rect x="24" y="380" width="8" height="52" rx="4" fill="#b7791f"/>
+<circle cx="58" cy="406" r="15" fill="#b7791f"/>
+<text x="58" y="411" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<text x="84" y="402" font-size="12" font-weight="700" fill="#b7791f">DECIDE</text>
+<text x="84" y="420" font-size="13" font-weight="700" fill="#1f2933">Human verification</text>
+<text x="274" y="402" font-size="11.5" fill="#1f2933">An officer or FDEOC verifies before response; some systems</text>
+<text x="274" y="417" font-size="11.5" fill="#1f2933">verify at multiple levels</text>
+<text x="784" y="402" font-size="11" fill="#52606d">WildWatch</text>
+<text x="784" y="420" font-size="10.5" fill="#b7791f">Evidence: R | Fails: Reviewer delay or false alarm</text>
+<line x1="58" y1="432" x2="58" y2="440" stroke="#b7791f" stroke-width="2"/>
+<rect x="24" y="440" width="1172" height="52" rx="8" fill="#f5f7fa" stroke="#d9e2ec"/>
+<rect x="24" y="440" width="8" height="52" rx="4" fill="#b03a2e"/>
+<circle cx="58" cy="466" r="15" fill="#b03a2e"/>
+<text x="58" y="471" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">7</text>
+<text x="84" y="462" font-size="12" font-weight="700" fill="#b03a2e">RESPOND</text>
+<text x="84" y="480" font-size="13" font-weight="700" fill="#1f2933">Alert</text>
+<text x="274" y="462" font-size="11.5" fill="#1f2933">An app, SMS, call, Telegram message, LED board or alarm bell</text>
+<text x="274" y="477" font-size="11.5" fill="#1f2933">reaches people</text>
+<text x="784" y="462" font-size="11" fill="#52606d">WildWatch, call centre, Mankulam, Pulpally</text>
+<text x="784" y="480" font-size="10.5" fill="#b03a2e">Evidence: R | Fails: Alert unseen, language or channel mismatch</text>
+<line x1="58" y1="492" x2="58" y2="500" stroke="#b03a2e" stroke-width="2"/>
+<rect x="24" y="500" width="1172" height="52" rx="8" fill="#f5f7fa" stroke="#d9e2ec"/>
+<rect x="24" y="500" width="8" height="52" rx="4" fill="#b03a2e"/>
+<circle cx="58" cy="526" r="15" fill="#b03a2e"/>
+<text x="58" y="531" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">8</text>
+<text x="84" y="522" font-size="12" font-weight="700" fill="#b03a2e">RESPOND</text>
+<text x="84" y="540" font-size="13" font-weight="700" fill="#1f2933">Dispatch</text>
+<text x="274" y="522" font-size="11.5" fill="#1f2933">DFEOC, RRT, range office or task force is mobilised</text>
+<text x="784" y="522" font-size="11" fill="#52606d">Call centre, Vadasserikkara task force</text>
+<text x="784" y="540" font-size="10.5" fill="#b03a2e">Evidence: R | Fails: Unavailability or jurisdiction confusion</text>
+<line x1="58" y1="552" x2="58" y2="560" stroke="#b03a2e" stroke-width="2"/>
+<rect x="24" y="560" width="1172" height="52" rx="8" fill="#f5f7fa" stroke="#d9e2ec"/>
+<rect x="24" y="560" width="8" height="52" rx="4" fill="#b03a2e"/>
+<circle cx="58" cy="586" r="15" fill="#b03a2e"/>
+<text x="58" y="591" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">9</text>
+<text x="84" y="582" font-size="12" font-weight="700" fill="#b03a2e">RESPOND</text>
+<text x="84" y="600" font-size="13" font-weight="700" fill="#1f2933">Acknowledge and resolve</text>
+<text x="274" y="582" font-size="11.5" fill="#1f2933">The incident is assigned, escalated and closed</text>
+<text x="784" y="582" font-size="11" fill="#52606d">WildWatch ongoing-to-completed; call-centre SMS tracking</text>
+<text x="784" y="600" font-size="10.5" fill="#b03a2e">Evidence: R | Fails: No acknowledgement; silent failure</text>
+<line x1="58" y1="612" x2="58" y2="620" stroke="#b03a2e" stroke-width="2"/>
+<rect x="24" y="620" width="1172" height="52" rx="8" fill="#f5f7fa" stroke="#d9e2ec"/>
+<rect x="24" y="620" width="8" height="52" rx="4" fill="#2e7d5b"/>
+<circle cx="58" cy="646" r="15" fill="#2e7d5b"/>
+<text x="58" y="651" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">10</text>
+<text x="84" y="642" font-size="12" font-weight="700" fill="#2e7d5b">RECORD</text>
+<text x="84" y="660" font-size="13" font-weight="700" fill="#1f2933">Record and audit</text>
+<text x="274" y="642" font-size="11.5" fill="#1f2933">A case, mortality or patrol record is created</text>
+<text x="784" y="642" font-size="11" fill="#52606d">HAWK, SHIKRA, WAMAF, M-STrIPES</text>
+<text x="784" y="660" font-size="10.5" fill="#2e7d5b">Evidence: V / R | Fails: Correction not propagated</text>
+<line x1="58" y1="672" x2="58" y2="680" stroke="#2e7d5b" stroke-width="2"/>
+<rect x="24" y="680" width="1172" height="52" rx="8" fill="#f5f7fa" stroke="#d9e2ec"/>
+<rect x="24" y="680" width="8" height="52" rx="4" fill="#2e7d5b"/>
+<circle cx="58" cy="706" r="15" fill="#2e7d5b"/>
+<text x="58" y="711" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">11</text>
+<text x="84" y="702" font-size="12" font-weight="700" fill="#2e7d5b">LEARN</text>
+<text x="84" y="720" font-size="13" font-weight="700" fill="#1f2933">Learn</text>
+<text x="274" y="702" font-size="11.5" fill="#1f2933">Thresholds, models and rules are updated from outcomes</text>
+<text x="784" y="702" font-size="11" fill="#52606d">Not documented in any Kerala system</text>
+<text x="784" y="720" font-size="10.5" fill="#2e7d5b">Evidence: U | Fails: No feedback loop</text>
+<text x="24" y="840" font-size="11" fill="#52606d">Source: assets/phase-4-kerala/workflow-steps.csv. Snapshot 29 December 2026.</text>
+</svg>
